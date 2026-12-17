@@ -1,0 +1,594 @@
+```react
+import React, { useState, useEffect, useMemo } from 'react';
+import {
+  GraduationCap,
+  Sprout,
+  Briefcase,
+  CreditCard,
+  Bookmark,
+  BookmarkCheck,
+  Home,
+  Menu,
+  X,
+  RotateCcw,
+  CheckCircle2,
+  FileText,
+  ExternalLink,
+  AlertTriangle,
+  Globe,
+  ArrowRight,
+  Building2,
+  Calendar,
+  IndianRupee,
+  ShieldCheck,
+  Sparkles,
+  MapPin,
+  Users,
+  Filter
+} from 'lucide-react';
+
+// ============================================================================
+// TRI-LINGUAL UI TRANSLATIONS (English | Kannada | Hindi)
+// ============================================================================
+const UI = {
+  en: {
+    brand: 'Sahaaya Portal',
+    tagline: 'All-in-One Govt Scheme & Scholarship Checker',
+    nav: {
+      home: 'Home',
+      scholarships: 'Scholarships',
+      farmers: 'Farmers',
+      business: 'Business',
+      bpl: 'BPL Schemes',
+      saved: 'Saved'
+    },
+    hero: {
+      badge: 'India & Karnataka Citizen Support Portal',
+      title: 'Find Government Schemes & Scholarships You Qualify For',
+      subtitle: 'Check your eligibility in seconds across Education, Agriculture, Business, and BPL welfare schemes in English, Kannada, and Hindi.',
+      stats: [
+        { label: 'Active Schemes', value: '24+' },
+        { label: 'Languages', value: '3' },
+        { label: 'Direct Benefit Check', value: '100% Free' },
+        { label: 'Saved Locally', value: 'Private' }
+      ],
+      cardsTitle: 'Choose a Category to Check Eligibility',
+      cards: {
+        scholarships: {
+          title: 'Student Scholarship Checker',
+          desc: 'Pre-Matric to Degree level scholarships from State & Central govt.',
+          cta: 'Check Scholarships'
+        },
+        farmers: {
+          title: 'Farmer Scheme Checker',
+          desc: 'Crop insurance, drip irrigation, PM-KISAN & horticulture subsidies.',
+          cta: 'Check Farmer Schemes'
+        },
+        business: {
+          title: 'Business & Self-Employment',
+          desc: 'PMEGP, Mudra loans, PM SVANidhi & Stand-Up India subsidies.',
+          cta: 'Check Business Loans'
+        },
+        bpl: {
+          title: 'BPL Card Holder Benefits',
+          desc: 'Anna Bhagya, Gruha Lakshmi, Gruha Jyothi, Shakti & Yuva Nidhi.',
+          cta: 'Check BPL Benefits'
+        }
+      }
+    },
+    common: {
+      resetFilters: 'Reset Filters',
+      showing: 'Showing',
+      of: 'of',
+      schemes: 'matching schemes',
+      save: 'Save Scheme',
+      saved: 'Saved',
+      howToApply: 'How to Apply',
+      close: 'Close',
+      sponsor: 'Sponsor / Department',
+      benefit: 'Benefit / Subsidy',
+      eligibility: 'Eligibility Criteria',
+      documents: 'Required Documents',
+      steps: 'Application Steps',
+      deadline: 'Deadline / Status',
+      noResults: 'No schemes match your selected filters.',
+      noResultsHint: 'Try broadening your filters or click "Reset Filters".',
+      noSavedTitle: 'No Saved Schemes Yet',
+      noSavedDesc: 'Bookmark schemes from Scholarships, Farmers, Business, or BPL checkers to view them here anytime.',
+      removeBookmark: 'Remove',
+      exploreNow: 'Explore Schemes',
+      all: 'All',
+      matched: 'Matched',
+      subsidy: 'Subsidy',
+      contribution: 'Your Contribution'
+    },
+    filters: {
+      scholarships: {
+        title: 'Student Scholarship Checker (Up to Degree)',
+        subtitle: 'Filter by education level, category, family income, and marks.',
+        education: 'Education Level',
+        category: 'Category (Optional)',
+        income: 'Family Annual Income',
+        merit: 'Percentage / Merit Range',
+        options: {
+          education: {
+            all: 'All Levels',
+            primary: 'Primary / High School (1–10)',
+            pu: 'Pre-University / 11th–12th',
+            diploma: 'Diploma / ITI',
+            degree: 'Undergraduate / Degree'
+          },
+          category: {
+            all: 'All Categories',
+            general: 'General',
+            obc: 'OBC',
+            scst: 'SC / ST',
+            minority: 'Minority',
+            women: 'Women / Girl Student'
+          },
+          income: {
+            all: 'All Income Ranges',
+            below1: 'Below ₹1 Lakh',
+            below2_5: 'Below ₹2.5 Lakh',
+            below5: 'Below ₹5 Lakh',
+            above5: 'Above ₹5 Lakh'
+          },
+          merit: {
+            all: 'All Percentages',
+            below60: 'Below 60%',
+            between60_75: '60% – 75%',
+            above75: 'Above 75%'
+          }
+        }
+      },
+      farmers: {
+        title: 'Farmer Government Scheme Checker',
+        subtitle: 'Select your crop category and land holding to see tailored subsidies.',
+        crop: 'Crop Category',
+        land: 'Land Holding Area (Acres)',
+        support: 'Support Needed (Optional)',
+        options: {
+          crop: {
+            all: 'All Crops',
+            seasonal: 'Seasonal Crop (Paddy, Wheat, Pulses, Vegetables)',
+            floriculture: 'Floriculturist (Flowers / Horticulture)',
+            annual: 'Annual Crop (Sugarcane, Cotton, Banana, Plantation)'
+          },
+          land: {
+            all: 'Any Land Size',
+            below5: 'Below 5 acres',
+            below10: 'Below 10 acres',
+            below25: 'Below 25 acres',
+            below50: 'Below 50 acres',
+            below100: 'Below 100 acres'
+          },
+          support: {
+            all: 'All Support Types',
+            income: 'Income Support',
+            insurance: 'Crop Insurance',
+            irrigation: 'Irrigation / Drip',
+            equipment: 'Farm Equipment / Subsidy',
+            loans: 'Loans & Credit'
+          }
+        }
+      },
+      business: {
+        title: 'Business & Self-Employment Checker',
+        subtitle: 'Discover subsidies, collateral-free loans, and credit guarantees.',
+        stage: 'Business Stage',
+        sector: 'Sector',
+        location: 'Location',
+        category: 'Category (Optional)',
+        loan: 'Loan / Investment Needed',
+        options: {
+          stage: {
+            all: 'All Stages',
+            new: 'New Idea / Startup',
+            existing: 'Existing Small Business (Expansion)'
+          },
+          sector: {
+            all: 'All Sectors',
+            manufacturing: 'Manufacturing',
+            service: 'Service / Retail / Shop',
+            street: 'Street Vendor / Micro-Enterprise'
+          },
+          location: {
+            all: 'Rural & Urban',
+            rural: 'Rural',
+            urban: 'Urban'
+          },
+          category: {
+            all: 'All Categories',
+            general: 'General',
+            scst: 'SC / ST',
+            obc: 'OBC',
+            minority: 'Minority',
+            women: 'Women Entrepreneur'
+          },
+          loan: {
+            all: 'Any Loan Amount',
+            up50k: 'Up to ₹50,000',
+            up10l: 'Up to ₹10 Lakh',
+            mid10_50l: '₹10 Lakh – ₹50 Lakh',
+            above50l: 'Above ₹50 Lakh'
+          }
+        }
+      },
+      bpl: {
+        title: 'BPL Card Holder Benefits Checker',
+        subtitle: 'Check Karnataka Guarantee Schemes & Central Government BPL support.',
+        ekycTitle: 'Important e-KYC Reminder',
+        ekycText: 'Keep your Ration Card e-KYC and Aadhaar–Bank Account seeding (NPCI link) updated to continue receiving DBT cash transfers and food grains without interruption.',
+        cardType: 'Card Type',
+        member: 'Member Profile',
+        support: 'Support Area',
+        options: {
+          cardType: {
+            all: 'All Card Types',
+            bpl: 'BPL (Priority Household)',
+            aay: 'Antyodaya (AAY)'
+          },
+          member: {
+            all: 'All Profiles',
+            family: 'Family / Household',
+            woman: 'Woman Head of Household',
+            mother: 'Pregnant / Lactating Mother',
+            senior: 'Senior Citizen',
+            student: 'Student / Youth',
+            unemployed: 'Unemployed Graduate / Diploma'
+          },
+          support: {
+            all: 'All Support Areas',
+            food: 'Food / Ration',
+            cash: 'Cash / DBT Support',
+            energy: 'Electricity / LPG',
+            health: 'Health / Insurance',
+            housing: 'Housing',
+            travel: 'Free Travel'
+          }
+        }
+      }
+    }
+  },
+  kn: {
+    brand: 'ಸಹಾಯ ಪೋರ್ಟಲ್',
+    tagline: 'ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು ಮತ್ತು ವಿದ್ಯಾರ್ಥಿವೇತನ ಅರ್ಹತಾ ಪರಿಶೀಲನೆ',
+    nav: {
+      home: 'ಮುಖಪುಟ',
+      scholarships: 'ವಿದ್ಯಾರ್ಥಿವೇತನ',
+      farmers: 'ರೈತರು',
+      business: 'ವ್ಯಾಪಾರ',
+      bpl: 'ಬಿಪಿಎಲ್ ಯೋಜನೆಗಳು',
+      saved: 'ಉಳಿಸಿದವು'
+    },
+    hero: {
+      badge: 'ಭಾರತ ಮತ್ತು ಕರ್ನಾಟಕ ನಾಗರಿಕ ಸಹಾಯ ಪೋರ್ಟಲ್',
+      title: 'ನಿಮಗೆ ಅರ್ಹವಾದ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು ಮತ್ತು ವಿದ್ಯಾರ್ಥಿವೇತನಗಳನ್ನು ಹುಡುಕಿ',
+      subtitle: 'ಶಿಕ್ಷಣ, ಕೃಷಿ, ವ್ಯಾಪಾರ ಮತ್ತು ಬಿಪಿಎಲ್ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳಿಗೆ ಕನ್ನಡ, ಇಂಗ್ಲಿಷ್ ಮತ್ತು ಹಿಂದಿಯಲ್ಲಿ ತಕ್ಷಣ ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ.',
+      stats: [
+        { label: 'ಸಕ್ರಿಯ ಯೋಜನೆಗಳು', value: '24+' },
+        { label: 'ಭಾಷೆಗಳು', value: '3' },
+        { label: 'ನೇರ ಅರ್ಹತಾ ಪರಿಶೀಲನೆ', value: 'ಉಚಿತ' },
+        { label: 'ಸ್ಥಳೀಯವಾಗಿ ಉಳಿಸಿ', value: 'ಸುರಕ್ಷಿತ' }
+      ],
+      cardsTitle: 'ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಲು ವಿಭಾಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ',
+      cards: {
+        scholarships: {
+          title: 'ವಿದ್ಯಾರ್ಥಿವೇತನ ಪರಿಶೀಲನೆ',
+          desc: 'ಶಾಲೆಯಿಂದ ಪದವಿ ಹಂತದವರೆಗಿನ ರಾಜ್ಯ ಮತ್ತು ಕೇಂದ್ರ ವಿದ್ಯಾರ್ಥಿವೇತನಗಳು.',
+          cta: 'ಪರಿಶೀಲಿಸಿ'
+        },
+        farmers: {
+          title: 'ರೈತರ ಯೋಜನೆಗಳ ಪರಿಶೀಲನೆ',
+          desc: 'ಬೆಳೆ ವಿಮೆ, ಹನಿ ನೀರಾವರಿ, ಪಿಎಂ-ಕಿಸಾನ್ ಮತ್ತು ತೋಟಗಾರಿಕೆ ಸಹಾಯಧನ.',
+          cta: 'ಪರಿಶೀಲಿಸಿ'
+        },
+        business: {
+          title: 'ವ್ಯಾಪಾರ ಮತ್ತು ಸ್ವ-ಉದ್ಯೋಗ',
+          desc: 'PMEGP, ಮುದ್ರಾ ಸಾಲ, PM SVANidhi ಮತ್ತು ಸ್ಟ್ಯಾಂಡ್-ಅಪ್ ಇಂಡಿಯಾ.',
+          cta: 'ಪರಿಶೀಲಿಸಿ'
+        },
+        bpl: {
+          title: 'ಬಿಪಿಎಲ್ ಕಾರ್ಡ್ ಸೌಲಭ್ಯಗಳು',
+          desc: 'ಅನ್ನಭಾಗ್ಯ, ಗೃಹಲಕ್ಷ್ಮಿ, ಗೃಹಜ್ಯೋತಿ, ಶಕ್ತಿ ಮತ್ತು ಯುವನಿಧಿ ಯೋಜನೆಗಳು.',
+          cta: 'ಪರಿಶೀಲಿಸಿ'
+        }
+      }
+    },
+    common: {
+      resetFilters: 'ಫಿಲ್ಟರ್ ಮರುಹೊಂದಿಸಿ',
+      showing: 'ತೋರಿಸಲಾಗುತ್ತಿದೆ',
+      of: 'ರಲ್ಲಿ',
+      schemes: 'ಯೋಜನೆಗಳು',
+      save: 'ಉಳಿಸಿ',
+      saved: 'ಉಳಿಸಲಾಗಿದೆ',
+      howToApply: 'ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ',
+      close: 'ಮುಚ್ಚಿ',
+      sponsor: 'ಇಲಾಖೆ / ಪ್ರಾಯೋಜಕರು',
+      benefit: 'ಲಾಭ / ಸಹಾಯಧನ',
+      eligibility: 'ಅರ್ಹತಾ ಮಾನದಂಡ',
+      documents: 'ಅಗತ್ಯ ದಾಖಲೆಗಳು',
+      steps: 'ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಹಂತಗಳು',
+      deadline: 'ಕೊನೆಯ ದಿನಾಂಕ / ಸ್ಥಿತಿ',
+      noResults: 'ನಿಮ್ಮ ಆಯ್ಕೆಗೆ ಹೊಂದಿಕೆಯಾಗುವ ಯೋಜನೆಗಳು ಕಂಡುಬಂದಿಲ್ಲ.',
+      noResultsHint: 'ಫಿಲ್ಟರ್ ಬದಲಾಯಿಸಿ ಅಥವಾ "ಫಿಲ್ಟರ್ ಮರುಹೊಂದಿಸಿ" ಕ್ಲಿಕ್ ಮಾಡಿ.',
+      noSavedTitle: 'ಯಾವುದೇ ಯೋಜನೆಗಳನ್ನು ಉಳಿಸಲಾಗಿಲ್ಲ',
+      noSavedDesc: 'ನಂತರ ವೀಕ್ಷಿಸಲು ಯಾವುದೇ ವಿಭಾಗದಿಂದ ಯೋಜನೆಗಳನ್ನು ಬುಕ್‌ಮಾರ್ಕ್ ಮಾಡಿ.',
+      removeBookmark: 'ತೆಗೆದುಹಾಕಿ',
+      exploreNow: 'ಯೋಜನೆಗಳನ್ನು ನೋಡಿ',
+      all: 'ಎಲ್ಲಾ',
+      matched: 'ಹೊಂದಾಣಿಕೆ',
+      subsidy: 'ಸಹಾಯಧನ',
+      contribution: 'ನಿಮ್ಮ ಪಾಲು'
+    },
+    filters: {
+      scholarships: {
+        title: 'ವಿದ್ಯಾರ್ಥಿವೇತನ ಪರಿಶೀಲನೆ (ಪದವಿಯವರೆಗೆ)',
+        subtitle: 'ಶಿಕ್ಷಣದ ಹಂತ, ವರ್ಗ, ಕುಟುಂಬದ ಆದಾಯ ಮತ್ತು ಅಂಕಗಳ ಮೂಲಕ ಫಿಲ್ಟರ್ ಮಾಡಿ.',
+        education: 'ಶಿಕ್ಷಣದ ಹಂತ',
+        category: 'ವರ್ಗ (ಐಚ್ಛಿಕ)',
+        income: 'ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ',
+        merit: 'ಶೇಕಡಾವಾರು ಅಂಕಗಳು',
+        options: {
+          education: {
+            all: 'ಎಲ್ಲಾ ಹಂತಗಳು',
+            primary: 'ಪ್ರಾಥಮಿಕ / ಪ್ರೌಢಶಾಲೆ (1–10)',
+            pu: 'ಪಿಯುಸಿ / 11–12ನೇ ತರಗತಿ',
+            diploma: 'ಡಿಪ್ಲೊಮಾ / ಐಟಿಐ',
+            degree: 'ಪದವಿ (Undergraduate)'
+          },
+          category: {
+            all: 'ಎಲ್ಲಾ ವರ್ಗಗಳು',
+            general: 'ಸಾಮಾನ್ಯ',
+            obc: 'ಒಬಿಸಿ (OBC)',
+            scst: 'ಎಸ್‌ಸಿ / ಎಸ್‌ಟಿ',
+            minority: 'ಅಲ್ಪಸಂಖ್ಯಾತರು',
+            women: 'ಮಹಿಳೆ / ವಿದ್ಯಾರ್ಥಿನಿ'
+          },
+          income: {
+            all: 'ಎಲ್ಲಾ ಆದಾಯ ಮಿತಿಗಳು',
+            below1: '₹1 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ',
+            below2_5: '₹2.5 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ',
+            below5: '₹5 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ',
+            above5: '₹5 ಲಕ್ಷಕ್ಕಿಂತ ಹೆಚ್ಚು'
+          },
+          merit: {
+            all: 'ಎಲ್ಲಾ ಅಂಕಗಳು',
+            below60: '60% ಕ್ಕಿಂತ ಕಡಿಮೆ',
+            between60_75: '60% – 75%',
+            above75: '75% ಕ್ಕಿಂತ ಹೆಚ್ಚು'
+          }
+        }
+      },
+      farmers: {
+        title: 'ರೈತರ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳ ಪರಿಶೀಲನೆ',
+        subtitle: 'ನಿಮ್ಮ ಬೆಳೆ ವರ್ಗ ಮತ್ತು ಜಮೀನಿನ ವಿಸ್ತೀರ್ಣವನ್ನು ಆಯ್ಕೆಮಾಡಿ.',
+        crop: 'ಬೆಳೆ ವರ್ಗ',
+        land: 'ಜಮೀನಿನ ವಿಸ್ತೀರ್ಣ (ಎಕರೆಗಳಲ್ಲಿ)',
+        support: 'ಅಗತ್ಯವಿರುವ ಸಹಾಯ (ಐಚ್ಛಿಕ)',
+        options: {
+          crop: {
+            all: 'ಎಲ್ಲಾ ಬೆಳೆಗಳು',
+            seasonal: 'ಋತುಮಾನದ ಬೆಳೆಗಳು (ಭತ್ತ, ಗೋಧಿ, ಬೇಳೆಕಾಳು, ತರಕಾರಿ)',
+            floriculture: 'ಪುಷ್ಪಕೃಷಿ (ಹೂವು / ತೋಟಗಾರಿಕೆ)',
+            annual: 'ವಾರ್ಷಿಕ ಬೆಳೆಗಳು (ಕಬ್ಬು, ಹತ್ತಿ, ಬಾಳೆ, ತೋಟ)'
+          },
+          land: {
+            all: 'ಯಾವುದೇ ವಿಸ್ತೀರ್ಣ',
+            below5: '5 ಎಕರೆಗಿಂತ ಕಡಿಮೆ',
+            below10: '10 ಎಕರೆಗಿಂತ ಕಡಿಮೆ',
+            below25: '25 ಎಕರೆಗಿಂತ ಕಡಿಮೆ',
+            below50: '50 ಎಕರೆಗಿಂತ ಕಡಿಮೆ',
+            below100: '100 ಎಕರೆಗಿಂತ ಕಡಿಮೆ'
+          },
+          support: {
+            all: 'ಎಲ್ಲಾ ರೀತಿಯ ಸಹಾಯ',
+            income: 'ಆದಾಯ ಬೆಂಬಲ',
+            insurance: 'ಬೆಳೆ ವಿಮೆ',
+            irrigation: 'ನೀರಾವರಿ / ಹನಿ ನೀರಾವರಿ',
+            equipment: 'ಕೃಷಿ ಯಂತ್ರೋಪಕರಣ ಸಹಾಯಧನ',
+            loans: 'ಸಾಲ ಮತ್ತು ಕ್ರೆಡಿಟ್'
+          }
+        }
+      },
+      business: {
+        title: 'ವ್ಯಾಪಾರ ಮತ್ತು ಸ್ವ-ಉದ್ಯೋಗ ಪರಿಶೀಲನೆ',
+        subtitle: 'ಸಹಾಯಧನ ಮತ್ತು ಭದ್ರತಾ ರಹಿತ ಸಾಲಗಳ ಮಾಹಿತಿ ಪಡೆಯಿರಿ.',
+        stage: 'ವ್ಯಾಪಾರದ ಹಂತ',
+        sector: 'ಕ್ಷೇತ್ರ',
+        location: 'ಸ್ಥಳ',
+        category: 'ವರ್ಗ (ಐಚ್ಛಿಕ)',
+        loan: 'ಅಗತ್ಯವಿರುವ ಸಾಲ / ಹೂಡಿಕೆ',
+        options: {
+          stage: {
+            all: 'ಎಲ್ಲಾ ಹಂತಗಳು',
+            new: 'ಹೊಸ ಕಲ್ಪನೆ / ಸ್ಟಾರ್ಟ್‌ಅಪ್',
+            existing: 'ಹಳೆಯ ವ್ಯಾಪಾರದ ವಿಸ್ತರಣೆ'
+          },
+          sector: {
+            all: 'ಎಲ್ಲಾ ಕ್ಷೇತ್ರಗಳು',
+            manufacturing: 'ಉತ್ಪಾದನೆ',
+            service: 'ಸೇವೆ / ಚಿಲ್ಲರೆ / ಅಂಗಡಿ',
+            street: 'ಬೀದಿ ಬದಿ ವ್ಯಾಪಾರಿ / ಸಣ್ಣ ಉದ್ಯಮ'
+          },
+          location: {
+            all: 'ಗ್ರಾಮೀಣ ಮತ್ತು ನಗರ',
+            rural: 'ಗ್ರಾಮೀಣ',
+            urban: 'ನಗರ'
+          },
+          category: {
+            all: 'ಎಲ್ಲಾ ವರ್ಗಗಳು',
+            general: 'ಸಾಮಾನ್ಯ',
+            scst: 'ಎಸ್‌ಸಿ / ಎಸ್‌ಟಿ',
+            obc: 'ಒಬಿಸಿ',
+            minority: 'ಅಲ್ಪಸಂಖ್ಯಾತರು',
+            women: 'ಮಹಿಳಾ ಉದ್ಯಮಿ'
+          },
+          loan: {
+            all: 'ಯಾವುದೇ ಸಾಲದ ಮೊತ್ತ',
+            up50k: '₹50,000 ವರೆಗೆ',
+            up10l: '₹10 ಲಕ್ಷದವರೆಗೆ',
+            mid10_50l: '₹10 ಲಕ್ಷ – ₹50 ಲಕ್ಷ',
+            above50l: '₹50 ಲಕ್ಷಕ್ಕಿಂತ ಹೆಚ್ಚು'
+          }
+        }
+      },
+      bpl: {
+        title: 'ಬಿಪಿಎಲ್ ಕಾರ್ಡ್ ಸೌಲಭ್ಯಗಳ ಪರಿಶೀಲನೆ',
+        subtitle: 'ಕರ್ನಾಟಕ ಗ್ಯಾರಂಟಿ ಯೋಜನೆಗಳು ಮತ್ತು ಕೇಂದ್ರ ಬಿಪಿಎಲ್ ಯೋಜನೆಗಳು.',
+        ekycTitle: 'ಮುಖ್ಯ e-KYC ಸೂಚನೆ',
+        ekycText: 'ಪಡಿತರ ಮತ್ತು ಡಿಬಿಟಿ (DBT) ಹಣವನ್ನು ಯಾವುದೇ ಅಡೆತಡೆಯಿಲ್ಲದೆ ಪಡೆಯಲು ನಿಮ್ಮ ರೇಷನ್ ಕಾರ್ಡ್ e-KYC ಮತ್ತು ಆಧಾರ್–ಬ್ಯಾಂಕ್ ಖಾತೆ ಲಿಂಕ್ ಅನ್ನು ನವೀಕರಿಸಿಕೊಳ್ಳಿ.',
+        cardType: 'ಕಾರ್ಡ್ ಪ್ರಕಾರ',
+        member: 'ಸದಸ್ಯರ ವಿವರ',
+        support: 'ಸಹಾಯದ ಕ್ಷೇತ್ರ',
+        options: {
+          cardType: {
+            all: 'ಎಲ್ಲಾ ಕಾರ್ಡ್‌ಗಳು',
+            bpl: 'ಬಿಪಿಎಲ್ (BPL)',
+            aay: 'ಅಂತ್ಯೋದಯ (AAY)'
+          },
+          member: {
+            all: 'ಎಲ್ಲಾ ಸದಸ್ಯರು',
+            family: 'ಕುಟುಂಬ',
+            woman: 'ಮನೆಯ ಯಜಮಾನಿ',
+            mother: 'ಗರ್ಭಿಣಿ / ಬಾಣಂತಿ',
+            senior: 'ಹಿರಿಯ ನಾಗರಿಕರು',
+            student: 'ವಿದ್ಯಾರ್ಥಿ / ಯುವಕರು',
+            unemployed: 'ನಿರುದ್ಯೋಗಿ ಪದವೀಧರ / ಡಿಪ್ಲೊಮಾ'
+          },
+          support: {
+            all: 'ಎಲ್ಲಾ ಸೌಲಭ್ಯಗಳು',
+            food: 'ಆಹಾರ / ಪಡಿತರ',
+            cash: 'ನಗದು / ಡಿಬಿಟಿ ಸಹಾಯ',
+            energy: 'ವಿದ್ಯುತ್ / ಗ್ಯಾಸ್ (LPG)',
+            health: 'ಆರೋಗ್ಯ / ವಿಮೆ',
+            housing: 'ವಸತಿ',
+            travel: 'ಉಚಿತ ಪ್ರಯಾಣ'
+          }
+        }
+      }
+    }
+  },
+  hi: {
+    brand: 'सहायता पोर्टल',
+    tagline: 'सरकारी योजना और छात्रवृत्ति पात्रता जांच',
+    nav: {
+      home: 'होम',
+      scholarships: 'छात्रवृत्ति',
+      farmers: 'किसान',
+      business: 'व्यापार',
+      bpl: 'बीपीएल योजनाएं',
+      saved: 'सहेजी गई'
+    },
+    hero: {
+      badge: 'भारत और कर्नाटक नागरिक सहायता पोर्टल',
+      title: 'अपने लिए सही सरकारी योजनाएं और छात्रवृत्ति खोजें',
+      subtitle: 'शिक्षा, कृषि, व्यापार और बीपीएल कल्याण योजनाओं के लिए हिंदी, कन्नड़ और अंग्रेजी में तुरंत पात्रता जांचें।',
+      stats: [
+        { label: 'सक्रिय योजनाएं', value: '24+' },
+        { label: 'भाषाएं', value: '3' },
+        { label: 'सीधी पात्रता जांच', value: '100% निःशुल्क' },
+        { label: 'सुरक्षित बुकमार्क', value: 'स्थानीय' }
+      ],
+      cardsTitle: 'पात्रता जांचने के लिए श्रेणी चुनें',
+      cards: {
+        scholarships: {
+          title: 'छात्रवृत्ति पात्रता जांच',
+          desc: 'स्कूल से डिग्री स्तर तक की राज्य और केंद्र सरकार की छात्रवृत्तियां।',
+          cta: 'जांचें'
+        },
+        farmers: {
+          title: 'किसान योजना जांच',
+          desc: 'फसल बीमा, ड्रिप सिंचाई, पीएम-किसान और बागवानी सब्सिडी।',
+          cta: 'जांचें'
+        },
+        business: {
+          title: 'व्यापार और स्वरोजगार',
+          desc: 'PMEGP, मुद्रा लोन, पीएम स्वनिधि और स्टैंड-अप इंडिया सब्सिडी।',
+          cta: 'जांचें'
+        },
+        bpl: {
+          title: 'बीपीएल कार्ड धारक लाभ',
+          desc: 'अन्न भाग्य, गृह लक्ष्मी, गृह ज्योति, शक्ति और युवा निधि योजनाएं।',
+          cta: 'जांचें'
+        }
+      }
+    },
+    common: {
+      resetFilters: 'फ़िल्टर रीसेट करें',
+      showing: 'दिखा रहे हैं',
+      of: 'में से',
+      schemes: 'योजनाएं',
+      save: 'सहेजें',
+      saved: 'सहेजा गया',
+      howToApply: 'आवेदन कैसे करें',
+      close: 'बंद करें',
+      sponsor: 'विभाग / प्रायोजक',
+      benefit: 'लाभ / सब्सिडी',
+      eligibility: 'पात्रता मानदंड',
+      documents: 'आवश्यक दस्तावेज़',
+      steps: 'आवेदन के चरण',
+      deadline: 'अंतिम तिथि / स्थिति',
+      noResults: 'आपके चुने गए फ़िल्टर से कोई योजना मेल नहीं खाती।',
+      noResultsHint: 'कृपया फ़िल्टर बदलें या "फ़िल्टर रीसेट करें" पर क्लिक करें।',
+      noSavedTitle: 'अभी कोई योजना सहेजी नहीं गई है',
+      noSavedDesc: 'किसी भी श्रेणी से योजनाओं को बुकमार्क करें ताकि आप उन्हें यहाँ कभी भी देख सकें।',
+      removeBookmark: 'हटाएं',
+      exploreNow: 'योजनाएं देखें',
+      all: 'सभी',
+      matched: 'मिलान',
+      subsidy: 'सब्सिडी',
+      contribution: 'आपका योगदान'
+    },
+    filters: {
+      scholarships: {
+        title: 'छात्रवृत्ति जांच (डिग्री स्तर तक)',
+        subtitle: 'शिक्षा स्तर, वर्ग, पारिवारिक आय और अंकों के अनुसार फ़िल्टर करें।',
+        education: 'शिक्षा का स्तर',
+        category: 'वर्ग (वैकल्पिक)',
+        income: 'पारिवारिक वार्षिक आय',
+        merit: 'प्रतिशत / मेरिट रेंज',
+        options: {
+          education: {
+            all: 'सभी स्तर',
+            primary: 'प्राथमिक / हाई स्कूल (1–10)',
+            pu: 'प्री-यूनिवर्सिटी / 11वीं–12वीं',
+            diploma: 'डिप्लोमा / आईटीआई',
+            degree: 'स्नातक / डिग्री'
+          },
+          category: {
+            all: 'सभी वर्ग',
+            general: 'सामान्य',
+            obc: 'ओबीसी (OBC)',
+            scst: 'एससी / एसटी',
+            minority: 'अल्पसंख्यक',
+            women: 'महिला / छात्रा'
+          },
+          income: {
+            all: 'सभी आय सीमाएं',
+            below1: '₹1 लाख से कम',
+            below2_5: '₹2.5 लाख से कम',
+            below5: '₹5 लाख से कम',
+            above5: '₹5 लाख से अधिक'
+          },
+          merit: {
+            all: 'सभी प्रतिशत',
+            below60: '60% से कम',
+            between60_75: '60% – 75%',
+            above75: '75% से अधिक'
+          }
+        }
+      },
+      farmers: {
+        title: 'किसान सरकारी योजना जांच',
+        subtitle: 'उपयुक्त सब्सिडी देखने के लिए अपनी फसल श्रेणी और भूमि का चयन करें।',
+        crop: 'फसल श्रेणी',
+        land: 'भूमि क्षेत्र (एकड़ में)',
+        support: 'आवश्यक सहायता (वैकल्पिक)',
+        options: {
+          crop: {
+            all: 'सभी फसलें',
+            seasonal: 'मौसमी फसल (धान, गेहूं, दालें, सब्जियां)',
+            floriculture: 'फूलों की खेती / बागवानी',
+            annual: 'वार्षिक फसल (गन्ना, कपास, केला, बागान)'
+          
