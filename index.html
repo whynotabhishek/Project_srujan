@@ -324,6 +324,291 @@
       { id: 'frm-1', type: 'farmers', crop: ['seasonal', 'floriculture', 'annual'], land: ['below5', 'below10', 'below25', 'below50', 'below100'], sup: ['income'], deadline: 'Ongoing DBT',
         en: { title: 'PM-KISAN Samman Nidhi', sponsor: 'Ministry of Agriculture', benefit: '₹6,000/year in 3 installments via DBT', elig: 'Landholding farmer families.', docs: ['RTC / Pahani', 'Bank Passbook'], steps: ['Complete e-KYC', 'Verify land records', 'Get DBT installments'] },
         kn: { title: 'ಪಿಎಂ-ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ', sponsor: 'ಕೃಷಿ ಸಚಿವಾಲಯ', benefit: 'ವಾರ್ಷಿಕ ₹6,000 ನೇರ ಖಾತೆಗೆ', elig: 'ಭೂಮಿ ಹೊಂದಿರುವ ರೈತ ಕುಟುಂಬಗಳು.', docs: ['RTC / ಪಹಣಿ', 'ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್'], steps: ['e-KYC ಪೂರ್ಣಗೊಳಿಸಿ', 'ಭೂ ದಾಖಲೆ ಪರಿಶೀಲಿಸಿ', 'ಕಂತು ಪಡೆಯಿರಿ'] },
+        hi: { title: 'पीएम-किसान सम्मान निधि', sponsor: 'कृषि मंत्रालय', benefit: '₹6,000/वर्ष त್ ಲಿಂಕ್ ನವೀಕರಿಸಿ.',
+        labels: {
+          schTitle: 'ವಿದ್ಯಾರ್ಥಿವೇತನ ಪರಿಶೀಲನೆ',
+          schEdu: 'ಶಿಕ್ಷಣದ ಹಂತ', schCat: 'ವರ್ಗ', schInc: 'ಕುಟುಂಬದ ಆದಾಯ', schMerit: 'ಅಂಕಗಳು',
+          frmTitle: 'ರೈತರ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳ ಪರಿಶೀಲನೆ',
+          frmCrop: 'ಬೆಳೆ ವರ್ಗ', frmLand: 'ಜಮೀನಿನ ವಿಸ್ತೀರ್ಣ', frmSup: 'ಅಗತ್ಯ ಸಹಾಯ',
+          busTitle: 'ವ್ಯಾಪಾರ ಮತ್ತು ಸ್ವ-ಉದ್ಯೋಗ ಪರಿಶೀಲನೆ',
+          busStage: 'ಹಂತ', busSector: 'ಕ್ಷೇತ್ರ', busLoc: 'ಸ್ಥಳ', busCat: 'ವರ್ಗ', busLoan: 'ಸಾಲದ ಮೊತ್ತ',
+          bplTitle: 'ಬಿಪಿಎಲ್ ಕಾರ್ಡ್ ಸೌಲಭ್ಯಗಳ ಪರಿಶೀಲನೆ',
+          bplCard: 'ಕಾರ್ಡ್ ಪ್ರಕಾರ', bplMember: 'ಸದಸ್ಯರು', bplSup: 'ಸೌಲಭ್ಯ'
+        },
+        opts: {
+          schEdu: { all: 'ಎಲ್ಲಾ ಹಂತಗಳು', primary: 'ಶಾಲೆ (1–10)', pu: 'ಪಿಯುಸಿ (11–12)', diploma: 'ಡಿಪ್ಲೊಮಾ / ಐಟಿಐ', degree: 'ಪದವಿ' },
+          schCat: { all: 'ಎಲ್ಲಾ ವರ್ಗಗಳು', general: 'ಸಾಮಾನ್ಯ', obc: 'ಒಬಿಸಿ', scst: 'ಎಸ್‌ಸಿ / ಎಸ್‌ಟಿ', minority: 'ಅಲ್ಪಸಂಖ್ಯಾತರು', women: 'ಮಹಿಳೆ / ವಿದ್ಯಾರ್ಥಿನಿ' },
+          schInc: { all: 'ಎಲ್ಲಾ ಆದಾಯ', below1: '₹1L ಕಡಿಮೆ', below2_5: '₹2.5L ಕಡಿಮೆ', below5: '₹5L ಕಡಿಮೆ', above5: '₹5L ಹೆಚ್ಚು' },
+          schMerit: { all: 'ಎಲ್ಲಾ ಅಂಕಗಳು', below60: '60% ಕಡಿಮೆ', between60_75: '60%–75%', above75: '75% ಹೆಚ್ಚು' },
+          frmCrop: { all: 'ಎಲ್ಲಾ ಬೆಳೆಗಳು', seasonal: 'ಋತುಮಾನದ ಬೆಳೆಗಳು', floriculture: 'ಪುಷ್ಪಕೃಷಿ (ಹೂವು)', annual: 'ವಾರ್ಷಿಕ ಬೆಳೆಗಳು' },
+          frmLand: { all: 'ಯಾವುದೇ ವಿಸ್ತೀರ್ಣ', below5: '5 ಎಕರೆ ಒಳಗೆ', below10: '10 ಎಕರೆ ಒಳಗೆ', below25: '25 ಎಕರೆ ಒಳಗೆ', below50: '50 ಎಕರೆ ಒಳಗೆ', below100: '100 ಎಕರೆ ಒಳಗೆ' },
+          frmSup: { all: 'ಎಲ್ಲಾ ಸಹಾಯ', income: 'ಆದಾಯ ಬೆಂಬಲ', insurance: 'ಬೆಳೆ ವಿಮೆ', irrigation: 'ನೀರಾವರಿ / ಹನಿ', equipment: 'ಯಂತ್ರೋಪಕರಣ' },
+          busStage: { all: 'ಎಲ್ಲಾ ಹಂತಗಳು', new: 'ಹೊಸ ಉದ್ಯಮ', existing: 'ವಿಸ್ತರಣೆ' },
+          busSector: { all: 'ಎಲ್ಲಾ ಕ್ಷೇತ್ರಗಳು', manufacturing: 'ಉತ್ಪಾದನೆ', service: 'ಸೇವೆ / ಅಂಗಡಿ', street: 'ಬೀದಿ ಬದಿ ವ್ಯಾಪಾರಿ' },
+          busLoc: { all: 'ಗ್ರಾಮೀಣ ಮತ್ತು ನಗರ', rural: 'ಗ್ರಾಮೀಣ', urban: 'ನಗರ' },
+          busCat: { all: 'ಎಲ್ಲಾ ವರ್ಗಗಳು', general: 'ಸಾಮಾನ್ಯ', scst: 'ಎಸ್‌ಸಿ / ಎಸ್‌ಟಿ', obc: 'ಒಬಿಸಿ', minority: 'ಅಲ್ಪಸಂಖ್ಯಾತರು', women: 'ಮಹಿಳೆ' },
+          busLoan: { all: 'ಯಾವುದೇ ಮೊತ್ತ', up50k: '₹50K ವರೆಗೆ', up10l: '₹10L ವರೆಗೆ', mid10_50l: '₹10L–₹50L', above50l: '₹50L ಹೆಚ್ಚು' },
+          bplCard: { all: 'ಎಲ್ಲಾ ಕಾರ್ಡ್', bpl: 'ಬಿಪಿಎಲ್', aay: 'ಅಂತ್ಯೋದಯ (AAY)' },
+          bplMember: { all: 'ಎಲ್ಲಾ ಸದಸ್ಯರು', family: 'ಕುಟುಂಬ', woman: 'ಯಜಮಾನಿ', senior: 'ಹಿರಿಯರು', student: 'ವಿದ್ಯಾರ್ಥಿ', unemployed: 'ನಿರುದ್ಯೋಗಿ ಪದವೀಧರ' },
+          bplSup: { all: 'ಎಲ್ಲಾ ಸೌಲಭ್ಯ', food: 'ಪಡಿತರ / ಆಹಾರ', cash: 'ನಗದು / ಡಿಬಿಟಿ', energy: 'ವಿದ್ಯುತ್ / ಗ್ಯಾಸ್', travel: 'ಉಚಿತ ಪ್ರಯಾಣ' }
+        }
+      },
+      hi: {
+        brand: 'सहायता पोर्टल',
+        tagline: 'सरकारी योजना और छात्रवृत्ति पात्रता जांच',
+        nav: { home: 'होम', scholarships: 'छात्रवृत्ति', farmers: 'किसान', business: 'व्यापार', bpl: 'बीपीएल', saved: 'सहेजी गई' },
+        heroBadge: 'भारत और कर्नाटक नागरिक सहायता पोर्टल',
+        heroTitle: 'अपने लिए सही सरकारी योजनाएं और छात्रवृत्ति खोजें',
+        heroSub: 'शिक्षा, कृषि, व्यापार और बीपीएल कल्याण योजनाओं के लिए हिंदी, कन्नड़ और अंग्रेजी में पात्रता जांचें।',
+        chooseCat: 'पात्रता जांचने के लिए श्रेणी चुनें',
+        cards: {
+          scholarships: ['छात्रवृत्ति पात्रता जांच', 'स्कूल से डिग्री स्तर तक की राज्य और केंद्र छात्रवृत्तियां।', 'जांचें'],
+          farmers: ['किसान योजना जांच', 'फसल बीमा, ड्रिप सिंचाई, पीएम-किसान और बागवानी सब्सिडी।', 'जांचें'],
+          business: ['व्यापार और स्वरोजगार', 'PMEGP, मुद्रा लोन, पीएम स्वनिधि और स्टैंड-अप इंडिया।', 'जांचें'],
+          bpl: ['बीपीएल कार्ड धारक लाभ', 'अन्न भाग्य, गृह लक्ष्मी, गृह ज्योति, शक्ति और युवा निधि।', 'जांचें']
+        },
+        reset: 'फ़िल्टर रीसेट करें', showing: 'दिखा रहे हैं', schemes: 'योजनाएं',
+        save: 'सहेजें', saved: 'सहेजा गया', howToApply: 'आवेदन कैसे करें', close: 'बंद करें',
+        benefit: 'लाभ / सब्सिडी', elig: 'पात्रता', docs: 'आवश्यक दस्तावेज़', steps: 'आवेदन चरण',
+        noRes: 'कोई योजना मेल नहीं खाती।', noResHint: 'फ़िल्टर बदलें या रीसेट करें।',
+        noSaved: 'कोई योजना सहेजी नहीं गई है', noSavedDesc: 'बाद में देखने के लिए योजनाओं को बुकमार्क करें।',
+        explore: 'योजनाएं देखें', matched: 'मिलान',
+        ekycTitle: 'महत्वपूर्ण e-KYC अनुस्मारक',
+        ekycText: 'बिना रुकावट राशन और DBT लाभ के लिए राशन कार्ड e-KYC और बैंक लिंक अपडेट रखें।',
+        labels: {
+          schTitle: 'छात्रवृत्ति जांच (डिग्री तक)',
+          schEdu: 'शिक्षा स्तर', schCat: 'वर्ग', schInc: 'पारिवारिक आय', schMerit: 'अंक %',
+          frmTitle: 'किसान सरकारी योजना जांच',
+          frmCrop: 'फसल श्रेणी', frmLand: 'भूमि क्षेत्र (एकड़)', frmSup: 'आवश्यक सहायता',
+          busTitle: 'व्यापार और स्वरोजगार जांच',
+          busStage: 'चरण', busSector: 'क्षेत्र', busLoc: 'स्थान', busCat: 'वर्ग', busLoan: 'ऋण राशि',
+          bplTitle: 'बीपीएल कार्ड धारक लाभ जांच',
+          bplCard: 'कार्ड प्रकार', bplMember: 'सदस्य', bplSup: 'सहायता क्षेत्र'
+        },
+        opts: {
+          schEdu: { all: 'सभी स्तर', primary: 'स्कूल (1–10)', pu: '11वीं–12वीं', diploma: 'डिप्लोमा / आईटीआई', degree: 'डिग्री' },
+          schCat: { all: 'सभी वर्ग', general: 'सामान्य', obc: 'ओबीसी', scst: 'एससी / एसटी', minority: 'अल्पसंख्यक', women: 'महिला / छात्रा' },
+          schInc: { all: 'सभी आय', below1: '₹1L से कम', below2_5: '₹2.5L से कम', below5: '₹5L से कम', above5: '₹5L से अधिक' },
+          schMerit: { all: 'सभी %', below60: '60% से कम', between60_75: '60%–75%', above75: '75% से अधिक' },
+          frmCrop: { all: 'सभी फसलें', seasonal: 'मौसमी फसल', floriculture: 'फूलों की खेती', annual: 'वार्षिक फसल' },
+          frmLand: { all: 'कोई भी आकार', below5: '5 एकड़ से कम', below10: '10 एकड़ से कम', below25: '25 एकड़ से कम', below50: '50 एकड़ से कम', below100: '100 एकड़ से कम' },
+          frmSup: { all: 'सभी सहायता', income: 'आय सहायता', insurance: 'फसल बीमा', irrigation: 'ड्रिप सिंचाई', equipment: 'उपकरण' },
+          busStage: { all: 'सभी चरण', new: 'नया स्टार्टअप', existing: 'व्यापार विस्तार' },
+          busSector: { all: 'सभी क्षेत्र', manufacturing: 'विनिर्माण', service: 'सेवा / दुकान', street: 'स्ट्रीट वेंडर' },
+          busLoc: { all: 'ग्रामीण और शहरी', rural: 'ग्रामीण', urban: 'शहरी' },
+          busCat: { all: 'सभी वर्ग', general: 'सामान्य', scst: 'एससी / एसटी', obc: 'ओबीसी', minority: 'अल्पसंख्यक', women: 'महिला' },
+          busLoan: { all: 'कोई भी राशि', up50k: '₹50K तक', up10l: '₹10L तक', mid10_50l: '₹10L–₹50L', above50l: '₹50L से अधिक' },
+          bplCard: { all: 'सभी कार्ड', bpl: 'बीपीएल', aay: 'अंत्योदय (AAY)' },
+          bplMember: { all: 'सभी प्रोफ़ाइल', family: 'परिवार', woman: 'महिला मुखिया', senior: 'वरिष्ठ नागरिक', student: 'छात्र / युवा', unemployed: 'बेरोजगार स्नातक' },
+          bplSup: { all: 'सभी क्षेत्र', food: 'राशन / भोजन', cash: 'नकद / DBT', energy: 'बिजली / गैस', travel: 'निःशुल्क यात्रा' }
+        }
+      }
+    };
+
+    var SCHEMES = [
+      { id: 'sch-1', type: 'scholarships', edu: ['pu', 'diploma', 'degree'], cat: ['scst', 'obc', 'minority', 'general', 'women'], inc: ['below1', 'below2_5'], merit: ['below60', 'between60_75', 'above75'], deadline: 'Annual',
+        en: { title: 'Post-Matric Scholarship', sponsor: 'Social Welfare Dept', benefit: 'Tuition fee support + maintenance allowance', elig: 'PU, Diploma, or Degree student within income limit.', docs: ['Income & Category Certificate', 'Marks Card', 'Bank Passbook'], steps: ['Register on portal', 'Verify institute details', 'Submit & track'] },
+        kn: { title: 'ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ', sponsor: 'ಸಮಾಜ ಕಲ್ಯಾಣ ಇಲಾಖೆ', benefit: 'ಬೋಧನಾ ಶುಲ್ಕ + ನಿರ್ವಹಣಾ ಭತ್ಯೆ', elig: 'ಪಿಯು, ಡಿಪ್ಲೊಮಾ, ಪದವಿ ವಿದ್ಯಾರ್ಥಿಗಳು.', docs: ['ಆದಾಯ ಮತ್ತು ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ', 'ಅಂಕಪಟ್ಟಿ', 'ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್'], steps: ['ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಂದಾಯಿಸಿ', 'ವಿವರ ದೃಢೀಕರಿಸಿ', 'ಅರ್ಜಿ ಸಲ್ಲಿಸಿ'] },
+        hi: { title: 'पोस्ट-मैट्रिक छात्रवृत्ति', sponsor: 'समाज कल्याण विभाग', benefit: 'ट्यूशन शुल्क + रखरखाव भत्ता', elig: '11वीं, डिप्लोमा या डिग्री छात्र।', docs: ['आय व वर्ग प्रमाणपत्र', 'मार्कशीट', 'बैंक पासबुक'], steps: ['पोर्टल पर पंजीकरण करें', 'सत्यापन कराएं', 'आवेदन जमा करें'] }
+      },
+      { id: 'sch-2', type: 'scholarships', edu: ['primary', 'pu', 'diploma', 'degree'], cat: ['general', 'obc', 'scst', 'minority', 'women'], inc: ['below1', 'below2_5', 'below5'], merit: ['between60_75', 'above75'], deadline: 'Academic Year',
+        en: { title: 'Merit & Girl Child Scholarship', sponsor: 'Education Boards', benefit: 'Annual scholarship grant for meritorious students', elig: '60%+ marks and eligible family income.', docs: ['Marks Card', 'Income Certificate', 'Bank Details'], steps: ['Check eligibility', 'Apply online', 'Institute verification'] },
+        kn: { title: 'ಪ್ರತಿಭಾ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿನಿ ವಿದ್ಯಾರ್ಥಿವೇತನ', sponsor: 'ಶಿಕ್ಷಣ ಮಂಡಳಿಗಳು', benefit: 'ಪ್ರತಿಭಾವಂತ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಾರ್ಷಿಕ ಸಹಾಯ', elig: '60%+ ಅಂಕಗಳು ಮತ್ತು ಅರ್ಹ ಆದಾಯ.', docs: ['ಅಂಕಪಟ್ಟಿ', 'ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ', 'ಬ್ಯಾಂಕ್ ವಿವರ'], steps: ['ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ', 'ಆನ್‌ಲೈನ್ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ', 'ದೃಢೀಕರಣ ಪಡೆಯಿರಿ'] },
+        hi: { title: 'मेरिट व बालिका छात्रवृत्ति', sponsor: 'शिक्षा बोर्ड', benefit: 'वार्षिक छात्रवृत्ति अनुदान', elig: '60%+ अंक और पात्र आय।', docs: ['मार्कशीट', 'आय प्रमाणपत्र', 'बैंक विवरण'], steps: ['पात्रता जांचें', 'ऑनलाइन आवेदन करें', 'सत्यापन कराएं'] }
+      },
+      { id: 'frm-1', type: 'farmers', crop: ['seasonal', 'floriculture', 'annual'], land: ['below5', 'below10', 'below25', 'below50', 'below100'], sup: ['income'], deadline: 'Ongoing DBT',
+        en: { title: 'PM-KISAN Samman Nidhi', sponsor: 'Ministry of Agriculture', benefit: '₹6,000/year in 3 installments via DBT', elig: 'Landholding farmer families.', docs: ['RTC / Pahani', 'Bank Passbook'], steps: ['Complete e-KYC', 'Verify land records', 'Get DBT installments'] },
+        kn: { title: 'ಪಿಎಂ-ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ', sponsor: 'ಕೃಷಿ ಸಚಿವಾಲಯ', benefit: 'ವಾರ್ಷಿಕ ₹6,000 ನೇರ ಖಾತೆಗೆ', elig: 'ಭೂಮಿ ಹೊಂದಿರುವ ರೈತ ಕುಟುಂಬಗಳು.', docs: ['RTC / ಪಹಣಿ', 'ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್'], steps: ['e-KYC ಪೂರ್ಣಗೊಳಿಸಿ', 'ಭೂ ದಾಖಲೆ ಪರಿಶೀಲಿಸಿ', 'ಕಂತು ಪಡೆಯಿರಿ'] },
+        hi: { title: 'पीएम-किसान सम्मान निधि', sponsor: 'कृषि मंत्रालय', benefit: '₹6,000/वर्ष त್ ಲಿಂಕ್ ನವೀಕರಿಸಿ.',
+        labels: {
+          schTitle: 'ವಿದ್ಯಾರ್ಥಿವೇತನ ಪರಿಶೀಲನೆ',
+          schEdu: 'ಶಿಕ್ಷಣದ ಹಂತ', schCat: 'ವರ್ಗ', schInc: 'ಕುಟುಂಬದ ಆದಾಯ', schMerit: 'ಅಂಕಗಳು',
+          frmTitle: 'ರೈತರ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳ ಪರಿಶೀಲನೆ',
+          frmCrop: 'ಬೆಳೆ ವರ್ಗ', frmLand: 'ಜಮೀನಿನ ವಿಸ್ತೀರ್ಣ', frmSup: 'ಅಗತ್ಯ ಸಹಾಯ',
+          busTitle: 'ವ್ಯಾಪಾರ ಮತ್ತು ಸ್ವ-ಉದ್ಯೋಗ ಪರಿಶೀಲನೆ',
+          busStage: 'ಹಂತ', busSector: 'ಕ್ಷೇತ್ರ', busLoc: 'ಸ್ಥಳ', busCat: 'ವರ್ಗ', busLoan: 'ಸಾಲದ ಮೊತ್ತ',
+          bplTitle: 'ಬಿಪಿಎಲ್ ಕಾರ್ಡ್ ಸೌಲಭ್ಯಗಳ ಪರಿಶೀಲನೆ',
+          bplCard: 'ಕಾರ್ಡ್ ಪ್ರಕಾರ', bplMember: 'ಸದಸ್ಯರು', bplSup: 'ಸೌಲಭ್ಯ'
+        },
+        opts: {
+          schEdu: { all: 'ಎಲ್ಲಾ ಹಂತಗಳು', primary: 'ಶಾಲೆ (1–10)', pu: 'ಪಿಯುಸಿ (11–12)', diploma: 'ಡಿಪ್ಲೊಮಾ / ಐಟಿಐ', degree: 'ಪದವಿ' },
+          schCat: { all: 'ಎಲ್ಲಾ ವರ್ಗಗಳು', general: 'ಸಾಮಾನ್ಯ', obc: 'ಒಬಿಸಿ', scst: 'ಎಸ್‌ಸಿ / ಎಸ್‌ಟಿ', minority: 'ಅಲ್ಪಸಂಖ್ಯಾತರು', women: 'ಮಹಿಳೆ / ವಿದ್ಯಾರ್ಥಿನಿ' },
+          schInc: { all: 'ಎಲ್ಲಾ ಆದಾಯ', below1: '₹1L ಕಡಿಮೆ', below2_5: '₹2.5L ಕಡಿಮೆ', below5: '₹5L ಕಡಿಮೆ', above5: '₹5L ಹೆಚ್ಚು' },
+          schMerit: { all: 'ಎಲ್ಲಾ ಅಂಕಗಳು', below60: '60% ಕಡಿಮೆ', between60_75: '60%–75%', above75: '75% ಹೆಚ್ಚು' },
+          frmCrop: { all: 'ಎಲ್ಲಾ ಬೆಳೆಗಳು', seasonal: 'ಋತುಮಾನದ ಬೆಳೆಗಳು', floriculture: 'ಪುಷ್ಪಕೃಷಿ (ಹೂವು)', annual: 'ವಾರ್ಷಿಕ ಬೆಳೆಗಳು' },
+          frmLand: { all: 'ಯಾವುದೇ ವಿಸ್ತೀರ್ಣ', below5: '5 ಎಕರೆ ಒಳಗೆ', below10: '10 ಎಕರೆ ಒಳಗೆ', below25: '25 ಎಕರೆ ಒಳಗೆ', below50: '50 ಎಕರೆ ಒಳಗೆ', below100: '100 ಎಕರೆ ಒಳಗೆ' },
+          frmSup: { all: 'ಎಲ್ಲಾ ಸಹಾಯ', income: 'ಆದಾಯ ಬೆಂಬಲ', insurance: 'ಬೆಳೆ ವಿಮೆ', irrigation: 'ನೀರಾವರಿ / ಹನಿ', equipment: 'ಯಂತ್ರೋಪಕರಣ' },
+          busStage: { all: 'ಎಲ್ಲಾ ಹಂತಗಳು', new: 'ಹೊಸ ಉದ್ಯಮ', existing: 'ವಿಸ್ತರಣೆ' },
+          busSector: { all: 'ಎಲ್ಲಾ ಕ್ಷೇತ್ರಗಳು', manufacturing: 'ಉತ್ಪಾದನೆ', service: 'ಸೇವೆ / ಅಂಗಡಿ', street: 'ಬೀದಿ ಬದಿ ವ್ಯಾಪಾರಿ' },
+          busLoc: { all: 'ಗ್ರಾಮೀಣ ಮತ್ತು ನಗರ', rural: 'ಗ್ರಾಮೀಣ', urban: 'ನಗರ' },
+          busCat: { all: 'ಎಲ್ಲಾ ವರ್ಗಗಳು', general: 'ಸಾಮಾನ್ಯ', scst: 'ಎಸ್‌ಸಿ / ಎಸ್‌ಟಿ', obc: 'ಒಬಿಸಿ', minority: 'ಅಲ್ಪಸಂಖ್ಯಾತರು', women: 'ಮಹಿಳೆ' },
+          busLoan: { all: 'ಯಾವುದೇ ಮೊತ್ತ', up50k: '₹50K ವರೆಗೆ', up10l: '₹10L ವರೆಗೆ', mid10_50l: '₹10L–₹50L', above50l: '₹50L ಹೆಚ್ಚು' },
+          bplCard: { all: 'ಎಲ್ಲಾ ಕಾರ್ಡ್', bpl: 'ಬಿಪಿಎಲ್', aay: 'ಅಂತ್ಯೋದಯ (AAY)' },
+          bplMember: { all: 'ಎಲ್ಲಾ ಸದಸ್ಯರು', family: 'ಕುಟುಂಬ', woman: 'ಯಜಮಾನಿ', senior: 'ಹಿರಿಯರು', student: 'ವಿದ್ಯಾರ್ಥಿ', unemployed: 'ನಿರುದ್ಯೋಗಿ ಪದವೀಧರ' },
+          bplSup: { all: 'ಎಲ್ಲಾ ಸೌಲಭ್ಯ', food: 'ಪಡಿತರ / ಆಹಾರ', cash: 'ನಗದು / ಡಿಬಿಟಿ', energy: 'ವಿದ್ಯುತ್ / ಗ್ಯಾಸ್', travel: 'ಉಚಿತ ಪ್ರಯಾಣ' }
+        }
+      },
+      hi: {
+        brand: 'सहायता पोर्टल',
+        tagline: 'सरकारी योजना और छात्रवृत्ति पात्रता जांच',
+        nav: { home: 'होम', scholarships: 'छात्रवृत्ति', farmers: 'किसान', business: 'व्यापार', bpl: 'बीपीएल', saved: 'सहेजी गई' },
+        heroBadge: 'भारत और कर्नाटक नागरिक सहायता पोर्टल',
+        heroTitle: 'अपने लिए सही सरकारी योजनाएं और छात्रवृत्ति खोजें',
+        heroSub: 'शिक्षा, कृषि, व्यापार और बीपीएल कल्याण योजनाओं के लिए हिंदी, कन्नड़ और अंग्रेजी में पात्रता जांचें।',
+        chooseCat: 'पात्रता जांचने के लिए श्रेणी चुनें',
+        cards: {
+          scholarships: ['छात्रवृत्ति पात्रता जांच', 'स्कूल से डिग्री स्तर तक की राज्य और केंद्र छात्रवृत्तियां।', 'जांचें'],
+          farmers: ['किसान योजना जांच', 'फसल बीमा, ड्रिप सिंचाई, पीएम-किसान और बागवानी सब्सिडी।', 'जांचें'],
+          business: ['व्यापार और स्वरोजगार', 'PMEGP, मुद्रा लोन, पीएम स्वनिधि और स्टैंड-अप इंडिया।', 'जांचें'],
+          bpl: ['बीपीएल कार्ड धारक लाभ', 'अन्न भाग्य, गृह लक्ष्मी, गृह ज्योति, शक्ति और युवा निधि।', 'जांचें']
+        },
+        reset: 'फ़िल्टर रीसेट करें', showing: 'दिखा रहे हैं', schemes: 'योजनाएं',
+        save: 'सहेजें', saved: 'सहेजा गया', howToApply: 'आवेदन कैसे करें', close: 'बंद करें',
+        benefit: 'लाभ / सब्सिडी', elig: 'पात्रता', docs: 'आवश्यक दस्तावेज़', steps: 'आवेदन चरण',
+        noRes: 'कोई योजना मेल नहीं खाती।', noResHint: 'फ़िल्टर बदलें या रीसेट करें।',
+        noSaved: 'कोई योजना सहेजी नहीं गई है', noSavedDesc: 'बाद में देखने के लिए योजनाओं को बुकमार्क करें।',
+        explore: 'योजनाएं देखें', matched: 'मिलान',
+        ekycTitle: 'महत्वपूर्ण e-KYC अनुस्मारक',
+        ekycText: 'बिना रुकावट राशन और DBT लाभ के लिए राशन कार्ड e-KYC और बैंक लिंक अपडेट रखें।',
+        labels: {
+          schTitle: 'छात्रवृत्ति जांच (डिग्री तक)',
+          schEdu: 'शिक्षा स्तर', schCat: 'वर्ग', schInc: 'पारिवारिक आय', schMerit: 'अंक %',
+          frmTitle: 'किसान सरकारी योजना जांच',
+          frmCrop: 'फसल श्रेणी', frmLand: 'भूमि क्षेत्र (एकड़)', frmSup: 'आवश्यक सहायता',
+          busTitle: 'व्यापार और स्वरोजगार जांच',
+          busStage: 'चरण', busSector: 'क्षेत्र', busLoc: 'स्थान', busCat: 'वर्ग', busLoan: 'ऋण राशि',
+          bplTitle: 'बीपीएल कार्ड धारक लाभ जांच',
+          bplCard: 'कार्ड प्रकार', bplMember: 'सदस्य', bplSup: 'सहायता क्षेत्र'
+        },
+        opts: {
+          schEdu: { all: 'सभी स्तर', primary: 'स्कूल (1–10)', pu: '11वीं–12वीं', diploma: 'डिप्लोमा / आईटीआई', degree: 'डिग्री' },
+          schCat: { all: 'सभी वर्ग', general: 'सामान्य', obc: 'ओबीसी', scst: 'एससी / एसटी', minority: 'अल्पसंख्यक', women: 'महिला / छात्रा' },
+          schInc: { all: 'सभी आय', below1: '₹1L से कम', below2_5: '₹2.5L से कम', below5: '₹5L से कम', above5: '₹5L से अधिक' },
+          schMerit: { all: 'सभी %', below60: '60% से कम', between60_75: '60%–75%', above75: '75% से अधिक' },
+          frmCrop: { all: 'सभी फसलें', seasonal: 'मौसमी फसल', floriculture: 'फूलों की खेती', annual: 'वार्षिक फसल' },
+          frmLand: { all: 'कोई भी आकार', below5: '5 एकड़ से कम', below10: '10 एकड़ से कम', below25: '25 एकड़ से कम', below50: '50 एकड़ से कम', below100: '100 एकड़ से कम' },
+          frmSup: { all: 'सभी सहायता', income: 'आय सहायता', insurance: 'फसल बीमा', irrigation: 'ड्रिप सिंचाई', equipment: 'उपकरण' },
+          busStage: { all: 'सभी चरण', new: 'नया स्टार्टअप', existing: 'व्यापार विस्तार' },
+          busSector: { all: 'सभी क्षेत्र', manufacturing: 'विनिर्माण', service: 'सेवा / दुकान', street: 'स्ट्रीट वेंडर' },
+          busLoc: { all: 'ग्रामीण और शहरी', rural: 'ग्रामीण', urban: 'शहरी' },
+          busCat: { all: 'सभी वर्ग', general: 'सामान्य', scst: 'एससी / एसटी', obc: 'ओबीसी', minority: 'अल्पसंख्यक', women: 'महिला' },
+          busLoan: { all: 'कोई भी राशि', up50k: '₹50K तक', up10l: '₹10L तक', mid10_50l: '₹10L–₹50L', above50l: '₹50L से अधिक' },
+          bplCard: { all: 'सभी कार्ड', bpl: 'बीपीएल', aay: 'अंत्योदय (AAY)' },
+          bplMember: { all: 'सभी प्रोफ़ाइल', family: 'परिवार', woman: 'महिला मुखिया', senior: 'वरिष्ठ नागरिक', student: 'छात्र / युवा', unemployed: 'बेरोजगार स्नातक' },
+          bplSup: { all: 'सभी क्षेत्र', food: 'राशन / भोजन', cash: 'नकद / DBT', energy: 'बिजली / गैस', travel: 'निःशुल्क यात्रा' }
+        }
+      }
+    };
+
+    var SCHEMES = [
+      { id: 'sch-1', type: 'scholarships', edu: ['pu', 'diploma', 'degree'], cat: ['scst', 'obc', 'minority', 'general', 'women'], inc: ['below1', 'below2_5'], merit: ['below60', 'between60_75', 'above75'], deadline: 'Annual',
+        en: { title: 'Post-Matric Scholarship', sponsor: 'Social Welfare Dept', benefit: 'Tuition fee support + maintenance allowance', elig: 'PU, Diploma, or Degree student within income limit.', docs: ['Income & Category Certificate', 'Marks Card', 'Bank Passbook'], steps: ['Register on portal', 'Verify institute details', 'Submit & track'] },
+        kn: { title: 'ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ', sponsor: 'ಸಮಾಜ ಕಲ್ಯಾಣ ಇಲಾಖೆ', benefit: 'ಬೋಧನಾ ಶುಲ್ಕ + ನಿರ್ವಹಣಾ ಭತ್ಯೆ', elig: 'ಪಿಯು, ಡಿಪ್ಲೊಮಾ, ಪದವಿ ವಿದ್ಯಾರ್ಥಿಗಳು.', docs: ['ಆದಾಯ ಮತ್ತು ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ', 'ಅಂಕಪಟ್ಟಿ', 'ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್'], steps: ['ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಂದಾಯಿಸಿ', 'ವಿವರ ದೃಢೀಕರಿಸಿ', 'ಅರ್ಜಿ ಸಲ್ಲಿಸಿ'] },
+        hi: { title: 'पोस्ट-मैट्रिक छात्रवृत्ति', sponsor: 'समाज कल्याण विभाग', benefit: 'ट्यूशन शुल्क + रखरखाव भत्ता', elig: '11वीं, डिप्लोमा या डिग्री छात्र।', docs: ['आय व वर्ग प्रमाणपत्र', 'मार्कशीट', 'बैंक पासबुक'], steps: ['पोर्टल पर पंजीकरण करें', 'सत्यापन कराएं', 'आवेदन जमा करें'] }
+      },
+      { id: 'sch-2', type: 'scholarships', edu: ['primary', 'pu', 'diploma', 'degree'], cat: ['general', 'obc', 'scst', 'minority', 'women'], inc: ['below1', 'below2_5', 'below5'], merit: ['between60_75', 'above75'], deadline: 'Academic Year',
+        en: { title: 'Merit & Girl Child Scholarship', sponsor: 'Education Boards', benefit: 'Annual scholarship grant for meritorious students', elig: '60%+ marks and eligible family income.', docs: ['Marks Card', 'Income Certificate', 'Bank Details'], steps: ['Check eligibility', 'Apply online', 'Institute verification'] },
+        kn: { title: 'ಪ್ರತಿಭಾ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿನಿ ವಿದ್ಯಾರ್ಥಿವೇತನ', sponsor: 'ಶಿಕ್ಷಣ ಮಂಡಳಿಗಳು', benefit: 'ಪ್ರತಿಭಾವಂತ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಾರ್ಷಿಕ ಸಹಾಯ', elig: '60%+ ಅಂಕಗಳು ಮತ್ತು ಅರ್ಹ ಆದಾಯ.', docs: ['ಅಂಕಪಟ್ಟಿ', 'ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ', 'ಬ್ಯಾಂಕ್ ವಿವರ'], steps: ['ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ', 'ಆನ್‌ಲೈನ್ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ', 'ದೃಢೀಕರಣ ಪಡೆಯಿರಿ'] },
+        hi: { title: 'मेरिट व बालिका छात्रवृत्ति', sponsor: 'शिक्षा बोर्ड', benefit: 'वार्षिक छात्रवृत्ति अनुदान', elig: '60%+ अंक और पात्र आय।', docs: ['मार्कशीट', 'आय प्रमाणपत्र', 'बैंक विवरण'], steps: ['पात्रता जांचें', 'ऑनलाइन आवेदन करें', 'सत्यापन कराएं'] }
+      },
+      { id: 'frm-1', type: 'farmers', crop: ['seasonal', 'floriculture', 'annual'], land: ['below5', 'below10', 'below25', 'below50', 'below100'], sup: ['income'], deadline: 'Ongoing DBT',
+        en: { title: 'PM-KISAN Samman Nidhi', sponsor: 'Ministry of Agriculture', benefit: '₹6,000/year in 3 installments via DBT', elig: 'Landholding farmer families.', docs: ['RTC / Pahani', 'Bank Passbook'], steps: ['Complete e-KYC', 'Verify land records', 'Get DBT installments'] },
+        kn: { title: 'ಪಿಎಂ-ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ', sponsor: 'ಕೃಷಿ ಸಚಿವಾಲಯ', benefit: 'ವಾರ್ಷಿಕ ₹6,000 ನೇರ ಖಾತೆಗೆ', elig: 'ಭೂಮಿ ಹೊಂದಿರುವ ರೈತ ಕುಟುಂಬಗಳು.', docs: ['RTC / ಪಹಣಿ', 'ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್'], steps: ['e-KYC ಪೂರ್ಣಗೊಳಿಸಿ', 'ಭೂ ದಾಖಲೆ ಪರಿಶೀಲಿಸಿ', 'ಕಂತು ಪಡೆಯಿರಿ'] },
+        hi: { title: 'पीएम-किसान सम्मान निधि', sponsor: 'कृषि मंत्रालय', benefit: '₹6,000/वर्ष त್ ಲಿಂಕ್ ನವೀಕರಿಸಿ.',
+        labels: {
+          schTitle: 'ವಿದ್ಯಾರ್ಥಿವೇತನ ಪರಿಶೀಲನೆ',
+          schEdu: 'ಶಿಕ್ಷಣದ ಹಂತ', schCat: 'ವರ್ಗ', schInc: 'ಕುಟುಂಬದ ಆದಾಯ', schMerit: 'ಅಂಕಗಳು',
+          frmTitle: 'ರೈತರ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳ ಪರಿಶೀಲನೆ',
+          frmCrop: 'ಬೆಳೆ ವರ್ಗ', frmLand: 'ಜಮೀನಿನ ವಿಸ್ತೀರ್ಣ', frmSup: 'ಅಗತ್ಯ ಸಹಾಯ',
+          busTitle: 'ವ್ಯಾಪಾರ ಮತ್ತು ಸ್ವ-ಉದ್ಯೋಗ ಪರಿಶೀಲನೆ',
+          busStage: 'ಹಂತ', busSector: 'ಕ್ಷೇತ್ರ', busLoc: 'ಸ್ಥಳ', busCat: 'ವರ್ಗ', busLoan: 'ಸಾಲದ ಮೊತ್ತ',
+          bplTitle: 'ಬಿಪಿಎಲ್ ಕಾರ್ಡ್ ಸೌಲಭ್ಯಗಳ ಪರಿಶೀಲನೆ',
+          bplCard: 'ಕಾರ್ಡ್ ಪ್ರಕಾರ', bplMember: 'ಸದಸ್ಯರು', bplSup: 'ಸೌಲಭ್ಯ'
+        },
+        opts: {
+          schEdu: { all: 'ಎಲ್ಲಾ ಹಂತಗಳು', primary: 'ಶಾಲೆ (1–10)', pu: 'ಪಿಯುಸಿ (11–12)', diploma: 'ಡಿಪ್ಲೊಮಾ / ಐಟಿಐ', degree: 'ಪದವಿ' },
+          schCat: { all: 'ಎಲ್ಲಾ ವರ್ಗಗಳು', general: 'ಸಾಮಾನ್ಯ', obc: 'ಒಬಿಸಿ', scst: 'ಎಸ್‌ಸಿ / ಎಸ್‌ಟಿ', minority: 'ಅಲ್ಪಸಂಖ್ಯಾತರು', women: 'ಮಹಿಳೆ / ವಿದ್ಯಾರ್ಥಿನಿ' },
+          schInc: { all: 'ಎಲ್ಲಾ ಆದಾಯ', below1: '₹1L ಕಡಿಮೆ', below2_5: '₹2.5L ಕಡಿಮೆ', below5: '₹5L ಕಡಿಮೆ', above5: '₹5L ಹೆಚ್ಚು' },
+          schMerit: { all: 'ಎಲ್ಲಾ ಅಂಕಗಳು', below60: '60% ಕಡಿಮೆ', between60_75: '60%–75%', above75: '75% ಹೆಚ್ಚು' },
+          frmCrop: { all: 'ಎಲ್ಲಾ ಬೆಳೆಗಳು', seasonal: 'ಋತುಮಾನದ ಬೆಳೆಗಳು', floriculture: 'ಪುಷ್ಪಕೃಷಿ (ಹೂವು)', annual: 'ವಾರ್ಷಿಕ ಬೆಳೆಗಳು' },
+          frmLand: { all: 'ಯಾವುದೇ ವಿಸ್ತೀರ್ಣ', below5: '5 ಎಕರೆ ಒಳಗೆ', below10: '10 ಎಕರೆ ಒಳಗೆ', below25: '25 ಎಕರೆ ಒಳಗೆ', below50: '50 ಎಕರೆ ಒಳಗೆ', below100: '100 ಎಕರೆ ಒಳಗೆ' },
+          frmSup: { all: 'ಎಲ್ಲಾ ಸಹಾಯ', income: 'ಆದಾಯ ಬೆಂಬಲ', insurance: 'ಬೆಳೆ ವಿಮೆ', irrigation: 'ನೀರಾವರಿ / ಹನಿ', equipment: 'ಯಂತ್ರೋಪಕರಣ' },
+          busStage: { all: 'ಎಲ್ಲಾ ಹಂತಗಳು', new: 'ಹೊಸ ಉದ್ಯಮ', existing: 'ವಿಸ್ತರಣೆ' },
+          busSector: { all: 'ಎಲ್ಲಾ ಕ್ಷೇತ್ರಗಳು', manufacturing: 'ಉತ್ಪಾದನೆ', service: 'ಸೇವೆ / ಅಂಗಡಿ', street: 'ಬೀದಿ ಬದಿ ವ್ಯಾಪಾರಿ' },
+          busLoc: { all: 'ಗ್ರಾಮೀಣ ಮತ್ತು ನಗರ', rural: 'ಗ್ರಾಮೀಣ', urban: 'ನಗರ' },
+          busCat: { all: 'ಎಲ್ಲಾ ವರ್ಗಗಳು', general: 'ಸಾಮಾನ್ಯ', scst: 'ಎಸ್‌ಸಿ / ಎಸ್‌ಟಿ', obc: 'ಒಬಿಸಿ', minority: 'ಅಲ್ಪಸಂಖ್ಯಾತರು', women: 'ಮಹಿಳೆ' },
+          busLoan: { all: 'ಯಾವುದೇ ಮೊತ್ತ', up50k: '₹50K ವರೆಗೆ', up10l: '₹10L ವರೆಗೆ', mid10_50l: '₹10L–₹50L', above50l: '₹50L ಹೆಚ್ಚು' },
+          bplCard: { all: 'ಎಲ್ಲಾ ಕಾರ್ಡ್', bpl: 'ಬಿಪಿಎಲ್', aay: 'ಅಂತ್ಯೋದಯ (AAY)' },
+          bplMember: { all: 'ಎಲ್ಲಾ ಸದಸ್ಯರು', family: 'ಕುಟುಂಬ', woman: 'ಯಜಮಾನಿ', senior: 'ಹಿರಿಯರು', student: 'ವಿದ್ಯಾರ್ಥಿ', unemployed: 'ನಿರುದ್ಯೋಗಿ ಪದವೀಧರ' },
+          bplSup: { all: 'ಎಲ್ಲಾ ಸೌಲಭ್ಯ', food: 'ಪಡಿತರ / ಆಹಾರ', cash: 'ನಗದು / ಡಿಬಿಟಿ', energy: 'ವಿದ್ಯುತ್ / ಗ್ಯಾಸ್', travel: 'ಉಚಿತ ಪ್ರಯಾಣ' }
+        }
+      },
+      hi: {
+        brand: 'सहायता पोर्टल',
+        tagline: 'सरकारी योजना और छात्रवृत्ति पात्रता जांच',
+        nav: { home: 'होम', scholarships: 'छात्रवृत्ति', farmers: 'किसान', business: 'व्यापार', bpl: 'बीपीएल', saved: 'सहेजी गई' },
+        heroBadge: 'भारत और कर्नाटक नागरिक सहायता पोर्टल',
+        heroTitle: 'अपने लिए सही सरकारी योजनाएं और छात्रवृत्ति खोजें',
+        heroSub: 'शिक्षा, कृषि, व्यापार और बीपीएल कल्याण योजनाओं के लिए हिंदी, कन्नड़ और अंग्रेजी में पात्रता जांचें।',
+        chooseCat: 'पात्रता जांचने के लिए श्रेणी चुनें',
+        cards: {
+          scholarships: ['छात्रवृत्ति पात्रता जांच', 'स्कूल से डिग्री स्तर तक की राज्य और केंद्र छात्रवृत्तियां।', 'जांचें'],
+          farmers: ['किसान योजना जांच', 'फसल बीमा, ड्रिप सिंचाई, पीएम-किसान और बागवानी सब्सिडी।', 'जांचें'],
+          business: ['व्यापार और स्वरोजगार', 'PMEGP, मुद्रा लोन, पीएम स्वनिधि और स्टैंड-अप इंडिया।', 'जांचें'],
+          bpl: ['बीपीएल कार्ड धारक लाभ', 'अन्न भाग्य, गृह लक्ष्मी, गृह ज्योति, शक्ति और युवा निधि।', 'जांचें']
+        },
+        reset: 'फ़िल्टर रीसेट करें', showing: 'दिखा रहे हैं', schemes: 'योजनाएं',
+        save: 'सहेजें', saved: 'सहेजा गया', howToApply: 'आवेदन कैसे करें', close: 'बंद करें',
+        benefit: 'लाभ / सब्सिडी', elig: 'पात्रता', docs: 'आवश्यक दस्तावेज़', steps: 'आवेदन चरण',
+        noRes: 'कोई योजना मेल नहीं खाती।', noResHint: 'फ़िल्टर बदलें या रीसेट करें।',
+        noSaved: 'कोई योजना सहेजी नहीं गई है', noSavedDesc: 'बाद में देखने के लिए योजनाओं को बुकमार्क करें।',
+        explore: 'योजनाएं देखें', matched: 'मिलान',
+        ekycTitle: 'महत्वपूर्ण e-KYC अनुस्मारक',
+        ekycText: 'बिना रुकावट राशन और DBT लाभ के लिए राशन कार्ड e-KYC और बैंक लिंक अपडेट रखें।',
+        labels: {
+          schTitle: 'छात्रवृत्ति जांच (डिग्री तक)',
+          schEdu: 'शिक्षा स्तर', schCat: 'वर्ग', schInc: 'पारिवारिक आय', schMerit: 'अंक %',
+          frmTitle: 'किसान सरकारी योजना जांच',
+          frmCrop: 'फसल श्रेणी', frmLand: 'भूमि क्षेत्र (एकड़)', frmSup: 'आवश्यक सहायता',
+          busTitle: 'व्यापार और स्वरोजगार जांच',
+          busStage: 'चरण', busSector: 'क्षेत्र', busLoc: 'स्थान', busCat: 'वर्ग', busLoan: 'ऋण राशि',
+          bplTitle: 'बीपीएल कार्ड धारक लाभ जांच',
+          bplCard: 'कार्ड प्रकार', bplMember: 'सदस्य', bplSup: 'सहायता क्षेत्र'
+        },
+        opts: {
+          schEdu: { all: 'सभी स्तर', primary: 'स्कूल (1–10)', pu: '11वीं–12वीं', diploma: 'डिप्लोमा / आईटीआई', degree: 'डिग्री' },
+          schCat: { all: 'सभी वर्ग', general: 'सामान्य', obc: 'ओबीसी', scst: 'एससी / एसटी', minority: 'अल्पसंख्यक', women: 'महिला / छात्रा' },
+          schInc: { all: 'सभी आय', below1: '₹1L से कम', below2_5: '₹2.5L से कम', below5: '₹5L से कम', above5: '₹5L से अधिक' },
+          schMerit: { all: 'सभी %', below60: '60% से कम', between60_75: '60%–75%', above75: '75% से अधिक' },
+          frmCrop: { all: 'सभी फसलें', seasonal: 'मौसमी फसल', floriculture: 'फूलों की खेती', annual: 'वार्षिक फसल' },
+          frmLand: { all: 'कोई भी आकार', below5: '5 एकड़ से कम', below10: '10 एकड़ से कम', below25: '25 एकड़ से कम', below50: '50 एकड़ से कम', below100: '100 एकड़ से कम' },
+          frmSup: { all: 'सभी सहायता', income: 'आय सहायता', insurance: 'फसल बीमा', irrigation: 'ड्रिप सिंचाई', equipment: 'उपकरण' },
+          busStage: { all: 'सभी चरण', new: 'नया स्टार्टअप', existing: 'व्यापार विस्तार' },
+          busSector: { all: 'सभी क्षेत्र', manufacturing: 'विनिर्माण', service: 'सेवा / दुकान', street: 'स्ट्रीट वेंडर' },
+          busLoc: { all: 'ग्रामीण और शहरी', rural: 'ग्रामीण', urban: 'शहरी' },
+          busCat: { all: 'सभी वर्ग', general: 'सामान्य', scst: 'एससी / एसटी', obc: 'ओबीसी', minority: 'अल्पसंख्यक', women: 'महिला' },
+          busLoan: { all: 'कोई भी राशि', up50k: '₹50K तक', up10l: '₹10L तक', mid10_50l: '₹10L–₹50L', above50l: '₹50L से अधिक' },
+          bplCard: { all: 'सभी कार्ड', bpl: 'बीपीएल', aay: 'अंत्योदय (AAY)' },
+          bplMember: { all: 'सभी प्रोफ़ाइल', family: 'परिवार', woman: 'महिला मुखिया', senior: 'वरिष्ठ नागरिक', student: 'छात्र / युवा', unemployed: 'बेरोजगार स्नातक' },
+          bplSup: { all: 'सभी क्षेत्र', food: 'राशन / भोजन', cash: 'नकद / DBT', energy: 'बिजली / गैस', travel: 'निःशुल्क यात्रा' }
+        }
+      }
+    };
+
+    var SCHEMES = [
+      { id: 'sch-1', type: 'scholarships', edu: ['pu', 'diploma', 'degree'], cat: ['scst', 'obc', 'minority', 'general', 'women'], inc: ['below1', 'below2_5'], merit: ['below60', 'between60_75', 'above75'], deadline: 'Annual',
+        en: { title: 'Post-Matric Scholarship', sponsor: 'Social Welfare Dept', benefit: 'Tuition fee support + maintenance allowance', elig: 'PU, Diploma, or Degree student within income limit.', docs: ['Income & Category Certificate', 'Marks Card', 'Bank Passbook'], steps: ['Register on portal', 'Verify institute details', 'Submit & track'] },
+        kn: { title: 'ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ', sponsor: 'ಸಮಾಜ ಕಲ್ಯಾಣ ಇಲಾಖೆ', benefit: 'ಬೋಧನಾ ಶುಲ್ಕ + ನಿರ್ವಹಣಾ ಭತ್ಯೆ', elig: 'ಪಿಯು, ಡಿಪ್ಲೊಮಾ, ಪದವಿ ವಿದ್ಯಾರ್ಥಿಗಳು.', docs: ['ಆದಾಯ ಮತ್ತು ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ', 'ಅಂಕಪಟ್ಟಿ', 'ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್'], steps: ['ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಂದಾಯಿಸಿ', 'ವಿವರ ದೃಢೀಕರಿಸಿ', 'ಅರ್ಜಿ ಸಲ್ಲಿಸಿ'] },
+        hi: { title: 'पोस्ट-मैट्रिक छात्रवृत्ति', sponsor: 'समाज कल्याण विभाग', benefit: 'ट्यूशन शुल्क + रखरखाव भत्ता', elig: '11वीं, डिप्लोमा या डिग्री छात्र।', docs: ['आय व वर्ग प्रमाणपत्र', 'मार्कशीट', 'बैंक पासबुक'], steps: ['पोर्टल पर पंजीकरण करें', 'सत्यापन कराएं', 'आवेदन जमा करें'] }
+      },
+      { id: 'sch-2', type: 'scholarships', edu: ['primary', 'pu', 'diploma', 'degree'], cat: ['general', 'obc', 'scst', 'minority', 'women'], inc: ['below1', 'below2_5', 'below5'], merit: ['between60_75', 'above75'], deadline: 'Academic Year',
+        en: { title: 'Merit & Girl Child Scholarship', sponsor: 'Education Boards', benefit: 'Annual scholarship grant for meritorious students', elig: '60%+ marks and eligible family income.', docs: ['Marks Card', 'Income Certificate', 'Bank Details'], steps: ['Check eligibility', 'Apply online', 'Institute verification'] },
+        kn: { title: 'ಪ್ರತಿಭಾ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿನಿ ವಿದ್ಯಾರ್ಥಿವೇತನ', sponsor: 'ಶಿಕ್ಷಣ ಮಂಡಳಿಗಳು', benefit: 'ಪ್ರತಿಭಾವಂತ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಾರ್ಷಿಕ ಸಹಾಯ', elig: '60%+ ಅಂಕಗಳು ಮತ್ತು ಅರ್ಹ ಆದಾಯ.', docs: ['ಅಂಕಪಟ್ಟಿ', 'ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ', 'ಬ್ಯಾಂಕ್ ವಿವರ'], steps: ['ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ', 'ಆನ್‌ಲೈನ್ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ', 'ದೃಢೀಕರಣ ಪಡೆಯಿರಿ'] },
+        hi: { title: 'मेरिट व बालिका छात्रवृत्ति', sponsor: 'शिक्षा बोर्ड', benefit: 'वार्षिक छात्रवृत्ति अनुदान', elig: '60%+ अंक और पात्र आय।', docs: ['मार्कशीट', 'आय प्रमाणपत्र', 'बैंक विवरण'], steps: ['पात्रता जांचें', 'ऑनलाइन आवेदन करें', 'सत्यापन कराएं'] }
+      },
+      { id: 'frm-1', type: 'farmers', crop: ['seasonal', 'floriculture', 'annual'], land: ['below5', 'below10', 'below25', 'below50', 'below100'], sup: ['income'], deadline: 'Ongoing DBT',
+        en: { title: 'PM-KISAN Samman Nidhi', sponsor: 'Ministry of Agriculture', benefit: '₹6,000/year in 3 installments via DBT', elig: 'Landholding farmer families.', docs: ['RTC / Pahani', 'Bank Passbook'], steps: ['Complete e-KYC', 'Verify land records', 'Get DBT installments'] },
+        kn: { title: 'ಪಿಎಂ-ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ', sponsor: 'ಕೃಷಿ ಸಚಿವಾಲಯ', benefit: 'ವಾರ್ಷಿಕ ₹6,000 ನೇರ ಖಾತೆಗೆ', elig: 'ಭೂಮಿ ಹೊಂದಿರುವ ರೈತ ಕುಟುಂಬಗಳು.', docs: ['RTC / ಪಹಣಿ', 'ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್'], steps: ['e-KYC ಪೂರ್ಣಗೊಳಿಸಿ', 'ಭೂ ದಾಖಲೆ ಪರಿಶೀಲಿಸಿ', 'ಕಂತು ಪಡೆಯಿರಿ'] },
         hi: { title: 'पीएम-किसान सम्मान निधि', sponsor: 'कृषि मंत्रालय', benefit: '₹6,000/वर्ष तಲಿಂಕ್ ನವೀಕರಿಸಿ.',
         labels: {
           schTitle: 'ವಿದ್ಯಾರ್ಥಿವೇತನ ಪರಿಶೀಲನೆ',
@@ -1222,4 +1507,236 @@
             seasonal: 'मौसमी फसल (धान, गेहूं, दालें, सब्जियां)',
             floriculture: 'फूलों की खेती / बागवानी',
             annual: 'वार्षिक फसल (गन्ना, कपास, केला, बागान)'
-      <html/>    
+      <html/>    ीन किस्तों में DBT', elig: 'भूमिधारक किसान परिवार।', docs: ['RTC / खतौनी', 'बैंक पासबुक'], steps: ['e-KYC पूरा करें', 'भूमि सत्यापित करें', 'किस्त प्राप्त करें'] }
+      },
+      { id: 'frm-2', type: 'farmers', crop: ['seasonal', 'floriculture', 'annual'], land: ['below5', 'below10', 'below25', 'below50', 'below100'], sup: ['insurance'], deadline: 'Seasonal Cutoff',
+        en: { title: 'PMFBY Crop Insurance', sponsor: 'Agriculture Dept', benefit: 'Low-premium crop insurance against loss', elig: 'Farmers growing notified crops.', docs: ['RTC / Pahani', 'Sowing Proof', 'Bank Passbook'], steps: ['Enroll before cutoff', 'Report loss in 72h', 'Get claim'] },
+        kn: { title: 'ಫಸಲ್ ಬಿಮಾ ಬೆಳೆ ವಿಮೆ', sponsor: 'ಕೃಷಿ ಇಲಾಖೆ', benefit: 'ಬೆಳೆ ನಷ್ಟಕ್ಕೆ ಕಡಿಮೆ ಕಂತಿನ ವಿಮೆ', elig: 'ಅಧಿಸೂಚಿತ ಬೆಳೆ ಬೆಳೆಯುವ ರೈತರು.', docs: ['RTC / ಪಹಣಿ', 'ಬಿತ್ತನೆ ದಾಖಲೆ', 'ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್'], steps: ['ನೋಂದಾಯಿಸಿ', '72 ಗಂಟೆಯಲ್ಲಿ ನಷ್ಟ ತಿಳಿಸಿ', 'ಪರಿಹಾರ ಪಡೆಯಿರಿ'] },
+        hi: { title: 'पीएम फसल बीमा योजना', sponsor: 'कृषि विभाग', benefit: 'कम प्रीमियम में फसल बीमा', elig: 'अधिसूचित फसल उगाने वाले किसान।', docs: ['खतौनी / RTC', 'बुवाई प्रमाण', 'बैंक पासबुक'], steps: ['पंजीकरण करें', '72 घंटे में क्षति सूचना दें', 'दावा प्राप्त करें'] }
+      },
+      { id: 'frm-3', type: 'farmers', crop: ['floriculture', 'annual', 'seasonal'], land: ['below5', 'below10', 'below25', 'below50'], sup: ['irrigation', 'equipment'], deadline: 'Annual Quota',
+        en: { title: 'PMKSY Drip Irrigation & Horticulture', sponsor: 'Horticulture Dept', benefit: 'Subsidy on drip/sprinkler irrigation', elig: 'Farmers with land & water source.', docs: ['RTC / Pahani', 'Water Source Proof', 'Quotation'], steps: ['Apply at office', 'Field inspection', 'Claim subsidy'] },
+        kn: { title: 'ಹನಿ ನೀರಾವರಿ ಮತ್ತು ತೋಟಗಾರಿಕೆ ಸಹಾಯಧನ', sponsor: 'ತೋಟಗಾರಿಕೆ ಇಲಾಖೆ', benefit: 'ಹನಿ/ತುಂತುರು ನೀರಾವರಿಗೆ ಸಹಾಯಧನ', elig: 'ಭೂಮಿ ಮತ್ತು ನೀರಿನ ಮೂಲವಿರುವ ರೈತರು.', docs: ['RTC / ಪಹಣಿ', 'ನೀರಿನ ಮೂಲ ದಾಖಲೆ', 'ದರಪಟ್ಟಿ'], steps: ['ಕಚೇರಿಯಲ್ಲಿ ಅರ್ಜಿ', 'ಸ್ಥಳ ಪರಿಶೀಲನೆ', 'ಸಹಾಯಧನ ಪಡೆಯಿರಿ'] },
+        hi: { title: 'ड्रिप सिंचाई व बागवानी सब्सिडी', sponsor: 'बागवानी विभाग', benefit: 'ड्रिप/स्प्रिंकलर सिंचाई पर सब्सिडी', elig: 'भूमि व जल स्रोत वाले किसान।', docs: ['RTC / खतौनी', 'जल स्रोत प्रमाण', 'कोटेशन'], steps: ['कार्यालय में आवेदन', 'निरीक्षण', 'सब्सिडी प्राप्त करें'] }
+      },
+      { id: 'bus-1', type: 'business', stage: ['new', 'existing'], sector: ['manufacturing', 'service'], loc: ['rural', 'urban'], cat: ['general', 'scst', 'obc', 'minority', 'women'], loan: ['up10l', 'mid10_50l', 'above50l'], deadline: 'Open Online',
+        en: { title: 'PMEGP Margin Money Subsidy', sponsor: 'KVIC / MSME', benefit: '15%–35% subsidy (up to ₹50L Mfg / ₹20L Service)', elig: '18+ years with project report.', docs: ['Project Report (DPR)', 'Education Proof', 'Bank Details'], steps: ['Apply on PMEGP portal', 'Training & bank review', 'Subsidy credit'] },
+        kn: { title: 'PMEGP ಸಹಾಯಧನ ಯೋಜನೆ', sponsor: 'KVIC / MSME', benefit: '15%–35% ಸಹಾಯಧನ', elig: '18+ ವಯಸ್ಸು, ಯೋಜನಾ ವರದಿ.', docs: ['DPR ವರದಿ', 'ವಿದ್ಯಾಭ್ಯಾಸ ದಾಖಲೆ', 'ಬ್ಯಾಂಕ್ ವಿವರ'], steps: ['PMEGP ಪೋರ್ಟಲ್ ಅರ್ಜಿ', 'ತರಬೇತಿ & ಬ್ಯಾಂಕ್ ಪರಿಶೀಲನೆ', 'ಸಹಾಯಧನ'] },
+        hi: { title: 'PMEGP मार्जिन मनी सब्सिडी', sponsor: 'KVIC / MSME', benefit: '15%–35% सब्सिडी', elig: '18+ आयु व परियोजना रिपोर्ट।', docs: ['DPR रिपोर्ट', 'शिक्षा प्रमाण', 'बैंक विवरण'], steps: ['पोर्टल पर आवेदन', 'प्रशिक्षण व बैंक समीक्षा', 'सब्सिडी'] }
+      },
+      { id: 'bus-2', type: 'business', stage: ['new', 'existing'], sector: ['manufacturing', 'service', 'street'], loc: ['rural', 'urban'], cat: ['general', 'scst', 'obc', 'minority', 'women'], loan: ['up50k', 'up10l', 'mid10_50l'], deadline: 'Year-Round',
+        en: { title: 'PM Mudra Yojana', sponsor: 'Banks & NBFCs', benefit: 'Collateral-free small business loans', elig: 'Non-farm micro/small enterprises.', docs: ['ID & Address Proof', 'Business Proof', 'Bank Statement'], steps: ['Prepare plan', 'Apply at bank', 'Loan disbursal'] },
+        kn: { title: 'ಪಿಎಂ ಮುದ್ರಾ ಯೋಜನೆ', sponsor: 'ಬ್ಯಾಂಕ್‌ಗಳು', benefit: 'ಭದ್ರತಾ ರಹಿತ ಸಣ್ಣ ವ್ಯಾಪಾರ ಸಾಲ', elig: 'ಕೃಷಿಯೇತರ ಸಣ್ಣ ಉದ್ಯಮಿಗಳು.', docs: ['ಗುರುತು ದಾಖಲೆ', 'ವ್ಯಾಪಾರ ದಾಖಲೆ', 'ಬ್ಯಾಂಕ್ ಸ್ಟೇಟ್‌ಮೆಂಟ್'], steps: ['ಯೋಜನೆ ತಯಾರಿಸಿ', 'ಬ್ಯಾಂಕ್ ಅರ್ಜಿ', 'ಸಾಲ ಪಡೆಯಿರಿ'] },
+        hi: { title: 'पीएम मुद्रा योजना', sponsor: 'बैंक व NBFC', benefit: 'बिना गारंटी छोटा व्यवसाय ऋण', elig: 'गैर-कृषि सूक्ष्म उद्यम।', docs: ['पहचान प्रमाण', 'व्यवसाय प्रमाण', 'बैंक स्टेटमेंट'], steps: ['योजना बनाएं', 'बैंक आवेदन', 'ऋण प्राप्त करें'] }
+      },
+      { id: 'bus-3', type: 'business', stage: ['new', 'existing'], sector: ['street'], loc: ['urban'], cat: ['general', 'scst', 'obc', 'minority', 'women'], loan: ['up50k'], deadline: 'Active',
+        en: { title: 'PM SVANidhi Street Vendor Loan', sponsor: 'MoHUA', benefit: 'Working capital loans + cashback', elig: 'Urban street vendors with certificate/LoR.', docs: ['Vending Certificate', 'Bank Account'], steps: ['Verify status', 'Apply loan', 'Repay on time'] },
+        kn: { title: 'ಪಿಎಂ ಸ್ವನಿಧಿ ಬೀದಿ ಬದಿ ವ್ಯಾಪಾರಿ ಸಾಲ', sponsor: 'ನಗರ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ', benefit: 'ದುಡಿಯುವ ಬಂಡವಾಳ ಸಾಲ + ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್', elig: 'ನಗರ ಬೀದಿ ಬದಿ ವ್ಯಾಪಾರಿಗಳು.', docs: ['ವ್ಯಾಪಾರ ಪ್ರಮಾಣಪತ್ರ', 'ಬ್ಯಾಂಕ್ ಖಾತೆ'], steps: ['ವಿವರ ದೃಢೀಕರಿಸಿ', 'ಅರ್ಜಿ ಸಲ್ಲಿಸಿ', 'ಮರುಪಾವತಿ'] },
+        hi: { title: 'पीएम स्वनिधि स्ट्रीट वेंडर ऋण', sponsor: 'MoHUA', benefit: 'कार्यशील पूंजी ऋण + कैशबैक', elig: 'शहरी स्ट्रीट वेंडर।', docs: ['वेंडर प्रमाणपत्र', 'बैंक खाता'], steps: ['सत्यापन करें', 'आवेदन करें', 'समय पर भुगतान करें'] }
+      },
+      { id: 'bpl-1', type: 'bpl', card: ['bpl', 'aay'], member: ['family', 'woman', 'senior'], sup: ['food'], deadline: 'Monthly',
+        en: { title: 'Anna Bhagya & Ration Support', sponsor: 'Food & Civil Supplies', benefit: 'Free ration / DBT support for BPL & AAY', elig: 'Active BPL or AAY cardholders.', docs: ['Ration Card', 'e-KYC', 'Bank Account'], steps: ['Complete e-KYC', 'Keep bank linked', 'Receive monthly benefit'] },
+        kn: { title: 'ಅನ್ನಭಾಗ್ಯ ಪಡಿತರ ಸೌಲಭ್ಯ', sponsor: 'ಆಹಾರ ಇಲಾಖೆ', benefit: 'ಬಿಪಿಎಲ್ / ಅಂತ್ಯೋದಯಕ್ಕೆ ಪಡಿತರ / ಡಿಬಿಟಿ', elig: 'ಮಾನ್ಯ ಬಿಪಿಎಲ್ ಅಥವಾ ಅಂತ್ಯೋದಯ ಕಾರ್ಡ್.', docs: ['ರೇಷನ್ ಕಾರ್ಡ್', 'e-KYC', 'ಬ್ಯಾಂಕ್ ಖಾತೆ'], steps: ['e-KYC ಪೂರ್ಣಗೊಳಿಸಿ', 'ಬ್ಯಾಂಕ್ ಲಿಂಕ್', 'ಮಾಸಿಕ ಸೌಲಭ್ಯ'] },
+        hi: { title: 'अन्न भाग्य व राशन सहायता', sponsor: 'खाद्य विभाग', benefit: 'BPL/AAY परिवारों को राशन / DBT', elig: 'वैध BPL या AAY कार्ड।', docs: ['राशन कार्ड', 'e-KYC', 'बैंक खाता'], steps: ['e-KYC पूरा करें', 'बैंक लिंक रखें', 'मासिक लाभ लें'] }
+      },
+      { id: 'bpl-2', type: 'bpl', card: ['bpl', 'aay'], member: ['woman'], sup: ['cash'], deadline: 'Monthly DBT',
+        en: { title: 'Gruha Lakshmi Scheme', sponsor: 'Women & Child Dev.', benefit: '₹2,000/month DBT to woman head', elig: 'Woman head on BPL / AAY card.', docs: ['BPL/AAY Card', 'ID & Bank Passbook'], steps: ['Register online/center', 'Verify bank link', 'Receive ₹2,000/mo'] },
+        kn: { title: 'ಗೃಹಲಕ್ಷ್ಮಿ ಯೋಜನೆ', sponsor: 'ಮಹಿಳಾ ಮತ್ತು ಮಕ್ಕಳ ಇಲಾಖೆ', benefit: 'ತಿಂಗಳಿಗೆ ₹2,000 ನೇರ ಖಾತೆಗೆ', elig: 'ಬಿಪಿಎಲ್/ಅಂತ್ಯೋದಯ ಕಾರ್ಡ್ ಯಜಮಾನಿ.', docs: ['ಕಾರ್ಡ್', 'ಗುರುತು & ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್'], steps: ['ನೋಂದಾಯಿಸಿ', 'ಲಿಂಕ್ ದೃಢೀಕರಿಸಿ', '₹2,000 ಪಡೆಯಿರಿ'] },
+        hi: { title: 'गृह लक्ष्मी योजना', sponsor: 'महिला व बाल विकास', benefit: '₹2,000/माह महिला मुखिया को DBT', elig: 'BPL/AAY कार्ड महिला मुखिया।', docs: ['कार्ड', 'पहचान व बैंक पासबुक'], steps: ['पंजीकरण करें', 'लिंक सत्यापित करें', '₹2,000/माह पाएं'] }
+      },
+      { id: 'bpl-3', type: 'bpl', card: ['bpl', 'aay'], member: ['family'], sup: ['energy'], deadline: 'Monthly Bill',
+        en: { title: 'Gruha Jyothi Free Electricity', sponsor: 'Energy Dept', benefit: 'Free domestic power up to eligible units', elig: 'Domestic electricity connection.', docs: ['Electricity Bill', 'ID & Mobile'], steps: ['Register consumer ID', 'Stay within cap', 'Zero bill'] },
+        kn: { title: 'ಗೃಹಜ್ಯೋತಿ ಉಚಿತ ವಿದ್ಯುತ್', sponsor: 'ಇಂಧನ ಇಲಾಖೆ', benefit: 'ನಿಗದಿತ ಯೂನಿಟ್‌ವರೆಗೆ ಉಚಿತ ವಿದ್ಯುತ್', elig: 'ಗೃಹಬಳಕೆ ವಿದ್ಯುತ್ ಸಂಪರ್ಕ.', docs: ['ವಿದ್ಯುತ್ ಬಿಲ್', 'ಗುರುತು & ಮೊಬೈಲ್'], steps: ['ನೋಂದಾಯಿಸಿ', 'ಮಿತಿ ಒಳಗೆ ಇರಿ', 'ಶೂನ್ಯ ಬಿಲ್'] },
+        hi: { title: 'गृह ज्योति निःशुल्क बिजली', sponsor: 'ऊर्जा विभाग', benefit: 'पात्र यूनिट तक निःशुल्क बिजली', elig: 'घरेलू बिजली कनेक्शन।', docs: ['बिजली बिल', 'पहचान व मोबाइल'], steps: ['पंजीकरण करें', 'सीमा में रहें', 'शून्य बिल'] }
+      },
+      { id: 'bpl-4', type: 'bpl', card: ['bpl', 'aay'], member: ['woman', 'student', 'unemployed'], sup: ['travel'], deadline: 'Daily',
+        en: { title: 'Shakti Free Bus Travel', sponsor: 'Transport Dept', benefit: 'Free travel in state ordinary buses', elig: 'Women residents of the state.', docs: ['Residence / Smart ID'], steps: ['Board ordinary bus', 'Show ID', 'Get zero-fare ticket'] },
+        kn: { title: 'ಶಕ್ತಿ ಉಚಿತ ಬಸ್ ಪ್ರಯಾಣ', sponsor: 'ಸಾರಿಗೆ ಇಲಾಖೆ', benefit: 'ಸಾಮಾನ್ಯ ಸರ್ಕಾರಿ ಬಸ್‌ಗಳಲ್ಲಿ ಉಚಿತ ಪ್ರಯಾಣ', elig: 'ರಾಜ್ಯದ ನಿವಾಸಿ ಮಹಿಳೆಯರು.', docs: ['ಗುರುತು ಚೀಟಿ'], steps: ['ಬಸ್ ಹತ್ತಿ', 'ಐಡಿ ತೋರಿಸಿ', 'ಶೂನ್ಯ ಟಿಕೆಟ್ ಪಡೆಯಿರಿ'] },
+        hi: { title: 'शक्ति निःशुल्क बस यात्रा', sponsor: 'परिवहन विभाग', benefit: 'साधारण सरकारी बसों में निःशुल्क यात्रा', elig: 'राज्य की निवासी महिलाएं।', docs: ['पहचान पत्र'], steps: ['बस में चढ़ें', 'आईडी दिखाएं', 'शून्य टिकट लें'] }
+      },
+      { id: 'bpl-5', type: 'bpl', card: ['bpl', 'aay'], member: ['unemployed', 'student'], sup: ['cash'], deadline: 'Monthly',
+        en: { title: 'Yuva Nidhi Allowance', sponsor: 'Skill & Employment Dept', benefit: 'Monthly allowance for unemployed grads/diploma', elig: 'Eligible unemployed degree/diploma holders.', docs: ['Degree/Diploma Cert', 'Ration Card & Bank'], steps: ['Register online', 'Verify status', 'Monthly DBT'] },
+        kn: { title: 'ಯುವನಿಧಿ ಯೋಜನೆ', sponsor: 'ಉದ್ಯೋಗ ಇಲಾಖೆ', benefit: 'ನಿರುದ್ಯೋಗಿ ಪದವಿ/ಡಿಪ್ಲೊಮಾಗೆ ಮಾಸಿಕ ಭತ್ಯೆ', elig: 'ಅರ್ಹ ನಿರುದ್ಯೋಗಿ ಪದವೀಧರರು.', docs: ['ಪ್ರಮಾಣಪತ್ರ', 'ರೇಷನ್ ಕಾರ್ಡ್ & ಬ್ಯಾಂಕ್'], steps: ['ನೋಂದಾಯಿಸಿ', 'ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ', 'ಮಾಸಿಕ ಭತ್ಯೆ'] },
+        hi: { title: 'युवा निधि भत्ता', sponsor: 'रोजगार विभाग', benefit: 'बेरोजगार स्नातक/डिप्लोमा को मासिक भत्ता', elig: 'पात्र बेरोजगार स्नातक/डिप्लोमा धारक।', docs: ['प्रमाणपत्र', 'राशन कार्ड व बैंक'], steps: ['ऑनलाइन पंजीकरण', 'सत्यापन', 'मासिक DBT'] }
+      }
+    ];
+
+    function setLang(l) {
+      lang = l;
+      ['en', 'kn', 'hi'].forEach(function (c) {
+        var el = document.getElementById('lang-' + c);
+        if (el) {
+          el.className = c === l
+            ? 'px-2 py-1 rounded-lg text-xs font-bold active-lang'
+            : 'px-2 py-1 rounded-lg text-xs font-bold text-slate-700';
+        }
+      });
+      render();
+    }
+
+    function setTab(t) {
+      tab = t;
+      try { window.scrollTo(0, 0); } catch (e) {}
+      render();
+    }
+
+    function toggleSave(id) {
+      if (savedIds.indexOf(id) >= 0) {
+        savedIds = savedIds.filter(function (x) { return x !== id; });
+      } else {
+        savedIds.push(id);
+      }
+      try { localStorage.setItem('sahaaya_saved_v1', JSON.stringify(savedIds)); } catch (e) {}
+      render();
+    }
+
+    function setFilter(k, v) {
+      filters[k] = v;
+      render();
+    }
+
+    function resetGroup(keys) {
+      keys.forEach(function (k) { filters[k] = 'all'; });
+      render();
+    }
+
+    function openModal(id) {
+      var s = SCHEMES.find(function (x) { return x.id === id; });
+      if (!s) return;
+      var t = UI[lang], c = s[lang] || s.en;
+      document.getElementById('modal-content').innerHTML =
+        '<div class="flex items-start justify-between gap-3 pb-3 border-b border-slate-100">' +
+          '<div>' +
+            '<span class="text-xs font-semibold text-emerald-800 bg-emerald-50 px-2.5 py-0.5 rounded-full">' + c.sponsor + '</span>' +
+            '<h2 class="text-xl font-bold mt-2">' + c.title + '</h2>' +
+          '</div>' +
+          '<button type="button" onclick="closeModal()" class="px-2.5 py-1 rounded-lg bg-slate-100 font-bold text-slate-700">✕</button>' +
+        '</div>' +
+        '<div class="space-y-4 py-4 text-sm">' +
+          '<div><div class="font-bold mb-1">' + t.benefit + '</div><div class="bg-blue-50 text-blue-900 p-3 rounded-xl font-semibold">' + c.benefit + '</div></div>' +
+          '<div><div class="font-bold mb-1">' + t.elig + '</div><p class="text-slate-600">' + c.elig + '</p></div>' +
+          '<div><div class="font-bold mb-1">' + t.docs + '</div><ul class="list-disc list-inside text-slate-600">' + c.docs.map(function (d) { return '<li>' + d + '</li>'; }).join('') + '</ul></div>' +
+          '<div><div class="font-bold mb-1">' + t.steps + '</div><ol class="list-decimal list-inside text-slate-700">' + c.steps.map(function (st) { return '<li>' + st + '</li>'; }).join('') + '</ol></div>' +
+        '</div>' +
+        '<div class="text-right pt-3 border-t border-slate-100">' +
+          '<button type="button" onclick="closeModal()" class="px-4 py-2 rounded-xl bg-slate-900 text-white text-sm font-semibold">' + t.close + '</button>' +
+        '</div>';
+      document.getElementById('modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('modal').classList.add('hidden');
+    }
+
+    function selectHtml(label, key, opts) {
+      var optionsHtml = Object.keys(opts).map(function (k) {
+        return '<option value="' + k + '"' + (filters[key] === k ? ' selected' : '') + '>' + opts[k] + '</option>';
+      }).join('');
+      return '<div>' +
+        '<label class="block text-xs font-semibold text-slate-600 mb-1">' + label + '</label>' +
+        '<select onchange="setFilter(\'' + key + '\', this.value)" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm bg-white">' +
+          optionsHtml +
+        '</select>' +
+      '</div>';
+    }
+
+    function cardHtml(s, badge) {
+      var t = UI[lang], c = s[lang] || s.en, isSaved = savedIds.indexOf(s.id) >= 0;
+      return '<div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between">' +
+        '<div>' +
+          '<div class="flex items-start justify-between gap-2 mb-3">' +
+            '<div class="flex flex-wrap gap-1.5">' +
+              '<span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200">' + c.sponsor + '</span>' +
+              (badge ? '<span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-50 text-blue-800 border border-blue-200">' + t.matched + ': ' + badge + '</span>' : '') +
+            '</div>' +
+            '<button type="button" onclick="toggleSave(\'' + s.id + '\')" class="px-2.5 py-1 rounded-xl border text-xs font-bold ' + (isSaved ? 'bg-amber-50 border-amber-300 text-amber-800' : 'bg-slate-50 border-slate-200 text-slate-600') + '">' +
+              (isSaved ? '★ ' + t.saved : '☆ ' + t.save) +
+            '</button>' +
+          '</div>' +
+          '<h3 class="text-lg font-bold text-slate-900 mb-1.5">' + c.title + '</h3>' +
+          '<p class="text-sm font-semibold text-blue-900 bg-blue-50 rounded-lg px-3 py-2 mb-3">' + c.benefit + '</p>' +
+          '<p class="text-sm text-slate-600 mb-3">' + c.elig + '</p>' +
+          '<div class="flex flex-wrap gap-1.5 mb-4">' +
+            c.docs.map(function (d) { return '<span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md">' + d + '</span>'; }).join('') +
+          '</div>' +
+        '</div>' +
+        '<div class="pt-3 border-t border-slate-100 flex items-center justify-between">' +
+          '<span class="text-xs text-slate-500 font-medium">' + s.deadline + '</span>' +
+          '<button type="button" onclick="openModal(\'' + s.id + '\')" class="px-3.5 py-2 rounded-xl text-sm font-semibold bg-blue-900 text-white hover:bg-blue-800">' + t.howToApply + ' →</button>' +
+        '</div>' +
+      '</div>';
+    }
+
+    function render() {
+      var app = document.getElementById('app');
+      try {
+        var t = UI[lang] || UI.en;
+        document.getElementById('ui-brand').textContent = t.brand;
+        document.getElementById('ui-tagline').textContent = t.tagline;
+        document.getElementById('footer').textContent = t.brand + ' — ' + t.tagline;
+
+        var navList = [
+          ['home', t.nav.home],
+          ['scholarships', t.nav.scholarships],
+          ['farmers', t.nav.farmers],
+          ['business', t.nav.business],
+          ['bpl', t.nav.bpl],
+          ['saved', t.nav.saved + ' (' + savedIds.length + ')']
+        ];
+        document.getElementById('desktop-nav').innerHTML = navList.map(function (item) {
+          return '<button type="button" onclick="setTab(\'' + item[0] + '\')" class="px-3 py-1.5 rounded-lg text-sm font-semibold ' + (tab === item[0] ? 'active-tab' : 'text-slate-600 hover:bg-slate-100') + '">' + item[1] + '</button>';
+        }).join('');
+        document.getElementById('mobile-nav').innerHTML = navList.map(function (item) {
+          return '<button type="button" onclick="setTab(\'' + item[0] + '\')" class="shrink-0 px-3 py-1.5 rounded-lg text-xs font-semibold ' + (tab === item[0] ? 'active-tab' : 'bg-slate-100 text-slate-700') + '">' + item[1] + '</button>';
+        }).join('');
+
+        if (tab === 'home') {
+          var cardStyles = [
+            ['scholarships', '🎓', 'bg-blue-900'],
+            ['farmers', '🌱', 'bg-emerald-700'],
+            ['business', '💼', 'bg-slate-900'],
+            ['bpl', '🪪', 'bg-teal-700']
+          ];
+          app.innerHTML =
+            '<div class="space-y-8">' +
+              '<section class="rounded-3xl bg-gradient-to-br from-emerald-900 via-emerald-800 to-blue-950 text-white p-6 sm:p-10 shadow-md">' +
+                '<span class="inline-block text-xs font-semibold bg-white/15 px-3 py-1 rounded-full mb-3">' + t.heroBadge + '</span>' +
+                '<h1 class="text-2xl sm:text-4xl font-extrabold max-w-3xl">' + t.heroTitle + '</h1>' +
+                '<p class="mt-3 text-emerald-50/90 max-w-2xl text-sm sm:text-base">' + t.heroSub + '</p>' +
+              '</section>' +
+              '<section>' +
+                '<h2 class="text-lg sm:text-xl font-bold mb-4">' + t.chooseCat + '</h2>' +
+                '<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">' +
+                  cardStyles.map(function (cs) {
+                    var k = cs[0], icon = cs[1], btnCls = cs[2];
+                    return '<div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between">' +
+                      '<div>' +
+                        '<div class="text-3xl mb-2">' + icon + '</div>' +
+                        '<h3 class="text-lg font-bold">' + t.cards[k][0] + '</h3>' +
+                        '<p class="text-sm text-slate-600 mt-1">' + t.cards[k][1] + '</p>' +
+                      '</div>' +
+                      '<button type="button" onclick="setTab(\'' + k + '\')" class="mt-5 px-4 py-2.5 rounded-xl text-white text-sm font-semibold ' + btnCls + '">' + t.cards[k][2] + ' →</button>' +
+                    '</div>';
+                  }).join('') +
+                '</div>' +
+              '</section>' +
+            '</div>';
+          return;
+        }
+
+        if (tab === 'scholarships') {
+          var list = SCHEMES.filter(function (s) {
+            return s.type === 'scholarships' &&
+              (filters.schEdu === 'all' || s.edu.indexOf(filters.schEdu) >= 0) &&
+              (filters.schCat === 'all' || s.cat.indexOf(filters.schCat) >= 0) &&
+              (filters.schInc === 'all' || s.inc.indexOf(filters.schInc) >= 0) &&
+              (filters.schMerit === 'all' || s.merit.indexOf(filters.schMerit) >= 0);
+          });
+          app.innerHTML =
+            '<div class="space-y-5">' +
+              '<div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">' +
+                '<div class="flex flex-wrap justify-between items-center gap-2 mb-4">' +
+                  '<h1 class="text-xl font-bold">' + t.labels.schTitle + '</h1>' +
+                  '<button type="button" onclick="resetGroup([\'schEdu\',\'schCat\',\'schInc\',\'schMerit\'])" class="text-sm font-semibold text-blue-900 underline">' + t.reset + '</button>' +
+                '</div>' +
+            
