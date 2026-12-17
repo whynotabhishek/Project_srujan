@@ -1,6 +1,8 @@
 [
   {
     "id":"post-matric",
+    "portalURL":"https://scholarships.gov.in/",
+    "amount":["Scholarship / fee support varies by class, category and state; verify the amount in the current notification.","ತರಗತಿ, ವರ್ಗ ಮತ್ತು ರಾಜ್ಯದಂತೆ ವಿದ್ಯಾರ್ಥಿವೇತನ / ಶುಲ್ಕ ನೆರವು ಬದಲಾಗುತ್ತದೆ; ಪ್ರಸ್ತುತ ಅಧಿಸೂಚನೆ ಪರಿಶೀಲಿಸಿ.","कक्षा, श्रेणी और राज्य के अनुसार छात्रवृत्ति / शुल्क सहायता बदलती है; वर्तमान सूचना देखें।"],
     "section":"students",
     "scope":["central","Karnataka"],
     "filters":{"education":["pu","diploma","degree"],"category":["scst","obc","minority"],"income":["below1","below2_5","below5"],"merit":["below60","between60_75","above75"]},
@@ -16,6 +18,8 @@
   },
   {
     "id":"pre-matric",
+    "portalURL":"https://scholarships.gov.in/",
+    "amount":["Scholarship amount varies by programme and class; check the current school / portal notice.","ಯೋಜನೆ ಮತ್ತು ತರಗತಿಯಂತೆ ಮೊತ್ತ ಬದಲಾಗುತ್ತದೆ; ಪ್ರಸ್ತುತ ಶಾಲೆ / ಪೋರ್ಟಲ್ ಅಧಿಸೂಚನೆ ಪರಿಶೀಲಿಸಿ.","कार्यक्रम और कक्षा अनुसार राशि बदलती है; वर्तमान स्कूल / पोर्टल सूचना देखें।"],
     "section":"students","scope":["central","Karnataka"],
     "filters":{"education":["primary"],"category":["scst","obc","minority"],"income":["below1","below2_5","below5"],"merit":["below60","between60_75","above75"]},
     "deadline":["Annual cycle — check school notice","ವಾರ್ಷಿಕ — ಶಾಲೆಯ ಪ್ರಕಟಣೆ ಪರಿಶೀಲಿಸಿ","वार्षिक चक्र — स्कूल सूचना देखें"],
@@ -29,6 +33,8 @@
   },
   {
     "id":"merit-scholarship",
+    "portalURL":"https://scholarships.gov.in/",
+    "amount":["Award amount is scheme-specific; confirm the current scholarship notification.","ಪ್ರಶಸ್ತಿ ಮೊತ್ತ ಯೋಜನೆಯಂತೆ; ಪ್ರಸ್ತುತ ವಿದ್ಯಾರ್ಥಿವೇತನ ಅಧಿಸೂಚನೆ ಪರಿಶೀಲಿಸಿ.","पुरस्कार राशि योजना अनुसार; वर्तमान छात्रवृत्ति सूचना देखें।"],
     "section":"students","scope":["central"],
     "filters":{"education":["pu","diploma","degree"],"category":["general","obc","scst","minority","women"],"income":["below2_5","below5","above5"],"merit":["between60_75","above75"]},
     "deadline":["As per academic calendar","ಶೈಕ್ಷಣಿಕ ವೇಳಾಪಟ್ಟಿಯಂತೆ","शैक्षणिक कैलेंडर अनुसार"],
@@ -42,6 +48,8 @@
   },
   {
     "id":"pmegp","section":"business","scope":["central"],
+    "portalURL":"https://www.kviconline.gov.in/pmegpeportal/",
+    "amount":["15%–35% margin-money subsidy, subject to project ceiling, location, category and contribution rules.","ಯೋಜನಾ ಮಿತಿ, ಸ್ಥಳ, ವರ್ಗ ಮತ್ತು ಸ್ವಂತ ಪಾಲಿನ ನಿಯಮಗಳಿಗೆ ಒಳಪಟ್ಟು 15%–35% ಮಾರ್ಜಿನ್ ಹಣ ಸಹಾಯಧನ.","परियोजना सीमा, स्थान, श्रेणी और स्वयं के योगदान की शर्तों के अधीन 15%–35% मार्जिन मनी सब्सिडी।"],
     "filters":{"stage":["new","existing"],"sector":["manufacturing","service"],"location":["rural","urban"],"category":["general","scst","obc","minority","women"],"loan":["up10l","mid10_50l","above50l"]},
     "deadline":["Open year-round — subject to bank / allocation","ವರ್ಷಪೂರ್ತಿ — ಬ್ಯಾಂಕ್ / ಹಂಚಿಕೆಗೆ ಒಳಪಟ್ಟಿದೆ","सालभर खुला — बैंक / आवंटन पर निर्भर"],
     "title":["Prime Minister's Employment Generation Programme (PMEGP)","ಪ್ರಧಾನಮಂತ್ರಿ ಉದ್ಯೋಗ ಸೃಜನ ಕಾರ್ಯಕ್ರಮ (PMEGP)","प्रधानमंत्री रोजगार सृजन कार्यक्रम (PMEGP)"],
@@ -54,6 +62,8 @@
   },
   {
     "id":"mudra","section":"business","scope":["central"],
+    "portalURL":"https://www.mudra.org.in/",
+    "amount":["Loan amount and interest are set by the lender and MUDRA category; this is credit, not a grant.","ಸಾಲದ ಮೊತ್ತ ಮತ್ತು ಬಡ್ಡಿಯನ್ನು ಸಾಲದಾತರು ಹಾಗೂ ಮುದ್ರಾ ವರ್ಗ ನಿಗದಿಪಡಿಸುತ್ತವೆ; ಇದು ಸಾಲ, ಅನುದಾನವಲ್ಲ.","ऋण राशि और ब्याज ऋणदाता व मुद्रा श्रेणी तय करते हैं; यह ऋण है, अनुदान नहीं।"],
     "filters":{"stage":["new","existing"],"sector":["manufacturing","service","street"],"location":["rural","urban"],"category":["general","scst","obc","minority","women"],"loan":["up50k","up10l","mid10_50l"]},
     "deadline":["Open year-round through participating lenders","ಭಾಗವಹಿಸುವ ಸಾಲದಾತರ ಮೂಲಕ ವರ್ಷಪೂರ್ತಿ ಲಭ್ಯ","भागीदार ऋणदाताओं के माध्यम से सालभर उपलब्ध"],
     "title":["Pradhan Mantri MUDRA Yojana","ಪ್ರಧಾನಮಂತ್ರಿ ಮುದ್ರಾ ಯೋಜನೆ","प्रधानमंत्री मुद्रा योजना"],
@@ -66,6 +76,8 @@
   },
   {
     "id":"svanidhi","section":"business","scope":["central"],
+    "portalURL":"https://pmsvanidhi.mohua.gov.in/",
+    "amount":["Working-capital loan is issued in eligible tranches; check current tranche limits and incentives on the portal.","ಅರ್ಹ ಹಂತಗಳಲ್ಲಿ ಕಾರ್ಯನಿರತ ಬಂಡವಾಳ ಸಾಲ; ಪ್ರಸ್ತುತ ಹಂತದ ಮಿತಿ ಮತ್ತು ಪ್ರೋತ್ಸಾಹವನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.","पात्र चरणों में कार्यशील पूंजी ऋण; वर्तमान किस्त सीमा और प्रोत्साहन पोर्टल पर जांचें।"],
     "filters":{"stage":["new","existing"],"sector":["street"],"location":["urban"],"category":["general","scst","obc","minority","women"],"loan":["up50k"]},
     "deadline":["Open year-round — check current lending cycle","ವರ್ಷಪೂರ್ತಿ — ಪ್ರಸ್ತುತ ಸಾಲ ಚಕ್ರ ಪರಿಶೀಲಿಸಿ","सालभर खुला — वर्तमान ऋण चक्र देखें"],
     "title":["PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi)","PM ಬೀದಿ ವ್ಯಾಪಾರಿಗಳ ಆತ್ಮನಿರ್ಭರ ನಿಧಿ (PM SVANidhi)","पीएम स्ट्रीट वेंडर्स आत्मनिर्भर निधि (PM SVANidhi)"],
@@ -78,6 +90,8 @@
   },
   {
     "id":"stand-up","section":"business","scope":["central"],
+    "portalURL":"https://www.standupmitra.in/",
+    "amount":["Composite bank loan amount and repayment terms depend on project appraisal and lender approval.","ಯೋಜನಾ ಮೌಲ್ಯಮಾಪನ ಮತ್ತು ಬ್ಯಾಂಕ್ ಅನುಮೋದನೆಯಂತೆ ಸಂಯುಕ್ತ ಸಾಲದ ಮೊತ್ತ ಹಾಗೂ ಮರುಪಾವತಿ ಷರತ್ತುಗಳು ಬದಲಾಗುತ್ತವೆ.","परियोजना मूल्यांकन और बैंक स्वीकृति के अनुसार संयुक्त ऋण राशि और पुनर्भुगतान शर्तें तय होती हैं।"],
     "filters":{"stage":["new"],"sector":["manufacturing","service"],"location":["rural","urban"],"category":["scst","women"],"loan":["mid10_50l","above50l"]},
     "deadline":["Open year-round through participating banks","ಭಾಗವಹಿಸುವ ಬ್ಯಾಂಕ್‌ಗಳ ಮೂಲಕ ವರ್ಷಪೂರ್ತಿ ಲಭ್ಯ","भागीदार बैंकों के माध्यम से सालभर उपलब्ध"],
     "title":["Stand-Up India","ಸ್ಟ್ಯಾಂಡ್-ಅಪ್ ಇಂಡಿಯಾ","स्टैंड-अप इंडिया"],
@@ -90,6 +104,8 @@
   },
   {
     "id":"cgtmse","section":"business","scope":["central"],
+    "portalURL":"https://www.cgtmse.in/",
+    "amount":["Credit guarantee support, not a cash grant; guarantee coverage and fees depend on current rules and lender.","ಇದು ನಗದು ಅನುದಾನವಲ್ಲ, ಸಾಲ ಖಾತರಿ ನೆರವು; ಖಾತರಿ ಕವರ್ ಮತ್ತು ಶುಲ್ಕ ಪ್ರಸ್ತುತ ನಿಯಮ ಹಾಗೂ ಸಾಲದಾತರಂತೆ.","यह नकद अनुदान नहीं, ऋण गारंटी सहायता है; कवर और शुल्क वर्तमान नियम व ऋणदाता पर निर्भर।"],
     "filters":{"stage":["new","existing"],"sector":["manufacturing","service"],"location":["rural","urban"],"category":["general","scst","obc","minority","women"],"loan":["up10l","mid10_50l","above50l"]},
     "deadline":["Open year-round via member lenders","ಸದಸ್ಯ ಸಾಲದಾತರ ಮೂಲಕ ವರ್ಷಪೂರ್ತಿ ಲಭ್ಯ","सदस्य ऋणदाताओं के माध्यम से सालभर उपलब्ध"],
     "title":["CGTMSE Credit Guarantee","CGTMSE ಸಾಲ ಖಾತರಿ","CGTMSE ऋण गारंटी"],
@@ -102,6 +118,8 @@
   },
   {
     "id":"skill-india","section":"business","scope":["central"],
+    "portalURL":"https://www.skillindiadigital.gov.in/",
+    "amount":["Approved training may be free or subsidized; stipend and fees depend on course and centre.","ಅನುಮೋದಿತ ತರಬೇತಿ ಉಚಿತ ಅಥವಾ ರಿಯಾಯಿತಿಯಿರಬಹುದು; ಭತ್ಯೆ ಮತ್ತು ಶುಲ್ಕ ಕೋರ್ಸ್ / ಕೇಂದ್ರದಂತೆ.","मान्य प्रशिक्षण मुफ्त या रियायती हो सकता है; वजीफा और शुल्क पाठ्यक्रम / केंद्र पर निर्भर।"],
     "filters":{"stage":["skill"],"sector":["service","manufacturing"],"location":["rural","urban"],"category":["general","scst","obc","minority","women"],"loan":["up50k"]},
     "deadline":["Training batches vary by centre","ತರಬೇತಿ ಬ್ಯಾಚ್ ಕೇಂದ್ರದಂತೆ ಬದಲಾಗುತ್ತದೆ","प्रशिक्षण बैच केंद्र अनुसार बदलते हैं"],
     "title":["Skill India / PMKVY Training","ಸ್ಕಿಲ್ ಇಂಡಿಯಾ / PMKVY ತರಬೇತಿ","स्किल इंडिया / PMKVY प्रशिक्षण"],
@@ -114,6 +132,8 @@
   },
   {
     "id":"pmjay","section":"health","scope":["central"],
+    "portalURL":"https://pmjay.gov.in/",
+    "amount":["Cashless hospital cover up to ₹5 lakh per eligible family per year, subject to package and beneficiary rules.","ಅರ್ಹ ಕುಟುಂಬಕ್ಕೆ ವರ್ಷಕ್ಕೆ ₹5 ಲಕ್ಷದವರೆಗೆ ನಗದುರಹಿತ ಆಸ್ಪತ್ರೆ ಕವರ್; ಪ್ಯಾಕೇಜ್ ಮತ್ತು ಫಲಾನುಭವಿ ನಿಯಮ ಅನ್ವಯ.","पात्र परिवार को प्रति वर्ष ₹5 लाख तक कैशलेस अस्पताल कवर; पैकेज और लाभार्थी नियम लागू।"],
     "filters":{"card":["bpl","aay"],"member":["family","senior","disabled"],"need":["hospital"]},
     "deadline":["Enrollment / eligibility checks ongoing","ನೋಂದಣಿ / ಅರ್ಹತಾ ಪರಿಶೀಲನೆ ಮುಂದುವರಿಯುತ್ತದೆ","नामांकन / पात्रता जांच जारी"],
     "coverage":["Cashless hospitalization tier — eligible families","ನಗದುರಹಿತ ಆಸ್ಪತ್ರೆ ಸೇವೆ — ಅರ್ಹ ಕುಟುಂಬಗಳು","कैशलेस अस्पताल उपचार — पात्र परिवार"],
@@ -127,6 +147,8 @@
   },
   {
     "id":"arogya-karnataka","section":"health","scope":["Karnataka"],
+    "portalURL":"https://arogya.karnataka.gov.in/",
+    "amount":["Coverage / co-pay depends on Karnataka beneficiary category and current package rules; confirm with the health department.","ಕರ್ನಾಟಕ ಫಲಾನುಭವಿ ವರ್ಗ ಮತ್ತು ಪ್ರಸ್ತುತ ಪ್ಯಾಕೇಜ್ ನಿಯಮಗಳಂತೆ ಕವರ್ / ಸಹಪಾವತಿ ಬದಲಾಗುತ್ತದೆ; ಆರೋಗ್ಯ ಇಲಾಖೆಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿ.","कर्नाटक लाभार्थी श्रेणी और वर्तमान पैकेज नियम अनुसार कवर / सह-भुगतान बदलता है; स्वास्थ्य विभाग से पुष्टि करें।"],
     "filters":{"card":["bpl","aay","apl"],"member":["family","mother","child","senior","disabled"],"need":["hospital","medicine"]},
     "deadline":["Check current state enrollment and hospital availability","ರಾಜ್ಯ ನೋಂದಣಿ ಮತ್ತು ಆಸ್ಪತ್ರೆ ಲಭ್ಯತೆ ಪರಿಶೀಲಿಸಿ","राज्य नामांकन और अस्पताल उपलब्धता जांचें"],
     "coverage":["Karnataka: higher cover for eligible BPL; co-pay / defined cover may apply to APL","ಕರ್ನಾಟಕ: ಅರ್ಹ BPLಗೆ ಹೆಚ್ಚಿನ ಕವರ್; APLಗೆ ಸಹಪಾವತಿ / ನಿಗದಿತ ಕವರ್ ಇರಬಹುದು","कर्नाटक: पात्र BPL के लिए अधिक कवर; APL पर सह-भुगतान / निर्धारित कवर संभव"],
@@ -140,6 +162,8 @@
   },
   {
     "id":"madhya-pmjay-senior","section":"health","scope":["central"],
+    "portalURL":"https://pmjay.gov.in/",
+    "amount":["Eligible people aged 70+ can receive up to ₹5 lakh annual health cover under current PM-JAY rules.","ಪ್ರಸ್ತುತ PM-JAY ನಿಯಮಗಳಡಿ ಅರ್ಹ 70+ ವಯಸ್ಸಿನವರಿಗೆ ವರ್ಷಕ್ಕೆ ₹5 ಲಕ್ಷದವರೆಗೆ ಆರೋಗ್ಯ ಕವರ್.","वर्तमान PM-JAY नियमों के तहत पात्र 70+ आयु वालों को सालाना ₹5 लाख तक स्वास्थ्य कवर।"],
     "filters":{"card":["apl","bpl","aay","none"],"member":["senior"],"need":["hospital"]},
     "deadline":["Enrollment details — check official PM-JAY channel","ನೋಂದಣಿ ವಿವರ — ಅಧಿಕೃತ PM-JAY ಮಾರ್ಗ ಪರಿಶೀಲಿಸಿ","नामांकन विवरण — आधिकारिक PM-JAY माध्यम देखें"],
     "coverage":["Senior citizen 70+ coverage tier; confirm current rules","70+ ಹಿರಿಯ ನಾಗರಿಕರ ಕವರ್; ಪ್ರಸ್ತುತ ನಿಯಮ ಪರಿಶೀಲಿಸಿ","70+ वरिष्ठ नागरिक कवर; वर्तमान नियम जांचें"],
@@ -153,6 +177,8 @@
   },
   {
     "id":"pmmvy","section":"health","scope":["central"],
+    "portalURL":"https://pmmvy.wcd.gov.in/",
+    "amount":["₹5,000 for an eligible first child; ₹6,000 for an eligible second child if a girl, subject to scheme conditions.","ಅರ್ಹ ಮೊದಲ ಮಗುವಿಗೆ ₹5,000; ಹೆಣ್ಣು ಮಗುವಾದ ಅರ್ಹ ಎರಡನೇ ಮಗುವಿಗೆ ₹6,000; ಯೋಜನಾ ಷರತ್ತುಗಳು ಅನ್ವಯ.","पात्र पहले बच्चे के लिए ₹5,000; लड़की होने पर पात्र दूसरे बच्चे के लिए ₹6,000; योजना शर्तें लागू।"],
     "filters":{"card":["apl","bpl","aay","none"],"member":["mother"],"need":["maternal"]},
     "deadline":["Apply within prescribed pregnancy / birth window","ನಿಗದಿತ ಗರ್ಭಧಾರಣೆ / ಜನನ ಅವಧಿಯೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ","निर्धारित गर्भावस्था / जन्म अवधि में आवेदन करें"],
     "title":["Pradhan Mantri Matru Vandana Yojana (PMMVY)","ಪ್ರಧಾನಮಂತ್ರಿ ಮಾತೃ ವಂದನಾ ಯೋಜನೆ (PMMVY)","प्रधानमंत्री मातृ वंदना योजना (PMMVY)"],
@@ -165,6 +191,8 @@
   },
   {
     "id":"jsy","section":"health","scope":["central"],
+    "portalURL":"https://nhm.gov.in/",
+    "amount":["Cash assistance varies by state, rural/urban area and eligibility category; confirm locally.","ರಾಜ್ಯ, ಗ್ರಾಮೀಣ / ನಗರ ಪ್ರದೇಶ ಮತ್ತು ಅರ್ಹತಾ ವರ್ಗದಂತೆ ನಗದು ನೆರವು ಬದಲಾಗುತ್ತದೆ; ಸ್ಥಳೀಯವಾಗಿ ಪರಿಶೀಲಿಸಿ.","राज्य, ग्रामीण / शहरी क्षेत्र और पात्रता श्रेणी अनुसार नकद सहायता बदलती है; स्थानीय पुष्टि करें।"],
     "filters":{"card":["apl","bpl","aay","none"],"member":["mother","child"],"need":["maternal"]},
     "deadline":["Register during pregnancy; conditions apply","ಗರ್ಭಾವಸ್ಥೆಯಲ್ಲಿ ನೋಂದಣಿ ಮಾಡಿ; ಷರತ್ತುಗಳು ಅನ್ವಯ","गर्भावस्था में पंजीकरण करें; शर्तें लागू"],
     "title":["Janani Suraksha Yojana (JSY)","ಜನನಿ ಸುರಕ್ಷಾ ಯೋಜನೆ (JSY)","जननी सुरक्षा योजना (JSY)"],
@@ -177,6 +205,8 @@
   },
   {
     "id":"pm-kisan","section":"farmers","scope":["central"],
+    "portalURL":"https://pmkisan.gov.in/",
+    "amount":["₹6,000 per year in three eligible DBT installments of ₹2,000 each; exclusions apply.","ವರ್ಷಕ್ಕೆ ₹6,000 — ಅರ್ಹರಿಗೆ ₹2,000ರ ಮೂರು DBT ಕಂತುಗಳು; ವಿನಾಯಿತಿಗಳು ಅನ್ವಯ.","सालाना ₹6,000 — पात्र लाभार्थियों को ₹2,000 की तीन DBT किस्तें; अपवाद लागू।"],
     "filters":{"crop":["seasonal","floriculture","annual"],"land":["below5","below10","below25","below50","below100"],"support":["income"]},
     "deadline":["Installments ongoing — complete e-KYC","ಕಂತುಗಳು ಮುಂದುವರಿಯುತ್ತವೆ — e-KYC ಪೂರ್ಣಗೊಳಿಸಿ","किस्तें जारी — e-KYC पूरा करें"],
     "title":["PM-KISAN Samman Nidhi","ಪಿಎಂ-ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ","पीएम-किसान सम्मान निधि"],
@@ -189,6 +219,8 @@
   },
   {
     "id":"pmfby","section":"farmers","scope":["central"],
+    "portalURL":"https://pmfby.gov.in/",
+    "amount":["Farmer premium is generally capped at 2% for Kharif, 1.5% for Rabi and 5% for commercial / horticultural crops; notified terms apply.","ರೈತರ ಪ್ರೀಮಿಯಂ ಸಾಮಾನ್ಯವಾಗಿ ಖಾರಿಫ್‌ಗೆ 2%, ರಬಿಗೆ 1.5%, ವಾಣಿಜ್ಯ / ತೋಟಗಾರಿಕೆ ಬೆಳೆಗಳಿಗೆ 5% ಮಿತಿ; ಅಧಿಸೂಚಿತ ನಿಯಮ ಅನ್ವಯ.","किसान प्रीमियम सामान्यतः खरीफ 2%, रबी 1.5%, वाणिज्यिक / बागवानी फसल 5% तक; अधिसूचित शर्तें लागू।"],
     "filters":{"crop":["seasonal","floriculture","annual"],"land":["below5","below10","below25","below50","below100"],"support":["insurance"]},
     "deadline":["Seasonal — state / crop cutoff dates apply","ಋತುಮಾನ — ರಾಜ್ಯ / ಬೆಳೆಯ ಕೊನೆಯ ದಿನಾಂಕ ಅನ್ವಯ","मौसमी — राज्य / फसल कटऑफ तिथियां लागू"],
     "title":["Pradhan Mantri Fasal Bima Yojana","ಪ್ರಧಾನಮಂತ್ರಿ ಫಸಲ್ ಬಿಮಾ ಯೋಜನೆ","प्रधानमंत्री फसल बीमा योजना"],
@@ -201,6 +233,8 @@
   },
   {
     "id":"kcc","section":"farmers","scope":["central"],
+    "portalURL":"https://pmkisan.gov.in/",
+    "amount":["Credit limit and interest depend on crop, scale of finance, eligible activities and lending bank.","ಸಾಲ ಮಿತಿ ಮತ್ತು ಬಡ್ಡಿ ಬೆಳೆ, ಹಣಕಾಸು ಪ್ರಮಾಣ, ಅರ್ಹ ಚಟುವಟಿಕೆ ಮತ್ತು ಬ್ಯಾಂಕ್‌ನಂತೆ.","ऋण सीमा और ब्याज फसल, वित्त मानक, पात्र गतिविधियों और बैंक पर निर्भर।"],
     "filters":{"crop":["seasonal","floriculture","annual"],"land":["below5","below10","below25","below50","below100"],"support":["loans"]},
     "deadline":["Apply through banks year-round","ಬ್ಯಾಂಕ್‌ಗಳ ಮೂಲಕ ವರ್ಷಪೂರ್ತಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ","बैंकों के माध्यम से सालभर आवेदन करें"],
     "title":["Kisan Credit Card (KCC)","ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ (KCC)","किसान क्रेडिट कार्ड (KCC)"],
@@ -213,6 +247,8 @@
   },
   {
     "id":"pmksy","section":"farmers","scope":["central","Karnataka"],
+    "portalURL":"https://pmksy.gov.in/",
+    "amount":["Micro-irrigation subsidy rate and cap vary by state, farmer category and equipment; confirm current allocation.","ಸೂಕ್ಷ್ಮ ನೀರಾವರಿ ಸಹಾಯಧನ ದರ ಮತ್ತು ಮಿತಿ ರಾಜ್ಯ, ರೈತ ವರ್ಗ ಮತ್ತು ಉಪಕರಣದಂತೆ; ಪ್ರಸ್ತುತ ಹಂಚಿಕೆ ಪರಿಶೀಲಿಸಿ.","सूक्ष्म सिंचाई सब्सिडी दर और सीमा राज्य, किसान श्रेणी और उपकरण अनुसार; वर्तमान आवंटन देखें।"],
     "filters":{"crop":["seasonal","floriculture","annual"],"land":["below5","below10","below25","below50"],"support":["irrigation"]},
     "deadline":["Annual state allocation — check local department","ವಾರ್ಷಿಕ ರಾಜ್ಯ ಹಂಚಿಕೆ — ಸ್ಥಳೀಯ ಇಲಾಖೆ ಪರಿಶೀಲಿಸಿ","वार्षिक राज्य आवंटन — स्थानीय विभाग देखें"],
     "title":["PMKSY Per Drop More Crop / Drip Irrigation","PMKSY ಪ್ರತಿ ಹನಿಗೆ ಹೆಚ್ಚು ಬೆಳೆ / ಹನಿ ನೀರಾವರಿ","PMKSY प्रति बूंद अधिक फसल / ड्रिप सिंचाई"],
@@ -225,6 +261,8 @@
   },
   {
     "id":"horticulture-mission","section":"farmers","scope":["central","Karnataka"],
+    "portalURL":"https://nhm.gov.in/",
+    "amount":["Project assistance and subsidy rates vary by activity, location and annual state plan.","ಚಟುವಟಿಕೆ, ಸ್ಥಳ ಮತ್ತು ವಾರ್ಷಿಕ ರಾಜ್ಯ ಯೋಜನೆಯಂತೆ ಯೋಜನಾ ನೆರವು / ಸಹಾಯಧನ ದರ ಬದಲಾಗುತ್ತದೆ.","गतिविधि, स्थान और वार्षिक राज्य योजना अनुसार परियोजना सहायता / सब्सिडी दर बदलती है।"],
     "filters":{"crop":["floriculture","annual"],"land":["below5","below10","below25","below50"],"support":["irrigation","equipment"]},
     "deadline":["Seasonal / annual departmental calls","ಋತುಮಾನ / ವಾರ್ಷಿಕ ಇಲಾಖಾ ಪ್ರಕಟಣೆ","मौसमी / वार्षिक विभागीय सूचना"],
     "title":["National Horticulture Mission / Floriculture Support","ರಾಷ್ಟ್ರೀಯ ತೋಟಗಾರಿಕೆ ಮಿಷನ್ / ಹೂಗಾರಿಕೆ ನೆರವು","राष्ट्रीय बागवानी मिशन / पुष्पकृषि सहायता"],
@@ -237,6 +275,8 @@
   },
   {
     "id":"smam","section":"farmers","scope":["central"],
+    "portalURL":"https://agrimachinery.nic.in/",
+    "amount":["Machinery subsidy varies by equipment, beneficiary category and state allocation; rates are notified locally.","ಯಂತ್ರೋಪಕರಣ, ಫಲಾನುಭವಿ ವರ್ಗ ಮತ್ತು ರಾಜ್ಯ ಹಂಚಿಕೆಯಂತೆ ಸಹಾಯಧನ ಬದಲಾಗುತ್ತದೆ; ಸ್ಥಳೀಯವಾಗಿ ಪ್ರಕಟಿಸಲಾಗುತ್ತದೆ.","मशीनरी, लाभार्थी श्रेणी और राज्य आवंटन अनुसार सब्सिडी बदलती है; स्थानीय अधिसूचना देखें।"],
     "filters":{"crop":["seasonal","floriculture","annual"],"land":["below5","below10","below25","below50","below100"],"support":["equipment"]},
     "deadline":["State application window / available allocation","ರಾಜ್ಯ ಅರ್ಜಿ ಅವಧಿ / ಲಭ್ಯ ಹಂಚಿಕೆ","राज्य आवेदन अवधि / उपलब्ध आवंटन"],
     "title":["Sub-Mission on Agricultural Mechanization (SMAM)","ಕೃಷಿ ಯಾಂತ್ರೀಕರಣ ಉಪಮಿಷನ್ (SMAM)","कृषि यंत्रीकरण उप-मिशन (SMAM)"],
@@ -249,6 +289,8 @@
   },
   {
     "id":"gruha-jyothi","section":"ration","scope":["Karnataka"],
+    "portalURL":"https://sevasindhu.karnataka.gov.in/",
+    "amount":["Up to 200 eligible units of domestic electricity; bill savings depend on usage and current rules.","ಅರ್ಹ ಗೃಹ ಬಳಕೆಗೆ 200 ಯೂನಿಟ್‌ವರೆಗೆ; ಬಿಲ್ ಉಳಿತಾಯ ಬಳಕೆ ಮತ್ತು ಪ್ರಸ್ತುತ ನಿಯಮದಂತೆ.","पात्र घरेलू उपयोग के लिए 200 यूनिट तक; बिल बचत उपयोग और वर्तमान नियम अनुसार।"],
     "filters":{"card":["apl","bpl","aay"],"member":["family","woman","mother","student","senior"],"support":["energy"]},
     "deadline":["Open year-round — registration / consumer rules apply","ವರ್ಷಪೂರ್ತಿ — ನೋಂದಣಿ / ಗ್ರಾಹಕ ನಿಯಮಗಳು ಅನ್ವಯ","सालभर खुला — पंजीकरण / उपभोक्ता नियम लागू"],
     "title":["Gruha Jyothi","ಗೃಹಜ್ಯೋತಿ","गृह ज्योति"],
@@ -261,6 +303,8 @@
   },
   {
     "id":"shakti","section":"ration","scope":["Karnataka"],
+    "portalURL":"https://sevasindhu.karnataka.gov.in/",
+    "amount":["Eligible journeys have zero fare on covered services; no cash payment.","ಒಳಗೊಂಡ ಸೇವೆಗಳಲ್ಲಿ ಅರ್ಹ ಪ್ರಯಾಣಕ್ಕೆ ಶೂನ್ಯ ದರ; ನಗದು ಪಾವತಿ ಇಲ್ಲ.","कवर की गई सेवाओं में पात्र यात्रा का शून्य किराया; नकद भुगतान नहीं।"],
     "filters":{"card":["apl","bpl","aay"],"member":["woman","mother","student"],"support":["travel"]},
     "deadline":["Ongoing — travel and ID conditions apply","ಮುಂದುವರಿಯುತ್ತದೆ — ಪ್ರಯಾಣ ಮತ್ತು ID ಷರತ್ತುಗಳು ಅನ್ವಯ","जारी — यात्रा और ID शर्तें लागू"],
     "title":["Shakti Free Bus Travel","ಶಕ್ತಿ ಉಚಿತ ಬಸ್ ಪ್ರಯಾಣ","शक्ति निःशुल्क बस यात्रा"],
@@ -273,6 +317,8 @@
   },
   {
     "id":"yuva-nidhi","section":"ration","scope":["Karnataka"],
+    "portalURL":"https://sevasindhu.karnataka.gov.in/",
+    "amount":["₹3,000/month for eligible graduates; ₹1,500/month for eligible diploma holders, subject to current rules.","ಅರ್ಹ ಪದವೀಧರರಿಗೆ ತಿಂಗಳಿಗೆ ₹3,000; ಅರ್ಹ ಡಿಪ್ಲೊಮಾ ಹೊಂದಿದವರಿಗೆ ತಿಂಗಳಿಗೆ ₹1,500; ಪ್ರಸ್ತುತ ನಿಯಮ ಅನ್ವಯ.","पात्र स्नातकों को ₹3,000/माह; पात्र डिप्लोमा धारकों को ₹1,500/माह; वर्तमान नियम लागू।"],
     "filters":{"card":["apl","bpl","aay"],"member":["student"],"support":["cash"]},
     "deadline":["Register within the current graduate / diploma eligibility window","ಪ್ರಸ್ತುತ ಪದವಿ / ಡಿಪ್ಲೊಮಾ ಅರ್ಹತಾ ಅವಧಿಯೊಳಗೆ ನೋಂದಣಿ ಮಾಡಿ","वर्तमान स्नातक / डिप्लोमा पात्रता अवधि में पंजीकरण करें"],
     "title":["Yuva Nidhi","ಯುವ ನಿಧಿ","युवा निधि"],
@@ -285,6 +331,8 @@
   },
   {
     "id":"apl-grains","section":"ration","scope":["Karnataka"],
+    "portalURL":"https://ahara.kar.nic.in/",
+    "amount":["Subsidy / issue price depends on currently available state entitlements; confirm at the ration shop.","ಪ್ರಸ್ತುತ ರಾಜ್ಯ ಆಹಾರ ಹಕ್ಕು / ವಿತರಣಾ ಬೆಲೆಯಂತೆ ಸಬ್ಸಿಡಿ ಬದಲಾಗುತ್ತದೆ; ನ್ಯಾಯಬೆಲೆ ಅಂಗಡಿಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿ.","वर्तमान राज्य खाद्य पात्रता / निर्गम मूल्य अनुसार सब्सिडी बदलती है; राशन दुकान पर पुष्टि करें।"],
     "filters":{"card":["apl"],"member":["family","woman","mother","student","senior"],"support":["food"]},
     "deadline":["Availability and issue price vary by state","ಲಭ್ಯತೆ ಮತ್ತು ವಿತರಣಾ ಬೆಲೆ ರಾಜ್ಯದಂತೆ ಬದಲಾಗುತ್ತದೆ","उपलब्धता और निर्गम मूल्य राज्य अनुसार बदलता है"],
     "title":["State APL Food-Grain Support","ರಾಜ್ಯ APL ಆಹಾರ ಧಾನ್ಯ ನೆರವು","राज्य APL खाद्यान्न सहायता"],
@@ -297,6 +345,8 @@
   },
   {
     "id":"anna-bhagya","section":"ration","scope":["Karnataka"],
+    "portalURL":"https://ahara.kar.nic.in/",
+    "amount":["Eligible monthly food-grain entitlement; any DBT amount is set by the current state notification.","ಅರ್ಹ ಮಾಸಿಕ ಆಹಾರ ಧಾನ್ಯ ಹಕ್ಕು; DBT ಮೊತ್ತ ಪ್ರಸ್ತುತ ರಾಜ್ಯ ಅಧಿಸೂಚನೆಯಂತೆ.","पात्र मासिक खाद्यान्न; DBT राशि वर्तमान राज्य अधिसूचना अनुसार।"],
     "filters":{"card":["bpl","aay"],"member":["family","woman","mother","student","senior"],"support":["food","cash"]},
     "deadline":["Monthly distribution / DBT cycle","ಮಾಸಿಕ ವಿತರಣೆ / DBT ಚಕ್ರ","मासिक वितरण / DBT चक्र"],
     "title":["Anna Bhagya","ಅನ್ನಭಾಗ್ಯ","अन्न भाग्य"],
@@ -309,6 +359,8 @@
   },
   {
     "id":"gruha-lakshmi","section":"ration","scope":["Karnataka"],
+    "portalURL":"https://sevasindhu.karnataka.gov.in/",
+    "amount":["₹2,000 per month to an eligible woman head of household; conditions apply.","ಅರ್ಹ ಮನೆಯ ಮಹಿಳಾ ಮುಖ್ಯಸ್ಥೆಗೆ ತಿಂಗಳಿಗೆ ₹2,000; ಷರತ್ತುಗಳು ಅನ್ವಯ.","पात्र महिला मुखिया को ₹2,000 प्रति माह; शर्तें लागू।"],
     "filters":{"card":["bpl","aay"],"member":["woman"],"support":["cash"]},
     "deadline":["Registration / DBT ongoing — check current status","ನೋಂದಣಿ / DBT ಮುಂದುವರಿಯುತ್ತದೆ — ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ","पंजीकरण / DBT जारी — वर्तमान स्थिति जांचें"],
     "title":["Gruha Lakshmi","ಗೃಹಲಕ್ಷ್ಮಿ","गृह लक्ष्मी"],
@@ -321,6 +373,8 @@
   },
   {
     "id":"ujjwala","section":"ration","scope":["central"],
+    "portalURL":"https://www.pmuy.gov.in/",
+    "amount":["Deposit-free LPG connection support; any refill subsidy follows current government notification.","ಠೇವಣಿ ರಹಿತ LPG ಸಂಪರ್ಕ ನೆರವು; ರಿಫಿಲ್ ಸಬ್ಸಿಡಿ ಪ್ರಸ್ತುತ ಸರ್ಕಾರಿ ಅಧಿಸೂಚನೆಯಂತೆ.","बिना जमा LPG कनेक्शन सहायता; रिफिल सब्सिडी वर्तमान सरकारी अधिसूचना अनुसार।"],
     "filters":{"card":["bpl","aay"],"member":["family","woman","mother"],"support":["energy"]},
     "deadline":["Applications through participating LPG distributors","ಭಾಗವಹಿಸುವ LPG ವಿತರಕರ ಮೂಲಕ ಅರ್ಜಿ","भागीदार LPG वितरकों के माध्यम से आवेदन"],
     "title":["Pradhan Mantri Ujjwala Yojana (PMUY)","ಪ್ರಧಾನಮಂತ್ರಿ ಉಜ್ವಲ ಯೋಜನೆ (PMUY)","प्रधानमंत्री उज्ज्वला योजना (PMUY)"],
@@ -333,6 +387,8 @@
   },
   {
     "id":"pmay-g","section":"ration","scope":["central"],
+    "portalURL":"https://pmayg.nic.in/",
+    "amount":["Housing assistance amount varies by rural / urban component, location and current scheme rules.","ಗ್ರಾಮೀಣ / ನಗರ ಘಟಕ, ಸ್ಥಳ ಮತ್ತು ಪ್ರಸ್ತುತ ನಿಯಮಗಳಂತೆ ವಸತಿ ನೆರವು ಮೊತ್ತ ಬದಲಾಗುತ್ತದೆ.","ग्रामीण / शहरी घटक, स्थान और वर्तमान नियम अनुसार आवास सहायता राशि बदलती है।"],
     "filters":{"card":["bpl","aay"],"member":["family","woman","senior"],"support":["housing"]},
     "deadline":["Beneficiary lists / application rounds vary by area","ಫಲಾನುಭವಿ ಪಟ್ಟಿ / ಅರ್ಜಿ ಸುತ್ತು ಪ್ರದೇಶದಂತೆ ಬದಲಾಗುತ್ತದೆ","लाभार्थी सूची / आवेदन चरण क्षेत्र अनुसार बदलते हैं"],
     "title":["Pradhan Mantri Awas Yojana — Gramin / Urban","ಪ್ರಧಾನಮಂತ್ರಿ ಆವಾಸ್ ಯೋಜನೆ — ಗ್ರಾಮೀಣ / ನಗರ","प्रधानमंत्री आवास योजना — ग्रामीण / शहरी"],
