@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
   <script src="https://cdn.tailwindcss.com"></script>
@@ -16,7 +16,7 @@
       theme: {
         extend: {
           fontFamily: {
-            sans: ['"Plus Jakarta Sans"', '"Noto Sans Kannada"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Kannada"', '"Noto Sans Devanagari"', 'sans-serif'],
           },
         },
       },
@@ -25,7 +25,6 @@
   <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
   <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
   <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
-  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 </head>
 <body class="bg-slate-50 text-slate-900 antialiased">
   <div id="root"></div>
@@ -33,16 +32,49 @@
   <script type="text/babel">
     const { useState, useEffect, useMemo } = React;
 
-    function Icon({ name, className = "w-5 h-5" }) {
-      const iconDef = lucide.icons[name];
-      if (!iconDef) return null;
-      const [tag, attrs, children] = iconDef;
-      return React.createElement(
-        tag,
-        { ...attrs, className },
-        (children || []).map(([childTag, childAttrs], idx) =>
-          React.createElement(childTag, { ...childAttrs, key: idx })
-        )
+    function SvgIcon({ name, className = "w-5 h-5" }) {
+      const icons = {
+        grad: (
+          <path d="M22 10L12 5 2 10l10 5 10-5zM6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5" />
+        ),
+        sprout: (
+          <path d="M7 20h10M12 20v-8m0 0C12 7 7.5 4 3 4c0 4.5 3 8 9 8zm0 0c0-5 4.5-8 9-8 0 4.5-3 8-9 8z" />
+        ),
+        briefcase: (
+          <path d="M16 20V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v15M3 9h18M5 7h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z" />
+        ),
+        card: (
+          <path d="M2 7h20v10H2zM2 11h20M6 15h4" />
+        ),
+        bookmark: (
+          <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+        ),
+        bookmarkCheck: (
+          <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2zM9 10l2 2 4-4" />
+        ),
+        arrowRight: (
+          <path d="M5 12h14M12 5l7 7-7 7" />
+        ),
+        x: (
+          <path d="M18 6L6 18M6 6l12 12" />
+        ),
+        menu: (
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        ),
+      };
+
+      return (
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          className={className}
+        >
+          {icons[name] || icons.card}
+        </svg>
       );
     }
 
@@ -61,7 +93,7 @@
         hero: {
           badge: 'India & Karnataka Citizen Support Portal',
           title: 'Find Government Schemes & Scholarships You Qualify For',
-          subtitle: 'Check your eligibility across Education, Agriculture, Business, and BPL welfare schemes.',
+          subtitle: 'Check your eligibility across Education, Agriculture, Business, and BPL welfare schemes in English, Kannada, and Hindi.',
           cardsTitle: 'Choose a Category to Check Eligibility',
           cards: {
             scholarships: {
@@ -89,23 +121,19 @@
         common: {
           resetFilters: 'Reset Filters',
           showing: 'Showing',
-          of: 'of',
           schemes: 'matching schemes',
           save: 'Save',
           saved: 'Saved',
           howToApply: 'How to Apply',
           close: 'Close',
-          sponsor: 'Sponsor / Department',
           benefit: 'Benefit / Subsidy',
           eligibility: 'Eligibility',
           documents: 'Required Documents',
           steps: 'Application Steps',
-          deadline: 'Deadline / Status',
           noResults: 'No schemes match your selected filters.',
           noResultsHint: 'Try broadening your filters or click "Reset Filters".',
           noSavedTitle: 'No Saved Schemes Yet',
           noSavedDesc: 'Bookmark schemes from any checker to view them here anytime.',
-          removeBookmark: 'Remove',
           exploreNow: 'Explore Schemes',
           matched: 'Matched',
         },
@@ -221,7 +249,7 @@
           bpl: {
             title: 'BPL Card Holder Benefits Checker',
             ekycTitle: 'Important e-KYC Reminder',
-            ekycText: 'Keep your Ration Card e-KYC and Aadhaar–Bank Account seeding (NPCI link) updated to receive DBT transfers and ration without interruption.',
+            ekycText: 'Keep your Ration Card e-KYC and bank account linking updated to receive DBT transfers and ration without interruption.',
             cardType: 'Card Type',
             member: 'Member Profile',
             support: 'Support Area',
@@ -267,7 +295,249 @@
         hero: {
           badge: 'ಭಾರತ ಮತ್ತು ಕರ್ನಾಟಕ ನಾಗರಿಕ ಸಹಾಯ ಪೋರ್ಟಲ್',
           title: 'ನಿಮಗೆ ಅರ್ಹವಾದ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು ಮತ್ತು ವಿದ್ಯಾರ್ಥಿವೇತನಗಳನ್ನು ಹುಡುಕಿ',
-          subtitle: 'ಶಿಕ್ಷಣ, ಕೃಷಿ, ವ್ಯಾಪಾರ ಮತ್ತು ಬಿಪಿಎಲ್ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳಿಗೆ ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ.',
+          subtitle: 'ಶಿಕ್ಷಣ, ಕೃಷಿ, ವ್ಯಾಪಾರ ಮತ್ತು ಬಿಪಿಎಲ್ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳಿಗೆ ಕನ್ನಡ, ಇಂಗ್ಲಿಷ್ ಮತ್ತು ಹಿಂದಿಯಲ್ಲಿ ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ.',
+          cardsTitle: 'ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಲು ವಿಭಾಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ',
+          cards: {
+            scholarships: {
+              title: 'ವಿದ್ಯಾರ್ಥಿವೇತನ ಪರಿಶೀಲನೆ',
+              desc: 'ಶಾಲೆಯಿಂದ ಪದವಿ ಹಂತದವರೆಗಿನ ರಾಜ್ಯ ಮತ್ತು ಕೇಂದ್ರ ವಿದ್ಯಾರ್ಥಿವೇತನಗಳು.',
+              cta: 'ಪರಿಶೀಲಿಸಿ',
+            },
+            farmers: {
+              title: 'ರೈತರ ಯೋಜನೆಗಳ ಪರಿಶೀಲನೆ',
+              desc: 'ಬೆಳೆ ವಿಮೆ, ಹನಿ ನೀರಾವರಿ, ಪಿಎಂ-ಕಿಸಾನ್ ಮತ್ತು ತೋಟಗಾರಿಕೆ ಸಹಾಯಧನ.',
+              cta: 'ಪರಿಶೀಲಿಸಿ',
+            },
+            business: {
+              title: 'ವ್ಯಾಪಾರ ಮತ್ತು ಸ್ವ-ಉದ್ಯೋಗ',
+              desc: 'PMEGP, ಮುದ್ರಾ ಸಾಲ, PM SVANidhi ಮತ್ತು ಸ್ಟ್ಯಾಂಡ್-ಅಪ್ ಇಂಡಿಯಾ.',
+              cta: 'ಪರಿಶೀಲಿಸಿ',
+            },
+            bpl: {
+              title: 'ಬಿಪಿಎಲ್ ಕಾರ್ಡ್ ಸೌಲಭ್ಯಗಳು',
+              desc: 'ಅನ್ನಭಾಗ್ಯ, ಗೃಹಲಕ್ಷ್ಮಿ, ಗೃಹಜ್ಯೋತಿ, ಶಕ್ತಿ ಮತ್ತು ಯುವನಿಧಿ ಯೋಜನೆಗಳು.',
+              cta: 'ಪರಿಶೀಲಿಸಿ',
+            },
+          },
+        },
+        common: {
+          resetFilters: 'ಫಿಲ್ಟರ್ ಮರುಹೊಂದಿಸಿ',
+          showing: 'ತೋರಿಸಲಾಗುತ್ತಿದೆ',
+          schemes: 'ಯೋಜನೆಗಳು',
+          save: 'ಉಳಿಸಿ',
+          saved: 'ಉಳಿಸಲಾಗಿದೆ',
+          howToApply: 'ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ',
+          close: 'ಮುಚ್ಚಿ',
+          benefit: 'ಲಾಭ / ಸಹಾಯಧನ',
+          eligibility: 'ಅರ್ಹತಾ ಮಾನದಂಡ',
+          documents: 'ಅಗತ್ಯ ದಾಖಲೆಗಳು',
+          steps: 'ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಹಂತಗಳು',
+          noResults: 'ನಿಮ್ಮ ಆಯ್ಕೆಗೆ ಹೊಂದಿಕೆಯಾಗುವ ಯೋಜನೆಗಳು ಕಂಡುಬಂದಿಲ್ಲ.',
+          noResultsHint: 'ಫಿಲ್ಟರ್ ಬದಲಾಯಿಸಿ ಅಥವಾ "ಫಿಲ್ಟರ್ ಮರುಹೊಂದಿಸಿ" ಕ್ಲಿಕ್ ಮಾಡಿ.',
+          noSavedTitle: 'ಯಾವುದೇ ಯೋಜನೆಗಳನ್ನು ಉಳಿಸಲಾಗಿಲ್ಲ',
+          noSavedDesc: 'ನಂತರ ವೀಕ್ಷಿಸಲು ಯಾವುದೇ ವಿಭಾಗದಿಂದ ಯೋಜನೆಗಳನ್ನು ಬುಕ್‌ಮಾರ್ಕ್ ಮಾಡಿ.',
+          exploreNow: 'ಯೋಜನೆಗಳನ್ನು ನೋಡಿ',
+          matched: 'ಹೊಂದಾಣಿಕೆ',
+        },
+        filters: {
+          scholarships: {
+            title: 'ವಿದ್ಯಾರ್ಥಿವೇತನ ಪರಿಶೀಲನೆ (ಪದವಿಯವರೆಗೆ)',
+            education: 'ಶಿಕ್ಷಣದ ಹಂತ',
+            category: 'ವರ್ಗ (ಐಚ್ಛಿಕ)',
+            income: 'ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ',
+            merit: 'ಶೇಕಡಾವಾರು ಅಂಕಗಳು',
+            options: {
+              education: {
+                all: 'ಎಲ್ಲಾ ಹಂತಗಳು',
+                primary: 'ಪ್ರಾಥಮಿಕ / ಪ್ರೌಢಶಾಲೆ (1–10)',
+                pu: 'ಪಿಯುಸಿ / 11–12ನೇ ತರಗತಿ',
+                diploma: 'ಡಿಪ್ಲೊಮಾ / ಐಟಿಐ',
+                degree: 'ಪದವಿ (Undergraduate)',
+              },
+              category: {
+                all: 'ಎಲ್ಲಾ ವರ್ಗಗಳು',
+                general: 'ಸಾಮಾನ್ಯ',
+                obc: 'ಒಬಿಸಿ (OBC)',
+                scst: 'ಎಸ್‌ಸಿ / ಎಸ್‌ಟಿ',
+                minority: 'ಅಲ್ಪಸಂಖ್ಯಾತರು',
+                women: 'ಮಹಿಳೆ / ವಿದ್ಯಾರ್ಥಿನಿ',
+              },
+              income: {
+                all: 'ಎಲ್ಲಾ ಆದಾಯ ಮಿತಿಗಳು',
+                below1: '₹1 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ',
+                below2_5: '₹2.5 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ',
+                below5: '₹5 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ',
+                above5: '₹5 ಲಕ್ಷಕ್ಕಿಂತ ಹೆಚ್ಚು',
+              },
+              merit: {
+                all: 'ಎಲ್ಲಾ ಅಂಕಗಳು',
+                below60: '60% ಕ್ಕಿಂತ ಕಡಿಮೆ',
+                between60_75: '60% – 75%',
+                above75: '75% ಕ್ಕಿಂತ ಹೆಚ್ಚು',
+              },
+            },
+          },
+          farmers: {
+            title: 'ರೈತರ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳ ಪರಿಶೀಲನೆ',
+            crop: 'ಬೆಳೆ ವರ್ಗ',
+            land: 'ಜಮೀನಿನ ವಿಸ್ತೀರ್ಣ (ಎಕರೆಗಳಲ್ಲಿ)',
+            support: 'ಅಗತ್ಯವಿರುವ ಸಹಾಯ (ಐಚ್ಛಿಕ)',
+            options: {
+              crop: {
+                all: 'ಎಲ್ಲಾ ಬೆಳೆಗಳು',
+                seasonal: 'ಋತುಮಾನದ ಬೆಳೆಗಳು (ಭತ್ತ, ಗೋಧಿ, ಬೇಳೆಕಾಳು, ತರಕಾರಿ)',
+                floriculture: 'ಪುಷ್ಪಕೃಷಿ (ಹೂವು / ತೋಟಗಾರಿಕೆ)',
+                annual: 'ವಾರ್ಷಿಕ ಬೆಳೆಗಳು (ಕಬ್ಬು, ಹತ್ತಿ, ಬಾಳೆ, ತೋಟ)',
+              },
+              land: {
+                all: 'ಯಾವುದೇ ವಿಸ್ತೀರ್ಣ',
+                below5: '5 ಎಕರೆಗಿಂತ ಕಡಿಮೆ',
+                below10: '10 ಎಕರೆಗಿಂತ ಕಡಿಮೆ',
+                below25: '25 ಎಕರೆಗಿಂತ ಕಡಿಮೆ',
+                below50: '50 ಎಕರೆಗಿಂತ ಕಡಿಮೆ',
+                below100: '100 ಎಕರೆಗಿಂತ ಕಡಿಮೆ',
+              },
+              support: {
+                all: 'ಎಲ್ಲಾ ರೀತಿಯ ಸಹಾಯ',
+                income: 'ಆದಾಯ ಬೆಂಬಲ',
+                insurance: 'ಬೆಳೆ ವಿಮೆ',
+                irrigation: 'ನೀರಾವರಿ / ಹನಿ ನೀರಾವರಿ',
+                equipment: 'ಕೃಷಿ ಯಂತ್ರೋಪಕರಣ ಸಹಾಯಧನ',
+                loans: 'ಸಾಲ ಮತ್ತು ಕ್ರೆಡಿಟ್',
+              },
+            },
+          },
+          business: {
+            title: 'ವ್ಯಾಪಾರ ಮತ್ತು ಸ್ವ-ಉದ್ಯೋಗ ಪರಿಶೀಲನೆ',
+            stage: 'ವ್ಯಾಪಾರದ ಹಂತ',
+            sector: 'ಕ್ಷೇತ್ರ',
+            location: 'ಸ್ಥಳ',
+            category: 'ವರ್ಗ (ಐಚ್ಛಿಕ)',
+            loan: 'ಅಗತ್ಯವಿರುವ ಸಾಲ / ಹೂಡಿಕೆ',
+            options: {
+              stage: {
+                all: 'ಎಲ್ಲಾ ಹಂತಗಳು',
+                new: 'ಹೊಸ ಕಲ್ಪನೆ / ಸ್ಟಾರ್ಟ್‌ಅಪ್',
+                existing: 'ಹಳೆಯ ವ್ಯಾಪಾರದ ವಿಸ್ತರಣೆ',
+              },
+              sector: {
+                all: 'ಎಲ್ಲಾ ಕ್ಷೇತ್ರಗಳು',
+                manufacturing: 'ಉತ್ಪಾದನೆ',
+                service: 'ಸೇವೆ / ಚಿಲ್ಲರೆ / ಅಂಗಡಿ',
+                street: 'ಬೀದಿ ಬದಿ ವ್ಯಾಪಾರಿ / ಸಣ್ಣ ಉದ್ಯಮ',
+              },
+              location: {
+                all: 'ಗ್ರಾಮೀಣ ಮತ್ತು ನಗರ',
+                rural: 'ಗ್ರಾಮೀಣ',
+                urban: 'ನಗರ',
+              },
+              category: {
+                all: 'ಎಲ್ಲಾ ವರ್ಗಗಳು',
+                general: 'ಸಾಮಾನ್ಯ',
+                scst: 'ಎಸ್‌ಸಿ / ಎಸ್‌ಟಿ',
+                obc: 'ಒಬಿಸಿ',
+                minority: 'ಅಲ್ಪಸಂಖ್ಯಾತರು',
+                women: 'ಮಹಿಳಾ ಉದ್ಯಮಿ',
+              },
+              loan: {
+                all: 'ಯಾವುದೇ ಸಾಲದ ಮೊತ್ತ',
+                up50k: '₹50,000 ವರೆಗೆ',
+                up10l: '₹10 ಲಕ್ಷದವರೆಗೆ',
+                mid10_50l: '₹10 ಲಕ್ಷ – ₹50 ಲಕ್ಷ',
+                above50l: '₹50 ಲಕ್ಷಕ್ಕಿಂತ ಹೆಚ್ಚು',
+              },
+            },
+          },
+          bpl: {
+            title: 'ಬಿಪಿಎಲ್ ಕಾರ್ಡ್ ಸೌಲಭ್ಯಗಳ ಪರಿಶೀಲನೆ',
+            ekycTitle: 'ಮುಖ್ಯ e-KYC ಸೂಚನೆ',
+            ekycText: 'ಪಡಿತರ ಮತ್ತು ಡಿಬಿಟಿ (DBT) ಹಣವನ್ನು ಯಾವುದೇ ಅಡೆತಡೆಯಿಲ್ಲದೆ ಪಡೆಯಲು ನಿಮ್ಮ ರೇಷನ್ ಕಾರ್ಡ್ e-KYC ಮತ್ತು ಬ್ಯಾಂಕ್ ಖಾತೆ ಲಿಂಕ್ ಅನ್ನು ನವೀಕರಿಸಿಕೊಳ್ಳಿ.',
+            cardType: 'ಕಾರ್ಡ್ ಪ್ರಕಾರ',
+            member: 'ಸದಸ್ಯರ ವಿವರ',
+            support: 'ಸಹಾಯದ ಕ್ಷೇತ್ರ',
+            options: {
+              cardType: {
+                all: 'ಎಲ್ಲಾ ಕಾರ್ಡ್‌ಗಳು',
+                bpl: 'ಬಿಪಿಎಲ್ (BPL)',
+                aay: 'ಅಂತ್ಯೋದಯ (AAY)',
+              },
+              member: {
+                all: 'ಎಲ್ಲಾ ಸದಸ್ಯರು',
+                family: 'ಕುಟುಂಬ',
+                woman: 'ಮನೆಯ ಯಜಮಾನಿ',
+                mother: 'ಗರ್ಭಿಣಿ / ಬಾಣಂತಿ',
+                senior: 'ಹಿರಿಯ ನಾಗರಿಕರು',
+                student: 'ವಿದ್ಯಾರ್ಥಿ / ಯುವಕರು',
+                unemployed: 'ನಿರುದ್ಯೋಗಿ ಪದವೀಧರ / ಡಿಪ್ಲೊಮಾ',
+              },
+              support: {
+                all: 'ಎಲ್ಲಾ ಸೌಲಭ್ಯಗಳು',
+                food: 'ಆಹಾರ / ಪಡಿತರ',
+                cash: 'ನಗದು / ಡಿಬಿಟಿ ಸಹಾಯ',
+                energy: 'ವಿದ್ಯುತ್ / ಗ್ಯಾಸ್ (LPG)',
+                health: 'ಆರೋಗ್ಯ / ವಿಮೆ',
+                housing: 'ವಸತಿ',
+                travel: 'ಉಚಿತ ಪ್ರಯಾಣ',
+              },
+            },
+          },
+        },
+      },
+      hi: {
+        brand: 'सहायता पोर्टल',
+        tagline: 'सरकारी योजना और छात्रवृत्ति पात्रता जांच',
+        nav: {
+          home: 'होम',
+          scholarships: 'छात्रवृत्ति',
+          farmers: 'किसान',
+          business: 'व्यापार',
+          bpl: 'बीपीएल योजनाएं',
+          saved: 'सहेजी गई',
+        },
+        hero: {
+          badge: 'भारत और कर्नाटक नागरिक सहायता पोर्टल',
+          title: 'अपने लिए सही सरकारी योजनाएं और छात्रवृत्ति खोजें',
+          subtitle: 'शिक्षा, कृषि, व्यापार और बीपीएल कल्याण योजनाओं के लिए हिंदी, कन्नड़ और अंग्रेजी में तुरंत पात्रता जांचें।',
+          cardsTitle: 'पात्रता जांचने के लिए श्रेणी चुनें',
+          cards: {
+            scholarships: {
+              title: 'छात्रवृत्ति पात्रता जांच',
+              desc: 'स्कूल से डिग्री स्तर तक की राज्य और केंद्र सरकार की छात्रवृत्तियां।',
+              cta: 'जांचें',
+            },
+            farmers: {
+              title: 'किसान योजना जांच',
+              desc: 'फसल बीमा, ड्रिप सिंचाई, पीएम-किसान और बागवानी सब्सिडी।',
+              cta: 'जांचें',
+            },
+            business: {
+              title: 'व्यापार और स्वरोजगार',
+              desc: 'PMEGP, मुद्रा लोन, पीएम स्वनिधि और स्टैंड-अप इंडिया सब्सिडी।',
+              cta: 'जांचें',
+            },
+            bpl: {
+              title: 'बीपीएल कार्ड धारक लाभ',
+              desc: 'अन्न भाग्य, गृह लक्ष्मी, गृह ज्योति, शक्ति और युवा निधि योजनाएं।',
+              cta: 'जांचें',
+            },
+          },
+        },
+        common: {
+          resetFilters: 'फ़िल्टर रीसेट करें',
+          showing: 'दिखा रहे हैं',
+          schemes: 'योजनाएं',
+          save: 'सहेजें',
+          saved: 'सहेजा गया',
+          howToApply: 'आवेदन कैसे करें',
+          close: 'बंद करें',
+          benefit: 'लाभ / सब्सिडी',
+          eligibility: 'पात्रता मानदंड',
+          documents: 'आवश्यक दस्तावेज़',
+          steps: 'आवेदन के चरण',
+          noResults: 'आपके चुने गए फ़िल्टर से कोई योजना मेल नहीं खाती।',
+          noResultsHint: 'कृपया फ़िल्टर बदलें या "फ़िल्टर रीसेट करें" पर क्लिक करें।',
+          noSavedTitle: 'अभी कोई योजना सहेजी नहीं गई है',
+          noSavedDesc: 'किसी भी श्रेणी से योजनಷಿ, ವ್ಯಾಪಾರ ಮತ್ತು ಬಿಪಿಎಲ್ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳಿಗೆ ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ.',
           cardsTitle: 'ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಲು ವಿಭಾಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ',
           cards: {
             scholarships: {
