@@ -1,402 +1,2452 @@
 [
   {
-    "id":"post-matric",
-    "portalURL":"https://scholarships.gov.in/",
-    "amount":["Scholarship / fee support varies by class, category and state; verify the amount in the current notification.","ತರಗತಿ, ವರ್ಗ ಮತ್ತು ರಾಜ್ಯದಂತೆ ವಿದ್ಯಾರ್ಥಿವೇತನ / ಶುಲ್ಕ ನೆರವು ಬದಲಾಗುತ್ತದೆ; ಪ್ರಸ್ತುತ ಅಧಿಸೂಚನೆ ಪರಿಶೀಲಿಸಿ.","कक्षा, श्रेणी और राज्य के अनुसार छात्रवृत्ति / शुल्क सहायता बदलती है; वर्तमान सूचना देखें।"],
-    "section":"students",
-    "scope":["central","Karnataka"],
-    "filters":{"education":["pu","diploma","degree"],"category":["scst","obc","minority"],"income":["below1","below2_5","below5"],"merit":["below60","between60_75","above75"]},
-    "deadline":["Annual cycle — check state portal","ವಾರ್ಷಿಕ — ರಾಜ್ಯ ಪೋರ್ಟಲ್ ಪರಿಶೀಲಿಸಿ","वार्षिक चक्र — राज्य पोर्टल देखें"],
-    "coverage":null,
-    "title":["Post-Matric Scholarship","ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ","पोस्ट-मैट्रिक छात्रवृत्ति"],
-    "sponsor":["Central / State Welfare Departments","ಕೇಂದ್ರ / ರಾಜ್ಯ ಕಲ್ಯಾಣ ಇಲಾಖೆ","केंद्र / राज्य कल्याण विभाग"],
-    "benefit":["Tuition support and maintenance allowance; amount varies by scheme","ಶುಲ್ಕ ಸಹಾಯ ಮತ್ತು ನಿರ್ವಹಣಾ ಭತ್ಯೆ; ಮೊತ್ತ ಯೋಜನೆಯಂತೆ","शुल्क सहायता और रखरखाव भत्ता; राशि योजना अनुसार"],
-    "eligibility":["Eligible SC, ST, OBC and minority students in post-matric study; income limits apply.","ಮೆಟ್ರಿಕ್ ನಂತರದ ವ್ಯಾಸಂಗದ ಅರ್ಹ SC, ST, OBC ಮತ್ತು ಅಲ್ಪಸಂಖ್ಯಾತ ವಿದ್ಯಾರ್ಥಿಗಳು; ಆದಾಯ ಮಿತಿ ಅನ್ವಯ.","पोस्ट-मैट्रिक पढ़ाई के पात्र SC, ST, OBC और अल्पसंख्यक छात्र; आय सीमा लागू।"],
-    "match":["Post-matric student","ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿ","पोस्ट-मैट्रिक छात्र"],
-    "documents":[["🪪","Aadhaar / identity proof","ಆಧಾರ್ / ಗುರುತಿನ ಚೀಟಿ","आधार / पहचान पत्र"],["📄","Income and category certificate","ಆದಾಯ ಮತ್ತು ವರ್ಗ ಪ್ರಮಾಣಪತ್ರ","आय और श्रेणी प्रमाणपत्र"],["🎓","Previous marks card and bonafide","ಹಿಂದಿನ ಅಂಕಪಟ್ಟಿ ಮತ್ತು ವ್ಯಾಸಂಗ ಪ್ರಮಾಣ","पिछली अंकसूची और बोनाफाइड"],["🏦","Bank passbook","ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್","बैंक पासबुक"]],
-    "steps":["Check the current state or National Scholarship Portal notification.","ಪ್ರಸ್ತುತ ರಾಜ್ಯ ಅಥವಾ ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ ಪ್ರಕಟಣೆ ಪರಿಶೀಲಿಸಿ.","वर्तमान राज्य या राष्ट्रीय छात्रवृत्ति पोर्टल सूचना देखें।"]
+    "id": "post-matric",
+    "amount": [
+      "₹12,000 per academic year",
+      "ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ₹12,000",
+      "प्रति शैक्षणिक वर्ष ₹12,000"
+    ],
+    "section": "students",
+    "scope": [
+      "central",
+      "Karnataka"
+    ],
+    "filters": {
+      "education": [
+        "pu",
+        "diploma",
+        "degree"
+      ],
+      "category": [
+        "scst",
+        "obc",
+        "minority"
+      ],
+      "income": [
+        "below1",
+        "below2_5",
+        "below5"
+      ],
+      "merit": [
+        "below60",
+        "between60_75",
+        "above75"
+      ]
+    },
+    "deadline": [
+      "Apply by 30 Jun 2027",
+      "30-06-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "30-06-2027 तक आवेदन करें"
+    ],
+    "coverage": [
+      "Fictional project cover: ₹12,000 per academic year",
+      "ಕಾಲ್ಪನಿಕ ಯೋಜನಾ ಕವರ್: ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ₹12,000",
+      "काल्पनिक परियोजना कवर: प्रति शैक्षणिक वर्ष ₹12,000"
+    ],
+    "title": [
+      "Sahaaya Vidya Udaan Award",
+      "ಸಹಾಯಾ ವಿದ್ಯಾ ಉಡಾನ್ ಪ್ರಶಸ್ತಿ",
+      "सहायया विद्या उड़ान पुरस्कार"
+    ],
+    "sponsor": [
+      "Sahaaya Learning Desk",
+      "ಸಹಾಯಾ ಕಲಿಕಾ ಕೇಂದ್ರ",
+      "सहायया शिक्षा केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹12,000 per academic year.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ₹12,000.",
+      "परियोजना लाभ: प्रति शैक्षणिक वर्ष ₹12,000."
+    ],
+    "eligibility": [
+      "For applicants in the selected study level who meet the Sahaaya project criteria.",
+      "ಆಯ್ಕೆಮಾಡಿದ ಶಿಕ್ಷಣ ಹಂತದ ಮತ್ತು ಸಹಾಯಾ ಯೋಜನಾ ಮಾನದಂಡ ಪೂರೈಸುವ ಅರ್ಜಿದಾರರಿಗೆ.",
+      "चयनित शिक्षा स्तर और सहायया परियोजना मानदंड पूरे करने वाले आवेदकों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Students",
+      "ಸಹಾಯಾ ಯೋಜನೆ • students",
+      "सहायया परियोजना • students"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "Aadhaar / identity proof",
+        "ಆಧಾರ್ / ಗುರುತಿನ ಚೀಟಿ",
+        "आधार / पहचान पत्र"
+      ],
+      [
+        "📄",
+        "Income and category certificate",
+        "ಆದಾಯ ಮತ್ತು ವರ್ಗ ಪ್ರಮಾಣಪತ್ರ",
+        "आय और श्रेणी प्रमाणपत्र"
+      ],
+      [
+        "🎓",
+        "Previous marks card and bonafide",
+        "ಹಿಂದಿನ ಅಂಕಪಟ್ಟಿ ಮತ್ತು ವ್ಯಾಸಂಗ ಪ್ರಮಾಣ",
+        "पिछली अंकसूची और बोनाफाइड"
+      ],
+      [
+        "🏦",
+        "Bank passbook",
+        "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "बैंक पासबुक"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"pre-matric",
-    "portalURL":"https://scholarships.gov.in/",
-    "amount":["Scholarship amount varies by programme and class; check the current school / portal notice.","ಯೋಜನೆ ಮತ್ತು ತರಗತಿಯಂತೆ ಮೊತ್ತ ಬದಲಾಗುತ್ತದೆ; ಪ್ರಸ್ತುತ ಶಾಲೆ / ಪೋರ್ಟಲ್ ಅಧಿಸೂಚನೆ ಪರಿಶೀಲಿಸಿ.","कार्यक्रम और कक्षा अनुसार राशि बदलती है; वर्तमान स्कूल / पोर्टल सूचना देखें।"],
-    "section":"students","scope":["central","Karnataka"],
-    "filters":{"education":["primary"],"category":["scst","obc","minority"],"income":["below1","below2_5","below5"],"merit":["below60","between60_75","above75"]},
-    "deadline":["Annual cycle — check school notice","ವಾರ್ಷಿಕ — ಶಾಲೆಯ ಪ್ರಕಟಣೆ ಪರಿಶೀಲಿಸಿ","वार्षिक चक्र — स्कूल सूचना देखें"],
-    "title":["Pre-Matric Scholarship","ಪೂರ್ವ ಮೆಟ್ರಿಕ್ ವಿದ್ಯಾರ್ಥಿವೇತನ","प्री-मैट्रिक छात्रवृत्ति"],
-    "sponsor":["Ministry / State Welfare Department","ಸಚಿವಾಲಯ / ರಾಜ್ಯ ಕಲ್ಯಾಣ ಇಲಾಖೆ","मंत्रालय / राज्य कल्याण विभाग"],
-    "benefit":["Scholarship assistance for eligible school students","ಅರ್ಹ ಶಾಲಾ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ ಸಹಾಯ","पात्र स्कूली छात्रों के लिए छात्रवृत्ति सहायता"],
-    "eligibility":["School students in eligible communities and income groups; requirements vary by notification.","ಅರ್ಹ ಸಮುದಾಯ ಮತ್ತು ಆದಾಯ ವರ್ಗದ ಶಾಲಾ ವಿದ್ಯಾರ್ಥಿಗಳು; ಅಧಿಸೂಚನೆಯಂತೆ ನಿಯಮಗಳು ಬದಲಾಗುತ್ತವೆ.","पात्र समुदाय और आय वर्ग के स्कूली छात्र; सूचना अनुसार शर्तें बदलती हैं।"],
-    "match":["School student","ಶಾಲಾ ವಿದ್ಯಾರ್ಥಿ","स्कूली छात्र"],
-    "documents":[["🪪","Aadhaar / identity proof","ಆಧಾರ್ / ಗುರುತಿನ ಚೀಟಿ","आधार / पहचान पत्र"],["📄","Income and category certificate","ಆದಾಯ ಮತ್ತು ವರ್ಗ ಪ್ರಮಾಣಪತ್ರ","आय और श्रेणी प्रमाणपत्र"],["🏫","School enrolment proof","ಶಾಲಾ ದಾಖಲಾತಿ ಪ್ರಮಾಣ","स्कूल नामांकन प्रमाण"],["🏦","Bank details","ಬ್ಯಾಂಕ್ ವಿವರ","बैंक विवरण"]],
-    "steps":["Ask the school or district welfare office about the current application window.","ಪ್ರಸ್ತುತ ಅರ್ಜಿ ಅವಧಿಗಾಗಿ ಶಾಲೆ ಅಥವಾ ಜಿಲ್ಲಾ ಕಲ್ಯಾಣ ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.","वर्तमान आवेदन अवधि के लिए स्कूल या जिला कल्याण कार्यालय से पूछें।"]
+    "id": "pre-matric",
+    "amount": [
+      "₹6,000 per academic year",
+      "ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ₹6,000",
+      "प्रति शैक्षणिक वर्ष ₹6,000"
+    ],
+    "section": "students",
+    "scope": [
+      "central",
+      "Karnataka"
+    ],
+    "filters": {
+      "education": [
+        "primary"
+      ],
+      "category": [
+        "scst",
+        "obc",
+        "minority"
+      ],
+      "income": [
+        "below1",
+        "below2_5",
+        "below5"
+      ],
+      "merit": [
+        "below60",
+        "between60_75",
+        "above75"
+      ]
+    },
+    "deadline": [
+      "Apply by 07 Jul 2027",
+      "07-07-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "07-07-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya School Star Grant",
+      "ಸಹಾಯಾ ಶಾಲಾ ತಾರೆ ಅನುದಾನ",
+      "सहायया स्कूल स्टार अनुदान"
+    ],
+    "sponsor": [
+      "Sahaaya Learning Desk",
+      "ಸಹಾಯಾ ಕಲಿಕಾ ಕೇಂದ್ರ",
+      "सहायया शिक्षा केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹6,000 per academic year.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ₹6,000.",
+      "परियोजना लाभ: प्रति शैक्षणिक वर्ष ₹6,000."
+    ],
+    "eligibility": [
+      "For applicants in the selected study level who meet the Sahaaya project criteria.",
+      "ಆಯ್ಕೆಮಾಡಿದ ಶಿಕ್ಷಣ ಹಂತದ ಮತ್ತು ಸಹಾಯಾ ಯೋಜನಾ ಮಾನದಂಡ ಪೂರೈಸುವ ಅರ್ಜಿದಾರರಿಗೆ.",
+      "चयनित शिक्षा स्तर और सहायया परियोजना मानदंड पूरे करने वाले आवेदकों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Students",
+      "ಸಹಾಯಾ ಯೋಜನೆ • students",
+      "सहायया परियोजना • students"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "Aadhaar / identity proof",
+        "ಆಧಾರ್ / ಗುರುತಿನ ಚೀಟಿ",
+        "आधार / पहचान पत्र"
+      ],
+      [
+        "📄",
+        "Income and category certificate",
+        "ಆದಾಯ ಮತ್ತು ವರ್ಗ ಪ್ರಮಾಣಪತ್ರ",
+        "आय और श्रेणी प्रमाणपत्र"
+      ],
+      [
+        "🏫",
+        "School enrolment proof",
+        "ಶಾಲಾ ದಾಖಲಾತಿ ಪ್ರಮಾಣ",
+        "स्कूल नामांकन प्रमाण"
+      ],
+      [
+        "🏦",
+        "Bank details",
+        "ಬ್ಯಾಂಕ್ ವಿವರ",
+        "बैंक विवरण"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"merit-scholarship",
-    "portalURL":"https://scholarships.gov.in/",
-    "amount":["Award amount is scheme-specific; confirm the current scholarship notification.","ಪ್ರಶಸ್ತಿ ಮೊತ್ತ ಯೋಜನೆಯಂತೆ; ಪ್ರಸ್ತುತ ವಿದ್ಯಾರ್ಥಿವೇತನ ಅಧಿಸೂಚನೆ ಪರಿಶೀಲಿಸಿ.","पुरस्कार राशि योजना अनुसार; वर्तमान छात्रवृत्ति सूचना देखें।"],
-    "section":"students","scope":["central"],
-    "filters":{"education":["pu","diploma","degree"],"category":["general","obc","scst","minority","women"],"income":["below2_5","below5","above5"],"merit":["between60_75","above75"]},
-    "deadline":["As per academic calendar","ಶೈಕ್ಷಣಿಕ ವೇಳಾಪಟ್ಟಿಯಂತೆ","शैक्षणिक कैलेंडर अनुसार"],
-    "title":["Merit-cum-Means / National Scholarship","ಮೆರಿಟ್-ಕಮ್-ಮೀನ್ಸ್ / ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯಾರ್ಥಿವೇತನ","मेरिट-कम-मीन्स / राष्ट्रीय छात्रवृत्ति"],
-    "sponsor":["Ministry of Education / UGC","ಶಿಕ್ಷಣ ಸಚಿವಾಲಯ / UGC","शिक्षा मंत्रालय / UGC"],
-    "benefit":["Scholarship grant; amount depends on the applicable programme","ವಿದ್ಯಾರ್ಥಿವೇತನ ಅನುದಾನ; ಮೊತ್ತ ಅನ್ವಯಿಸುವ ಯೋಜನೆಯಂತೆ","छात्रवृत्ति अनुदान; राशि लागू कार्यक्रम अनुसार"],
-    "eligibility":["Students meeting the relevant academic performance and family income criteria.","ಸಂಬಂಧಿತ ಶೈಕ್ಷಣಿಕ ಸಾಧನೆ ಮತ್ತು ಕುಟುಂಬದ ಆದಾಯ ಮಾನದಂಡಗಳನ್ನು ಪೂರೈಸುವ ವಿದ್ಯಾರ್ಥಿಗಳು.","संबंधित शैक्षणिक प्रदर्शन और पारिवारिक आय मानदंड पूरे करने वाले छात्र।"],
-    "match":["Merit-based opportunity","ಮೆರಿಟ್ ಆಧಾರಿತ ಅವಕಾಶ","मेरिट आधारित अवसर"],
-    "documents":[["🎓","Marks cards / transcripts","ಅಂಕಪಟ್ಟಿ / ಶೈಕ್ಷಣಿಕ ದಾಖಲೆ","अंकसूची / शैक्षणिक रिकॉर्ड"],["📄","Income certificate","ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ","आय प्रमाणपत्र"],["🏫","Bonafide / enrolment certificate","ವ್ಯಾಸಂಗ / ದಾಖಲಾತಿ ಪ್ರಮಾಣಪತ್ರ","बोनाफाइड / नामांकन प्रमाणपत्र"],["🏦","Bank account details","ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರ","बैंक खाता विवरण"]],
-    "steps":["Search the National Scholarship Portal for currently open programmes.","ಪ್ರಸ್ತುತ ತೆರೆದಿರುವ ಯೋಜನೆಗಳಿಗಾಗಿ ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ ಪರಿಶೀಲಿಸಿ.","वर्तमान खुले कार्यक्रमों के लिए राष्ट्रीय छात्रवृत्ति पोर्टल देखें।"]
+    "id": "merit-scholarship",
+    "amount": [
+      "₹18,000 per academic year",
+      "ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ₹18,000",
+      "प्रति शैक्षणिक वर्ष ₹18,000"
+    ],
+    "section": "students",
+    "scope": [
+      "central"
+    ],
+    "filters": {
+      "education": [
+        "pu",
+        "diploma",
+        "degree"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "scst",
+        "minority",
+        "women"
+      ],
+      "income": [
+        "below2_5",
+        "below5",
+        "above5"
+      ],
+      "merit": [
+        "between60_75",
+        "above75"
+      ]
+    },
+    "deadline": [
+      "Apply by 14 Jul 2027",
+      "14-07-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "14-07-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Merit Spark Scholarship",
+      "ಸಹಾಯಾ ಮೆರಿಟ್ ಸ್ಪಾರ್ಕ್ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+      "सहायया मेरिट स्पार्क छात्रवृत्ति"
+    ],
+    "sponsor": [
+      "Sahaaya Learning Desk",
+      "ಸಹಾಯಾ ಕಲಿಕಾ ಕೇಂದ್ರ",
+      "सहायया शिक्षा केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹18,000 per academic year.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ₹18,000.",
+      "परियोजना लाभ: प्रति शैक्षणिक वर्ष ₹18,000."
+    ],
+    "eligibility": [
+      "For applicants in the selected study level who meet the Sahaaya project criteria.",
+      "ಆಯ್ಕೆಮಾಡಿದ ಶಿಕ್ಷಣ ಹಂತದ ಮತ್ತು ಸಹಾಯಾ ಯೋಜನಾ ಮಾನದಂಡ ಪೂರೈಸುವ ಅರ್ಜಿದಾರರಿಗೆ.",
+      "चयनित शिक्षा स्तर और सहायया परियोजना मानदंड पूरे करने वाले आवेदकों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Students",
+      "ಸಹಾಯಾ ಯೋಜನೆ • students",
+      "सहायया परियोजना • students"
+    ],
+    "documents": [
+      [
+        "🎓",
+        "Marks cards / transcripts",
+        "ಅಂಕಪಟ್ಟಿ / ಶೈಕ್ಷಣಿಕ ದಾಖಲೆ",
+        "अंकसूची / शैक्षणिक रिकॉर्ड"
+      ],
+      [
+        "📄",
+        "Income certificate",
+        "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+        "आय प्रमाणपत्र"
+      ],
+      [
+        "🏫",
+        "Bonafide / enrolment certificate",
+        "ವ್ಯಾಸಂಗ / ದಾಖಲಾತಿ ಪ್ರಮಾಣಪತ್ರ",
+        "बोनाफाइड / नामांकन प्रमाणपत्र"
+      ],
+      [
+        "🏦",
+        "Bank account details",
+        "ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರ",
+        "बैंक खाता विवरण"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"pmegp","section":"business","scope":["central"],
-    "portalURL":"https://www.kviconline.gov.in/pmegpeportal/",
-    "amount":["15%–35% margin-money subsidy, subject to project ceiling, location, category and contribution rules.","ಯೋಜನಾ ಮಿತಿ, ಸ್ಥಳ, ವರ್ಗ ಮತ್ತು ಸ್ವಂತ ಪಾಲಿನ ನಿಯಮಗಳಿಗೆ ಒಳಪಟ್ಟು 15%–35% ಮಾರ್ಜಿನ್ ಹಣ ಸಹಾಯಧನ.","परियोजना सीमा, स्थान, श्रेणी और स्वयं के योगदान की शर्तों के अधीन 15%–35% मार्जिन मनी सब्सिडी।"],
-    "filters":{"stage":["new","existing"],"sector":["manufacturing","service"],"location":["rural","urban"],"category":["general","scst","obc","minority","women"],"loan":["up10l","mid10_50l","above50l"]},
-    "deadline":["Open year-round — subject to bank / allocation","ವರ್ಷಪೂರ್ತಿ — ಬ್ಯಾಂಕ್ / ಹಂಚಿಕೆಗೆ ಒಳಪಟ್ಟಿದೆ","सालभर खुला — बैंक / आवंटन पर निर्भर"],
-    "title":["Prime Minister's Employment Generation Programme (PMEGP)","ಪ್ರಧಾನಮಂತ್ರಿ ಉದ್ಯೋಗ ಸೃಜನ ಕಾರ್ಯಕ್ರಮ (PMEGP)","प्रधानमंत्री रोजगार सृजन कार्यक्रम (PMEGP)"],
-    "sponsor":["KVIC / Ministry of MSME","KVIC / MSME ಸಚಿವಾಲಯ","KVIC / MSME मंत्रालय"],
-    "benefit":["Margin-money subsidy generally 15%–35%; project ceilings and own contribution apply.","ಸಾಮಾನ್ಯವಾಗಿ 15%–35% ಮಾರ್ಜಿನ್ ಹಣ ಸಹಾಯಧನ; ಯೋಜನಾ ಮಿತಿ ಮತ್ತು ಸ್ವಂತ ಪಾಲು ಅನ್ವಯ.","सामान्यतः 15%–35% मार्जिन मनी सब्सिडी; परियोजना सीमा और स्वयं का योगदान लागू।"],
-    "eligibility":["New eligible micro-enterprises; activity, project cost, education and subsidy rules apply.","ಅರ್ಹ ಹೊಸ ಸೂಕ್ಷ್ಮ ಉದ್ಯಮಗಳು; ಚಟುವಟಿಕೆ, ಯೋಜನಾ ವೆಚ್ಚ, ಶಿಕ್ಷಣ ಮತ್ತು ಸಹಾಯಧನ ನಿಯಮಗಳು ಅನ್ವಯ.","पात्र नए सूक्ष्म उद्यम; गतिविधि, परियोजना लागत, शिक्षा और सब्सिडी नियम लागू।"],
-    "match":["New / expanding micro-enterprise","ಹೊಸ / ವಿಸ್ತರಿಸುತ್ತಿರುವ ಸೂಕ್ಷ್ಮ ಉದ್ಯಮ","नया / विस्तारित सूक्ष्म उद्यम"],
-    "documents":[["🪪","Aadhaar and identity proof","ಆಧಾರ್ ಮತ್ತು ಗುರುತಿನ ದಾಖಲೆ","आधार और पहचान प्रमाण"],["📊","Project Report / DPR","ಯೋಜನಾ ವರದಿ / DPR","परियोजना रिपोर्ट / DPR"],["🏭","Udyam / business details, if applicable","ಅನ್ವಯಿಸಿದರೆ Udyam / ಉದ್ಯಮ ವಿವರ","लागू हो तो उद्यम / व्यवसाय विवरण"],["🏦","Bank account and quotations","ಬ್ಯಾಂಕ್ ಖಾತೆ ಮತ್ತು ದರಪಟ್ಟಿ","बैंक खाता और कोटेशन"]],
-    "steps":["Apply through the official PMEGP portal and follow bank appraisal and training steps.","ಅಧಿಕೃತ PMEGP ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ; ಬ್ಯಾಂಕ್ ಪರಿಶೀಲನೆ ಮತ್ತು ತರಬೇತಿ ಹಂತಗಳನ್ನು ಅನುಸರಿಸಿ.","आधिकारिक PMEGP पोर्टल से आवेदन करें और बैंक मूल्यांकन व प्रशिक्षण चरण पूरे करें।"]
+    "id": "pmegp",
+    "section": "business",
+    "scope": [
+      "central"
+    ],
+    "amount": [
+      "Up to ₹2,50,000 project grant",
+      "₹2,50,000 ವರೆಗೆ ಯೋಜನಾ ಅನುದಾನ",
+      "₹2,50,000 तक परियोजना अनुदान"
+    ],
+    "filters": {
+      "stage": [
+        "new",
+        "existing"
+      ],
+      "sector": [
+        "manufacturing",
+        "service"
+      ],
+      "location": [
+        "rural",
+        "urban"
+      ],
+      "category": [
+        "general",
+        "scst",
+        "obc",
+        "minority",
+        "women"
+      ],
+      "loan": [
+        "up10l",
+        "mid10_50l",
+        "above50l"
+      ]
+    },
+    "deadline": [
+      "Apply by 21 Jul 2027",
+      "21-07-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "21-07-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Enterprise Launch Fund",
+      "ಸಹಾಯಾ ಉದ್ಯಮ ಆರಂಭ ನಿಧಿ",
+      "सहायया उद्यम शुरुआत निधि"
+    ],
+    "sponsor": [
+      "Sahaaya Enterprise Desk",
+      "ಸಹಾಯಾ ಉದ್ಯಮ ಕೇಂದ್ರ",
+      "सहायया उद्यम केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: Up to ₹2,50,000 project grant.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ₹2,50,000 ವರೆಗೆ ಯೋಜನಾ ಅನುದಾನ.",
+      "परियोजना लाभ: ₹2,50,000 तक परियोजना अनुदान."
+    ],
+    "eligibility": [
+      "For applicants matching the selected business stage, sector and project criteria.",
+      "ಆಯ್ಕೆಮಾಡಿದ ಉದ್ಯಮ ಹಂತ, ವಲಯ ಮತ್ತು ಯೋಜನಾ ಮಾನದಂಡಗಳಿಗೆ ಹೊಂದುವ ಅರ್ಜಿದಾರರಿಗೆ.",
+      "चयनित व्यवसाय चरण, क्षेत्र और परियोजना मानदंड से मेल खाने वाले आवेदकों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Business",
+      "ಸಹಾಯಾ ಯೋಜನೆ • business",
+      "सहायया परियोजना • business"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "Aadhaar and identity proof",
+        "ಆಧಾರ್ ಮತ್ತು ಗುರುತಿನ ದಾಖಲೆ",
+        "आधार और पहचान प्रमाण"
+      ],
+      [
+        "📊",
+        "Project Report / DPR",
+        "ಯೋಜನಾ ವರದಿ / DPR",
+        "परियोजना रिपोर्ट / DPR"
+      ],
+      [
+        "🏭",
+        "Udyam / business details, if applicable",
+        "ಅನ್ವಯಿಸಿದರೆ Udyam / ಉದ್ಯಮ ವಿವರ",
+        "लागू हो तो उद्यम / व्यवसाय विवरण"
+      ],
+      [
+        "🏦",
+        "Bank account and quotations",
+        "ಬ್ಯಾಂಕ್ ಖಾತೆ ಮತ್ತು ದರಪಟ್ಟಿ",
+        "बैंक खाता और कोटेशन"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"mudra","section":"business","scope":["central"],
-    "portalURL":"https://www.mudra.org.in/",
-    "amount":["Loan amount and interest are set by the lender and MUDRA category; this is credit, not a grant.","ಸಾಲದ ಮೊತ್ತ ಮತ್ತು ಬಡ್ಡಿಯನ್ನು ಸಾಲದಾತರು ಹಾಗೂ ಮುದ್ರಾ ವರ್ಗ ನಿಗದಿಪಡಿಸುತ್ತವೆ; ಇದು ಸಾಲ, ಅನುದಾನವಲ್ಲ.","ऋण राशि और ब्याज ऋणदाता व मुद्रा श्रेणी तय करते हैं; यह ऋण है, अनुदान नहीं।"],
-    "filters":{"stage":["new","existing"],"sector":["manufacturing","service","street"],"location":["rural","urban"],"category":["general","scst","obc","minority","women"],"loan":["up50k","up10l","mid10_50l"]},
-    "deadline":["Open year-round through participating lenders","ಭಾಗವಹಿಸುವ ಸಾಲದಾತರ ಮೂಲಕ ವರ್ಷಪೂರ್ತಿ ಲಭ್ಯ","भागीदार ऋणदाताओं के माध्यम से सालभर उपलब्ध"],
-    "title":["Pradhan Mantri MUDRA Yojana","ಪ್ರಧಾನಮಂತ್ರಿ ಮುದ್ರಾ ಯೋಜನೆ","प्रधानमंत्री मुद्रा योजना"],
-    "sponsor":["Banks / eligible lending institutions","ಬ್ಯಾಂಕ್‌ಗಳು / ಅರ್ಹ ಸಾಲ ಸಂಸ್ಥೆಗಳು","बैंक / पात्र ऋण संस्थान"],
-    "benefit":["Business loans under Shishu, Kishor and Tarun categories; terms set by lender.","ಶಿಶು, ಕಿಶೋರ್ ಮತ್ತು ತರುಣ ವಿಭಾಗಗಳಲ್ಲಿ ವ್ಯಾಪಾರ ಸಾಲ; ಷರತ್ತುಗಳನ್ನು ಸಾಲದಾತರು ನಿಗದಿಪಡಿಸುತ್ತಾರೆ.","शिशु, किशोर और तरुण श्रेणियों में व्यापार ऋण; शर्तें ऋणदाता तय करता है।"],
-    "eligibility":["Non-corporate, non-farm micro and small businesses meeting lender criteria.","ಸಾಲದಾತರ ಮಾನದಂಡ ಪೂರೈಸುವ ಕೃಷಿಯೇತರ ಸೂಕ್ಷ್ಮ ಮತ್ತು ಸಣ್ಣ ಉದ್ಯಮಗಳು.","ऋणदाता के मानदंड पूरे करने वाले गैर-कृषि सूक्ष्म और छोटे व्यवसाय।"],
-    "match":["Micro / small business","ಸೂಕ್ಷ್ಮ / ಸಣ್ಣ ಉದ್ಯಮ","सूक्ष्म / छोटा व्यवसाय"],
-    "documents":[["🪪","Aadhaar, PAN and address proof","ಆಧಾರ್, PAN ಮತ್ತು ವಿಳಾಸ ದಾಖಲೆ","आधार, PAN और पता प्रमाण"],["📊","Business plan / project estimate","ವ್ಯಾಪಾರ ಯೋಜನೆ / ಯೋಜನಾ ಅಂದಾಜು","व्यवसाय योजना / परियोजना अनुमान"],["🏭","Udyam registration, if applicable","ಅನ್ವಯಿಸಿದರೆ Udyam ನೋಂದಣಿ","लागू हो तो उद्यम पंजीकरण"],["🏦","Bank statements and quotations","ಬ್ಯಾಂಕ್ ಸ್ಟೇಟ್ಮೆಂಟ್ ಮತ್ತು ದರಪಟ್ಟಿ","बैंक स्टेटमेंट और कोटेशन"]],
-    "steps":["Contact a participating bank or lender and submit its application.","ಭಾಗವಹಿಸುವ ಬ್ಯಾಂಕ್ ಅಥವಾ ಸಾಲದಾತರನ್ನು ಸಂಪರ್ಕಿಸಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.","भागीदार बैंक या ऋणदाता से संपर्क कर आवेदन जमा करें।"]
+    "id": "mudra",
+    "section": "business",
+    "scope": [
+      "central"
+    ],
+    "amount": [
+      "Loans from ₹25,000 to ₹5,00,000",
+      "₹25,000 ರಿಂದ ₹5,00,000 ವರೆಗೆ ಸಾಲ",
+      "₹25,000 से ₹5,00,000 तक ऋण"
+    ],
+    "filters": {
+      "stage": [
+        "new",
+        "existing"
+      ],
+      "sector": [
+        "manufacturing",
+        "service",
+        "street"
+      ],
+      "location": [
+        "rural",
+        "urban"
+      ],
+      "category": [
+        "general",
+        "scst",
+        "obc",
+        "minority",
+        "women"
+      ],
+      "loan": [
+        "up50k",
+        "up10l",
+        "mid10_50l"
+      ]
+    },
+    "deadline": [
+      "Apply by 28 Jul 2027",
+      "28-07-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "28-07-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Micro Venture Loan",
+      "ಸಹಾಯಾ ಸೂಕ್ಷ್ಮ ಉದ್ಯಮ ಸಾಲ",
+      "सहायया सूक्ष्म उद्यम ऋण"
+    ],
+    "sponsor": [
+      "Sahaaya Enterprise Desk",
+      "ಸಹಾಯಾ ಉದ್ಯಮ ಕೇಂದ್ರ",
+      "सहायया उद्यम केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: Loans from ₹25,000 to ₹5,00,000.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ₹25,000 ರಿಂದ ₹5,00,000 ವರೆಗೆ ಸಾಲ.",
+      "परियोजना लाभ: ₹25,000 से ₹5,00,000 तक ऋण."
+    ],
+    "eligibility": [
+      "For applicants matching the selected business stage, sector and project criteria.",
+      "ಆಯ್ಕೆಮಾಡಿದ ಉದ್ಯಮ ಹಂತ, ವಲಯ ಮತ್ತು ಯೋಜನಾ ಮಾನದಂಡಗಳಿಗೆ ಹೊಂದುವ ಅರ್ಜಿದಾರರಿಗೆ.",
+      "चयनित व्यवसाय चरण, क्षेत्र और परियोजना मानदंड से मेल खाने वाले आवेदकों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Business",
+      "ಸಹಾಯಾ ಯೋಜನೆ • business",
+      "सहायया परियोजना • business"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "Aadhaar, PAN and address proof",
+        "ಆಧಾರ್, PAN ಮತ್ತು ವಿಳಾಸ ದಾಖಲೆ",
+        "आधार, PAN और पता प्रमाण"
+      ],
+      [
+        "📊",
+        "Business plan / project estimate",
+        "ವ್ಯಾಪಾರ ಯೋಜನೆ / ಯೋಜನಾ ಅಂದಾಜು",
+        "व्यवसाय योजना / परियोजना अनुमान"
+      ],
+      [
+        "🏭",
+        "Udyam registration, if applicable",
+        "ಅನ್ವಯಿಸಿದರೆ Udyam ನೋಂದಣಿ",
+        "लागू हो तो उद्यम पंजीकरण"
+      ],
+      [
+        "🏦",
+        "Bank statements and quotations",
+        "ಬ್ಯಾಂಕ್ ಸ್ಟೇಟ್ಮೆಂಟ್ ಮತ್ತು ದರಪಟ್ಟಿ",
+        "बैंक स्टेटमेंट और कोटेशन"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"svanidhi","section":"business","scope":["central"],
-    "portalURL":"https://pmsvanidhi.mohua.gov.in/",
-    "amount":["Working-capital loan is issued in eligible tranches; check current tranche limits and incentives on the portal.","ಅರ್ಹ ಹಂತಗಳಲ್ಲಿ ಕಾರ್ಯನಿರತ ಬಂಡವಾಳ ಸಾಲ; ಪ್ರಸ್ತುತ ಹಂತದ ಮಿತಿ ಮತ್ತು ಪ್ರೋತ್ಸಾಹವನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.","पात्र चरणों में कार्यशील पूंजी ऋण; वर्तमान किस्त सीमा और प्रोत्साहन पोर्टल पर जांचें।"],
-    "filters":{"stage":["new","existing"],"sector":["street"],"location":["urban"],"category":["general","scst","obc","minority","women"],"loan":["up50k"]},
-    "deadline":["Open year-round — check current lending cycle","ವರ್ಷಪೂರ್ತಿ — ಪ್ರಸ್ತುತ ಸಾಲ ಚಕ್ರ ಪರಿಶೀಲಿಸಿ","सालभर खुला — वर्तमान ऋण चक्र देखें"],
-    "title":["PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi)","PM ಬೀದಿ ವ್ಯಾಪಾರಿಗಳ ಆತ್ಮನಿರ್ಭರ ನಿಧಿ (PM SVANidhi)","पीएम स्ट्रीट वेंडर्स आत्मनिर्भर निधि (PM SVANidhi)"],
-    "sponsor":["Ministry of Housing and Urban Affairs","ವಸತಿ ಮತ್ತು ನಗರ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ","आवासन और शहरी कार्य मंत्रालय"],
-    "benefit":["Collateral-free working capital loan; later tranches and incentives are subject to scheme rules.","ಭದ್ರತೆ ರಹಿತ ಕಾರ್ಯನಿರತ ಬಂಡವಾಳ ಸಾಲ; ಮುಂದಿನ ಹಂತ ಮತ್ತು ಪ್ರೋತ್ಸಾಹ ಯೋಜನಾ ನಿಯಮಗಳಿಗೆ ಒಳಪಟ್ಟಿದೆ.","बिना गारंटी कार्यशील पूंजी ऋण; आगे की किस्तें और प्रोत्साहन योजना नियमों पर निर्भर।"],
-    "eligibility":["Identified urban street vendors meeting current programme requirements.","ಪ್ರಸ್ತುತ ಕಾರ್ಯಕ್ರಮದ ಮಾನದಂಡ ಪೂರೈಸುವ ಗುರುತಿಸಲ್ಪಟ್ಟ ನಗರ ಬೀದಿ ವ್ಯಾಪಾರಿಗಳು.","वर्तमान कार्यक्रम की शर्तें पूरी करने वाले चिन्हित शहरी स्ट्रीट वेंडर।"],
-    "match":["Urban street vendor","ನಗರ ಬೀದಿ ವ್ಯಾಪಾರಿ","शहरी स्ट्रीट वेंडर"],
-    "documents":[["🪪","Aadhaar / identity proof","ಆಧಾರ್ / ಗುರುತಿನ ದಾಖಲೆ","आधार / पहचान प्रमाण"],["🛒","Vending certificate / Letter of Recommendation","ವ್ಯಾಪಾರ ಪ್ರಮಾಣಪತ್ರ / ಶಿಫಾರಸು ಪತ್ರ","वेंडिंग प्रमाणपत्र / अनुशंसा पत्र"],["🏦","Bank account details","ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರ","बैंक खाता विवरण"],["📱","Mobile number linked to Aadhaar","ಆಧಾರ್‌ಗೆ ಲಿಂಕ್ ಮಾಡಿದ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ","आधार से जुड़ा मोबाइल नंबर"]],
-    "steps":["Check vendor status with the Urban Local Body and apply through the official channel.","ನಗರ ಸ್ಥಳೀಯ ಸಂಸ್ಥೆಯಲ್ಲಿ ವ್ಯಾಪಾರಿ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ ಅಧಿಕೃತ ಮಾರ್ಗದಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.","शहरी स्थानीय निकाय से वेंडर स्थिति जांचें और आधिकारिक माध्यम से आवेदन करें।"]
+    "id": "svanidhi",
+    "section": "business",
+    "scope": [
+      "central"
+    ],
+    "amount": [
+      "₹20,000 starter loan",
+      "₹20,000 ಆರಂಭಿಕ ಸಾಲ",
+      "₹20,000 शुरुआती ऋण"
+    ],
+    "filters": {
+      "stage": [
+        "new",
+        "existing"
+      ],
+      "sector": [
+        "street"
+      ],
+      "location": [
+        "urban"
+      ],
+      "category": [
+        "general",
+        "scst",
+        "obc",
+        "minority",
+        "women"
+      ],
+      "loan": [
+        "up50k"
+      ]
+    },
+    "deadline": [
+      "Apply by 04 Aug 2027",
+      "04-08-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "04-08-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Street Seller Starter Fund",
+      "ಸಹಾಯಾ ಬೀದಿ ವ್ಯಾಪಾರಿ ಆರಂಭ ನಿಧಿ",
+      "सहायया स्ट्रीट वेंडर शुरुआती निधि"
+    ],
+    "sponsor": [
+      "Sahaaya Enterprise Desk",
+      "ಸಹಾಯಾ ಉದ್ಯಮ ಕೇಂದ್ರ",
+      "सहायया उद्यम केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹20,000 starter loan.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ₹20,000 ಆರಂಭಿಕ ಸಾಲ.",
+      "परियोजना लाभ: ₹20,000 शुरुआती ऋण."
+    ],
+    "eligibility": [
+      "For applicants matching the selected business stage, sector and project criteria.",
+      "ಆಯ್ಕೆಮಾಡಿದ ಉದ್ಯಮ ಹಂತ, ವಲಯ ಮತ್ತು ಯೋಜನಾ ಮಾನದಂಡಗಳಿಗೆ ಹೊಂದುವ ಅರ್ಜಿದಾರರಿಗೆ.",
+      "चयनित व्यवसाय चरण, क्षेत्र और परियोजना मानदंड से मेल खाने वाले आवेदकों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Business",
+      "ಸಹಾಯಾ ಯೋಜನೆ • business",
+      "सहायया परियोजना • business"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "Aadhaar / identity proof",
+        "ಆಧಾರ್ / ಗುರುತಿನ ದಾಖಲೆ",
+        "आधार / पहचान प्रमाण"
+      ],
+      [
+        "🛒",
+        "Vending certificate / Letter of Recommendation",
+        "ವ್ಯಾಪಾರ ಪ್ರಮಾಣಪತ್ರ / ಶಿಫಾರಸು ಪತ್ರ",
+        "वेंडिंग प्रमाणपत्र / अनुशंसा पत्र"
+      ],
+      [
+        "🏦",
+        "Bank account details",
+        "ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರ",
+        "बैंक खाता विवरण"
+      ],
+      [
+        "📱",
+        "Mobile number linked to Aadhaar",
+        "ಆಧಾರ್‌ಗೆ ಲಿಂಕ್ ಮಾಡಿದ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
+        "आधार से जुड़ा मोबाइल नंबर"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"stand-up","section":"business","scope":["central"],
-    "portalURL":"https://www.standupmitra.in/",
-    "amount":["Composite bank loan amount and repayment terms depend on project appraisal and lender approval.","ಯೋಜನಾ ಮೌಲ್ಯಮಾಪನ ಮತ್ತು ಬ್ಯಾಂಕ್ ಅನುಮೋದನೆಯಂತೆ ಸಂಯುಕ್ತ ಸಾಲದ ಮೊತ್ತ ಹಾಗೂ ಮರುಪಾವತಿ ಷರತ್ತುಗಳು ಬದಲಾಗುತ್ತವೆ.","परियोजना मूल्यांकन और बैंक स्वीकृति के अनुसार संयुक्त ऋण राशि और पुनर्भुगतान शर्तें तय होती हैं।"],
-    "filters":{"stage":["new"],"sector":["manufacturing","service"],"location":["rural","urban"],"category":["scst","women"],"loan":["mid10_50l","above50l"]},
-    "deadline":["Open year-round through participating banks","ಭಾಗವಹಿಸುವ ಬ್ಯಾಂಕ್‌ಗಳ ಮೂಲಕ ವರ್ಷಪೂರ್ತಿ ಲಭ್ಯ","भागीदार बैंकों के माध्यम से सालभर उपलब्ध"],
-    "title":["Stand-Up India","ಸ್ಟ್ಯಾಂಡ್-ಅಪ್ ಇಂಡಿಯಾ","स्टैंड-अप इंडिया"],
-    "sponsor":["Department of Financial Services","ಹಣಕಾಸು ಸೇವೆಗಳ ಇಲಾಖೆ","वित्तीय सेवा विभाग"],
-    "benefit":["Composite bank loans for eligible SC/ST and women entrepreneurs; bank terms apply.","ಅರ್ಹ SC/ST ಮತ್ತು ಮಹಿಳಾ ಉದ್ಯಮಿಗಳಿಗೆ ಸಂಯುಕ್ತ ಬ್ಯಾಂಕ್ ಸಾಲ; ಬ್ಯಾಂಕ್ ಷರತ್ತುಗಳು ಅನ್ವಯ.","पात्र SC/ST और महिला उद्यमियों के लिए संयुक्त बैंक ऋण; बैंक शर्तें लागू।"],
-    "eligibility":["Greenfield enterprise promoted by an eligible SC/ST or woman entrepreneur.","ಅರ್ಹ SC/ST ಅಥವಾ ಮಹಿಳಾ ಉದ್ಯಮಿಯಿಂದ ಆರಂಭವಾಗುವ ಗ್ರೀನ್‌ಫೀಲ್ಡ್ ಉದ್ಯಮ.","पात्र SC/ST या महिला उद्यमी द्वारा स्थापित ग्रीनफील्ड उद्यम।"],
-    "match":["Women / SC-ST entrepreneur","ಮಹಿಳೆ / SC-ST ಉದ್ಯಮಿ","महिला / SC-ST उद्यमी"],
-    "documents":[["🪪","Aadhaar, PAN and category proof","ಆಧಾರ್, PAN ಮತ್ತು ವರ್ಗ ಪ್ರಮಾಣ","आधार, PAN और श्रेणी प्रमाण"],["📊","Project Report / DPR","ಯೋಜನಾ ವರದಿ / DPR","परियोजना रिपोर्ट / DPR"],["🏭","Udyam and business registration","Udyam ಮತ್ತು ಉದ್ಯಮ ನೋಂದಣಿ","उद्यम और व्यवसाय पंजीकरण"],["🏦","Bank statements and quotations","ಬ್ಯಾಂಕ್ ಸ್ಟೇಟ್ಮೆಂಟ್ ಮತ್ತು ದರಪಟ್ಟಿ","बैंक स्टेटमेंट और कोटेशन"]],
-    "steps":["Apply through a participating bank or the official Stand-Up India portal.","ಭಾಗವಹಿಸುವ ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಧಿಕೃತ Stand-Up India ಪೋರ್ಟಲ್ ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.","भागीदार बैंक या आधिकारिक Stand-Up India पोर्टल से आवेदन करें।"]
+    "id": "stand-up",
+    "section": "business",
+    "scope": [
+      "central"
+    ],
+    "amount": [
+      "Up to ₹8,00,000 founder loan",
+      "₹8,00,000 ವರೆಗೆ ಸ್ಥಾಪಕರ ಸಾಲ",
+      "₹8,00,000 तक संस्थापक ऋण"
+    ],
+    "filters": {
+      "stage": [
+        "new"
+      ],
+      "sector": [
+        "manufacturing",
+        "service"
+      ],
+      "location": [
+        "rural",
+        "urban"
+      ],
+      "category": [
+        "scst",
+        "women"
+      ],
+      "loan": [
+        "mid10_50l",
+        "above50l"
+      ]
+    },
+    "deadline": [
+      "Apply by 11 Aug 2027",
+      "11-08-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "11-08-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Community Founders Fund",
+      "ಸಹಾಯಾ ಸಮುದಾಯ ಸ್ಥಾಪಕರ ನಿಧಿ",
+      "सहायया समुदाय संस्थापक निधि"
+    ],
+    "sponsor": [
+      "Sahaaya Enterprise Desk",
+      "ಸಹಾಯಾ ಉದ್ಯಮ ಕೇಂದ್ರ",
+      "सहायया उद्यम केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: Up to ₹8,00,000 founder loan.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ₹8,00,000 ವರೆಗೆ ಸ್ಥಾಪಕರ ಸಾಲ.",
+      "परियोजना लाभ: ₹8,00,000 तक संस्थापक ऋण."
+    ],
+    "eligibility": [
+      "For applicants matching the selected business stage, sector and project criteria.",
+      "ಆಯ್ಕೆಮಾಡಿದ ಉದ್ಯಮ ಹಂತ, ವಲಯ ಮತ್ತು ಯೋಜನಾ ಮಾನದಂಡಗಳಿಗೆ ಹೊಂದುವ ಅರ್ಜಿದಾರರಿಗೆ.",
+      "चयनित व्यवसाय चरण, क्षेत्र और परियोजना मानदंड से मेल खाने वाले आवेदकों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Business",
+      "ಸಹಾಯಾ ಯೋಜನೆ • business",
+      "सहायया परियोजना • business"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "Aadhaar, PAN and category proof",
+        "ಆಧಾರ್, PAN ಮತ್ತು ವರ್ಗ ಪ್ರಮಾಣ",
+        "आधार, PAN और श्रेणी प्रमाण"
+      ],
+      [
+        "📊",
+        "Project Report / DPR",
+        "ಯೋಜನಾ ವರದಿ / DPR",
+        "परियोजना रिपोर्ट / DPR"
+      ],
+      [
+        "🏭",
+        "Udyam and business registration",
+        "Udyam ಮತ್ತು ಉದ್ಯಮ ನೋಂದಣಿ",
+        "उद्यम और व्यवसाय पंजीकरण"
+      ],
+      [
+        "🏦",
+        "Bank statements and quotations",
+        "ಬ್ಯಾಂಕ್ ಸ್ಟೇಟ್ಮೆಂಟ್ ಮತ್ತು ದರಪಟ್ಟಿ",
+        "बैंक स्टेटमेंट और कोटेशन"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"cgtmse","section":"business","scope":["central"],
-    "portalURL":"https://www.cgtmse.in/",
-    "amount":["Credit guarantee support, not a cash grant; guarantee coverage and fees depend on current rules and lender.","ಇದು ನಗದು ಅನುದಾನವಲ್ಲ, ಸಾಲ ಖಾತರಿ ನೆರವು; ಖಾತರಿ ಕವರ್ ಮತ್ತು ಶುಲ್ಕ ಪ್ರಸ್ತುತ ನಿಯಮ ಹಾಗೂ ಸಾಲದಾತರಂತೆ.","यह नकद अनुदान नहीं, ऋण गारंटी सहायता है; कवर और शुल्क वर्तमान नियम व ऋणदाता पर निर्भर।"],
-    "filters":{"stage":["new","existing"],"sector":["manufacturing","service"],"location":["rural","urban"],"category":["general","scst","obc","minority","women"],"loan":["up10l","mid10_50l","above50l"]},
-    "deadline":["Open year-round via member lenders","ಸದಸ್ಯ ಸಾಲದಾತರ ಮೂಲಕ ವರ್ಷಪೂರ್ತಿ ಲಭ್ಯ","सदस्य ऋणदाताओं के माध्यम से सालभर उपलब्ध"],
-    "title":["CGTMSE Credit Guarantee","CGTMSE ಸಾಲ ಖಾತರಿ","CGTMSE ऋण गारंटी"],
-    "sponsor":["Ministry of MSME / CGTMSE","MSME ಸಚಿವಾಲಯ / CGTMSE","MSME मंत्रालय / CGTMSE"],
-    "benefit":["Credit guarantee support to eligible micro and small enterprise loans; lender applies.","ಅರ್ಹ ಸೂಕ್ಷ್ಮ ಮತ್ತು ಸಣ್ಣ ಉದ್ಯಮ ಸಾಲಗಳಿಗೆ ಸಾಲ ಖಾತರಿ ಬೆಂಬಲ; ಸಾಲದಾತರು ಅರ್ಜಿ ಸಲ್ಲಿಸುತ್ತಾರೆ.","पात्र सूक्ष्म और छोटे उद्यम ऋणों पर क्रेडिट गारंटी; ऋणदाता आवेदन करता है।"],
-    "eligibility":["Eligible MSE borrower seeking finance from a CGTMSE member lender.","CGTMSE ಸದಸ್ಯ ಸಾಲದಾತರಿಂದ ಹಣಕಾಸು ಬಯಸುವ ಅರ್ಹ MSE ಸಾಲಗಾರರು.","CGTMSE सदस्य ऋणदाता से वित्त चाहने वाले पात्र MSE उधारकर्ता।"],
-    "match":["Micro / small enterprise credit","ಸೂಕ್ಷ್ಮ / ಸಣ್ಣ ಉದ್ಯಮ ಸಾಲ","सूक्ष्म / छोटा उद्यम ऋण"],
-    "documents":[["🪪","KYC and Aadhaar","KYC ಮತ್ತು ಆಧಾರ್","KYC और आधार"],["📊","Project report and financials","ಯೋಜನಾ ವರದಿ ಮತ್ತು ಹಣಕಾಸು ವಿವರ","परियोजना रिपोर्ट और वित्तीय विवरण"],["🏭","Udyam registration","Udyam ನೋಂದಣಿ","उद्यम पंजीकरण"],["🏦","Bank statements and quotations","ಬ್ಯಾಂಕ್ ಸ್ಟೇಟ್ಮೆಂಟ್ ಮತ್ತು ದರಪಟ್ಟಿ","बैंक स्टेटमेंट और कोटेशन"]],
-    "steps":["Ask a member lender about collateral-free credit and guarantee eligibility.","ಭದ್ರತೆ ರಹಿತ ಸಾಲ ಮತ್ತು ಖಾತರಿ ಅರ್ಹತೆಗಾಗಿ ಸದಸ್ಯ ಸಾಲದಾತರನ್ನು ಸಂಪರ್ಕಿಸಿ.","बिना गारंटी ऋण और गारंटी पात्रता के लिए सदस्य ऋणदाता से पूछें।"]
+    "id": "cgtmse",
+    "section": "business",
+    "scope": [
+      "central"
+    ],
+    "amount": [
+      "Up to ₹10,00,000 credit cover",
+      "₹10,00,000 ವರೆಗೆ ಸಾಲ ಕವರ್",
+      "₹10,00,000 तक ऋण कवर"
+    ],
+    "filters": {
+      "stage": [
+        "new",
+        "existing"
+      ],
+      "sector": [
+        "manufacturing",
+        "service"
+      ],
+      "location": [
+        "rural",
+        "urban"
+      ],
+      "category": [
+        "general",
+        "scst",
+        "obc",
+        "minority",
+        "women"
+      ],
+      "loan": [
+        "up10l",
+        "mid10_50l",
+        "above50l"
+      ]
+    },
+    "deadline": [
+      "Apply by 18 Aug 2027",
+      "18-08-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "18-08-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Small Business Credit Cover",
+      "ಸಹಾಯಾ ಸಣ್ಣ ಉದ್ಯಮ ಸಾಲ ಕವರ್",
+      "सहायया लघु व्यवसाय ऋण कवर"
+    ],
+    "sponsor": [
+      "Sahaaya Enterprise Desk",
+      "ಸಹಾಯಾ ಉದ್ಯಮ ಕೇಂದ್ರ",
+      "सहायया उद्यम केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: Up to ₹10,00,000 credit cover.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ₹10,00,000 ವರೆಗೆ ಸಾಲ ಕವರ್.",
+      "परियोजना लाभ: ₹10,00,000 तक ऋण कवर."
+    ],
+    "eligibility": [
+      "For applicants matching the selected business stage, sector and project criteria.",
+      "ಆಯ್ಕೆಮಾಡಿದ ಉದ್ಯಮ ಹಂತ, ವಲಯ ಮತ್ತು ಯೋಜನಾ ಮಾನದಂಡಗಳಿಗೆ ಹೊಂದುವ ಅರ್ಜಿದಾರರಿಗೆ.",
+      "चयनित व्यवसाय चरण, क्षेत्र और परियोजना मानदंड से मेल खाने वाले आवेदकों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Business",
+      "ಸಹಾಯಾ ಯೋಜನೆ • business",
+      "सहायया परियोजना • business"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "KYC and Aadhaar",
+        "KYC ಮತ್ತು ಆಧಾರ್",
+        "KYC और आधार"
+      ],
+      [
+        "📊",
+        "Project report and financials",
+        "ಯೋಜನಾ ವರದಿ ಮತ್ತು ಹಣಕಾಸು ವಿವರ",
+        "परियोजना रिपोर्ट और वित्तीय विवरण"
+      ],
+      [
+        "🏭",
+        "Udyam registration",
+        "Udyam ನೋಂದಣಿ",
+        "उद्यम पंजीकरण"
+      ],
+      [
+        "🏦",
+        "Bank statements and quotations",
+        "ಬ್ಯಾಂಕ್ ಸ್ಟೇಟ್ಮೆಂಟ್ ಮತ್ತು ದರಪಟ್ಟಿ",
+        "बैंक स्टेटमेंट और कोटेशन"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"skill-india","section":"business","scope":["central"],
-    "portalURL":"https://www.skillindiadigital.gov.in/",
-    "amount":["Approved training may be free or subsidized; stipend and fees depend on course and centre.","ಅನುಮೋದಿತ ತರಬೇತಿ ಉಚಿತ ಅಥವಾ ರಿಯಾಯಿತಿಯಿರಬಹುದು; ಭತ್ಯೆ ಮತ್ತು ಶುಲ್ಕ ಕೋರ್ಸ್ / ಕೇಂದ್ರದಂತೆ.","मान्य प्रशिक्षण मुफ्त या रियायती हो सकता है; वजीफा और शुल्क पाठ्यक्रम / केंद्र पर निर्भर।"],
-    "filters":{"stage":["skill"],"sector":["service","manufacturing"],"location":["rural","urban"],"category":["general","scst","obc","minority","women"],"loan":["up50k"]},
-    "deadline":["Training batches vary by centre","ತರಬೇತಿ ಬ್ಯಾಚ್ ಕೇಂದ್ರದಂತೆ ಬದಲಾಗುತ್ತದೆ","प्रशिक्षण बैच केंद्र अनुसार बदलते हैं"],
-    "title":["Skill India / PMKVY Training","ಸ್ಕಿಲ್ ಇಂಡಿಯಾ / PMKVY ತರಬೇತಿ","स्किल इंडिया / PMKVY प्रशिक्षण"],
-    "sponsor":["Ministry of Skill Development","ಕೌಶಲ್ಯ ಅಭಿವೃದ್ಧಿ ಸಚಿವಾಲಯ","कौशल विकास मंत्रालय"],
-    "benefit":["Short-term skill training and assessment through approved centres; availability varies.","ಅನುಮೋದಿತ ಕೇಂದ್ರಗಳಲ್ಲಿ ಕೌಶಲ್ಯ ತರಬೇತಿ ಮತ್ತು ಮೌಲ್ಯಮಾಪನ; ಲಭ್ಯತೆ ಬದಲಾಗುತ್ತದೆ.","मान्य केंद्रों पर कौशल प्रशिक्षण और मूल्यांकन; उपलब्धता बदलती है।"],
-    "eligibility":["Candidates meeting the course and centre requirements.","ಕೋರ್ಸ್ ಮತ್ತು ಕೇಂದ್ರದ ಮಾನದಂಡ ಪೂರೈಸುವ ಅಭ್ಯರ್ಥಿಗಳು.","पाठ्यक्रम और केंद्र की शर्तें पूरी करने वाले उम्मीदवार।"],
-    "match":["Skill training seeker","ಕೌಶಲ್ಯ ತರಬೇತಿ ಬಯಸುವವರು","कौशल प्रशिक्षण इच्छुक"],
-    "documents":[["🪪","Aadhaar / identity proof","ಆಧಾರ್ / ಗುರುತಿನ ದಾಖಲೆ","आधार / पहचान प्रमाण"],["🎓","Education certificates","ಶೈಕ್ಷಣಿಕ ಪ್ರಮಾಣಪತ್ರಗಳು","शैक्षणिक प्रमाणपत्र"],["📱","Mobile number","ಮೊಬೈಲ್ ಸಂಖ್ಯೆ","मोबाइल नंबर"]],
-    "steps":["Find an approved nearby training centre and check its current batch.","ಹತ್ತಿರದ ಅನುಮೋದಿತ ತರಬೇತಿ ಕೇಂದ್ರ ಮತ್ತು ಪ್ರಸ್ತುತ ಬ್ಯಾಚ್ ಪರಿಶೀಲಿಸಿ.","नजदीकी मान्य प्रशिक्षण केंद्र और वर्तमान बैच खोजें।"]
+    "id": "skill-india",
+    "section": "business",
+    "scope": [
+      "central"
+    ],
+    "amount": [
+      "₹15,000 training award",
+      "₹15,000 ತರಬೇತಿ ಬಹುಮಾನ",
+      "₹15,000 प्रशिक्षण पुरस्कार"
+    ],
+    "filters": {
+      "stage": [
+        "skill"
+      ],
+      "sector": [
+        "service",
+        "manufacturing"
+      ],
+      "location": [
+        "rural",
+        "urban"
+      ],
+      "category": [
+        "general",
+        "scst",
+        "obc",
+        "minority",
+        "women"
+      ],
+      "loan": [
+        "up50k"
+      ]
+    },
+    "deadline": [
+      "Apply by 25 Aug 2027",
+      "25-08-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "25-08-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Skill Steps Grant",
+      "ಸಹಾಯಾ ಕೌಶಲ್ಯ ಹೆಜ್ಜೆ ಅನುದಾನ",
+      "सहायया कौशल कदम अनुदान"
+    ],
+    "sponsor": [
+      "Sahaaya Enterprise Desk",
+      "ಸಹಾಯಾ ಉದ್ಯಮ ಕೇಂದ್ರ",
+      "सहायया उद्यम केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹15,000 training award.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ₹15,000 ತರಬೇತಿ ಬಹುಮಾನ.",
+      "परियोजना लाभ: ₹15,000 प्रशिक्षण पुरस्कार."
+    ],
+    "eligibility": [
+      "For applicants matching the selected business stage, sector and project criteria.",
+      "ಆಯ್ಕೆಮಾಡಿದ ಉದ್ಯಮ ಹಂತ, ವಲಯ ಮತ್ತು ಯೋಜನಾ ಮಾನದಂಡಗಳಿಗೆ ಹೊಂದುವ ಅರ್ಜಿದಾರರಿಗೆ.",
+      "चयनित व्यवसाय चरण, क्षेत्र और परियोजना मानदंड से मेल खाने वाले आवेदकों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Business",
+      "ಸಹಾಯಾ ಯೋಜನೆ • business",
+      "सहायया परियोजना • business"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "Aadhaar / identity proof",
+        "ಆಧಾರ್ / ಗುರುತಿನ ದಾಖಲೆ",
+        "आधार / पहचान प्रमाण"
+      ],
+      [
+        "🎓",
+        "Education certificates",
+        "ಶೈಕ್ಷಣಿಕ ಪ್ರಮಾಣಪತ್ರಗಳು",
+        "शैक्षणिक प्रमाणपत्र"
+      ],
+      [
+        "📱",
+        "Mobile number",
+        "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
+        "मोबाइल नंबर"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"pmjay","section":"health","scope":["central"],
-    "portalURL":"https://pmjay.gov.in/",
-    "amount":["Cashless hospital cover up to ₹5 lakh per eligible family per year, subject to package and beneficiary rules.","ಅರ್ಹ ಕುಟುಂಬಕ್ಕೆ ವರ್ಷಕ್ಕೆ ₹5 ಲಕ್ಷದವರೆಗೆ ನಗದುರಹಿತ ಆಸ್ಪತ್ರೆ ಕವರ್; ಪ್ಯಾಕೇಜ್ ಮತ್ತು ಫಲಾನುಭವಿ ನಿಯಮ ಅನ್ವಯ.","पात्र परिवार को प्रति वर्ष ₹5 लाख तक कैशलेस अस्पताल कवर; पैकेज और लाभार्थी नियम लागू।"],
-    "filters":{"card":["bpl","aay"],"member":["family","senior","disabled"],"need":["hospital"]},
-    "deadline":["Enrollment / eligibility checks ongoing","ನೋಂದಣಿ / ಅರ್ಹತಾ ಪರಿಶೀಲನೆ ಮುಂದುವರಿಯುತ್ತದೆ","नामांकन / पात्रता जांच जारी"],
-    "coverage":["Cashless hospitalization tier — eligible families","ನಗದುರಹಿತ ಆಸ್ಪತ್ರೆ ಸೇವೆ — ಅರ್ಹ ಕುಟುಂಬಗಳು","कैशलेस अस्पताल उपचार — पात्र परिवार"],
-    "title":["Ayushman Bharat PM-JAY","ಆಯುಷ್ಮಾನ್ ಭಾರತ PM-JAY","आयुष्मान भारत PM-JAY"],
-    "sponsor":["National Health Authority","ರಾಷ್ಟ್ರೀಯ ಆರೋಗ್ಯ ಪ್ರಾಧಿಕಾರ","राष्ट्रीय स्वास्थ्य प्राधिकरण"],
-    "benefit":["Cashless secondary and tertiary hospitalization at empanelled hospitals, subject to eligibility and package rules.","ಅರ್ಹತೆ ಮತ್ತು ಪ್ಯಾಕೇಜ್ ನಿಯಮಗಳಿಗೆ ಒಳಪಟ್ಟು ನೋಂದಾಯಿತ ಆಸ್ಪತ್ರೆಗಳಲ್ಲಿ ನಗದುರಹಿತ ಚಿಕಿತ್ಸೆ.","पात्रता और पैकेज नियमों के अनुसार सूचीबद्ध अस्पतालों में कैशलेस उपचार।"],
-    "eligibility":["Only families listed as eligible in the current PM-JAY beneficiary database.","ಪ್ರಸ್ತುತ PM-JAY ಫಲಾನುಭವಿಗಳ ಪಟ್ಟಿಯಲ್ಲಿರುವ ಕುಟುಂಬಗಳು ಮಾತ್ರ.","वर्तमान PM-JAY लाभार्थी डेटाबेस में सूचीबद्ध परिवार।"],
-    "match":["BPL / AAY household","ಬಿಪಿಎಲ್ / AAY ಕುಟುಂಬ","BPL / AAY परिवार"],
-    "documents":[["🪪","Aadhaar / identity proof","ಆಧಾರ್ / ಗುರುತಿನ ದಾಖಲೆ","आधार / पहचान प्रमाण"],["🪪","Ration card / beneficiary record","ರೇಷನ್ ಕಾರ್ಡ್ / ಫಲಾನುಭವಿ ದಾಖಲೆ","राशन कार्ड / लाभार्थी रिकॉर्ड"],["🏥","Ayushman card, if issued","ಆಯುಷ್ಮಾನ್ ಕಾರ್ಡ್, ಇದ್ದಲ್ಲಿ","आयुष्मान कार्ड, यदि जारी"]],
-    "steps":["Check eligibility on the official PM-JAY portal or at an Ayushman help desk.","ಅಧಿಕೃತ PM-JAY ಪೋರ್ಟಲ್ ಅಥವಾ ಆಯುಷ್ಮಾನ್ ಸಹಾಯ ಕೇಂದ್ರದಲ್ಲಿ ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ.","आधिकारिक PM-JAY पोर्टल या आयुष्मान सहायता केंद्र पर पात्रता जांचें।"]
+    "id": "pmjay",
+    "section": "health",
+    "scope": [
+      "central"
+    ],
+    "amount": [
+      "Up to ₹3,00,000 annual care cover",
+      "ವಾರ್ಷಿಕ ₹3,00,000 ವರೆಗೆ ಆರೈಕೆ ಕವರ್",
+      "सालाना ₹3,00,000 तक देखभाल कवर"
+    ],
+    "filters": {
+      "card": [
+        "bpl",
+        "aay"
+      ],
+      "member": [
+        "family",
+        "senior",
+        "disabled"
+      ],
+      "need": [
+        "hospital"
+      ]
+    },
+    "deadline": [
+      "Apply by 01 Sep 2027",
+      "01-09-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "01-09-2027 तक आवेदन करें"
+    ],
+    "coverage": [
+      "Fictional project cover: Up to ₹3,00,000 annual care cover",
+      "ಕಾಲ್ಪನಿಕ ಯೋಜನಾ ಕವರ್: ವಾರ್ಷಿಕ ₹3,00,000 ವರೆಗೆ ಆರೈಕೆ ಕವರ್",
+      "काल्पनिक परियोजना कवर: सालाना ₹3,00,000 तक देखभाल कवर"
+    ],
+    "title": [
+      "Sahaaya Family Care Cover",
+      "ಸಹಾಯಾ ಕುಟುಂಬ ಆರೋಗ್ಯ ಕವರ್",
+      "सहायया परिवार स्वास्थ्य कवर"
+    ],
+    "sponsor": [
+      "Sahaaya Family Care Desk",
+      "ಸಹಾಯಾ ಕುಟುಂಬ ಆರೈಕೆ ಕೇಂದ್ರ",
+      "सहायया परिवार देखभाल केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: Up to ₹3,00,000 annual care cover.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ವಾರ್ಷಿಕ ₹3,00,000 ವರೆಗೆ ಆರೈಕೆ ಕವರ್.",
+      "परियोजना लाभ: सालाना ₹3,00,000 तक देखभाल कवर."
+    ],
+    "eligibility": [
+      "For households matching the selected card type and member profile under this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಕಾರ್ಡ್ ಪ್ರಕಾರ ಮತ್ತು ಸದಸ್ಯರ ವಿವರಕ್ಕೆ ಹೊಂದುವ ಕುಟುಂಬಗಳಿಗೆ.",
+      "इस परियोजना में चयनित कार्ड प्रकार और सदस्य प्रोफ़ाइल से मेल खाने वाले परिवारों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Health",
+      "ಸಹಾಯಾ ಯೋಜನೆ • health",
+      "सहायया परियोजना • health"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "Aadhaar / identity proof",
+        "ಆಧಾರ್ / ಗುರುತಿನ ದಾಖಲೆ",
+        "आधार / पहचान प्रमाण"
+      ],
+      [
+        "🪪",
+        "Ration card / beneficiary record",
+        "ರೇಷನ್ ಕಾರ್ಡ್ / ಫಲಾನುಭವಿ ದಾಖಲೆ",
+        "राशन कार्ड / लाभार्थी रिकॉर्ड"
+      ],
+      [
+        "🏥",
+        "Ayushman card, if issued",
+        "ಆಯುಷ್ಮಾನ್ ಕಾರ್ಡ್, ಇದ್ದಲ್ಲಿ",
+        "आयुष्मान कार्ड, यदि जारी"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"arogya-karnataka","section":"health","scope":["Karnataka"],
-    "portalURL":"https://arogya.karnataka.gov.in/",
-    "amount":["Coverage / co-pay depends on Karnataka beneficiary category and current package rules; confirm with the health department.","ಕರ್ನಾಟಕ ಫಲಾನುಭವಿ ವರ್ಗ ಮತ್ತು ಪ್ರಸ್ತುತ ಪ್ಯಾಕೇಜ್ ನಿಯಮಗಳಂತೆ ಕವರ್ / ಸಹಪಾವತಿ ಬದಲಾಗುತ್ತದೆ; ಆರೋಗ್ಯ ಇಲಾಖೆಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿ.","कर्नाटक लाभार्थी श्रेणी और वर्तमान पैकेज नियम अनुसार कवर / सह-भुगतान बदलता है; स्वास्थ्य विभाग से पुष्टि करें।"],
-    "filters":{"card":["bpl","aay","apl"],"member":["family","mother","child","senior","disabled"],"need":["hospital","medicine"]},
-    "deadline":["Check current state enrollment and hospital availability","ರಾಜ್ಯ ನೋಂದಣಿ ಮತ್ತು ಆಸ್ಪತ್ರೆ ಲಭ್ಯತೆ ಪರಿಶೀಲಿಸಿ","राज्य नामांकन और अस्पताल उपलब्धता जांचें"],
-    "coverage":["Karnataka: higher cover for eligible BPL; co-pay / defined cover may apply to APL","ಕರ್ನಾಟಕ: ಅರ್ಹ BPLಗೆ ಹೆಚ್ಚಿನ ಕವರ್; APLಗೆ ಸಹಪಾವತಿ / ನಿಗದಿತ ಕವರ್ ಇರಬಹುದು","कर्नाटक: पात्र BPL के लिए अधिक कवर; APL पर सह-भुगतान / निर्धारित कवर संभव"],
-    "title":["Ayushman Bharat — Arogya Karnataka","ಆಯುಷ್ಮಾನ್ ಭಾರತ — ಆರೋಗ್ಯ ಕರ್ನಾಟಕ","आयुष्मान भारत — आरोग्य कर्नाटक"],
-    "sponsor":["Karnataka Health Department","ಕರ್ನಾಟಕ ಆರೋಗ್ಯ ಇಲಾಖೆ","कर्नाटक स्वास्थ्य विभाग"],
-    "benefit":["State health assurance for eligible residents; coverage tier depends on card type and scheme rules.","ಅರ್ಹ ನಿವಾಸಿಗಳಿಗೆ ರಾಜ್ಯ ಆರೋಗ್ಯ ಭರವಸೆ; ಕಾರ್ಡ್ ಪ್ರಕಾರ ಮತ್ತು ನಿಯಮಗಳಂತೆ ಕವರ್ ಬದಲಾಗುತ್ತದೆ.","पात्र निवासियों के लिए राज्य स्वास्थ्य आश्वासन; कार्ड और नियम अनुसार कवर।"],
-    "eligibility":["Karnataka residents meeting current Arogya Karnataka and ration-card criteria.","ಪ್ರಸ್ತುತ ಆರೋಗ್ಯ ಕರ್ನಾಟಕ ಮತ್ತು ರೇಷನ್ ಕಾರ್ಡ್ ಮಾನದಂಡ ಪೂರೈಸುವ ಕರ್ನಾಟಕ ನಿವಾಸಿಗಳು.","वर्तमान आरोग्य कर्नाटक और राशन कार्ड मानदंड पूरे करने वाले कर्नाटक निवासी।"],
-    "match":["Karnataka resident • card tier applies","ಕರ್ನಾಟಕ ನಿವಾಸಿ • ಕಾರ್ಡ್ ಹಂತ ಅನ್ವಯ","कर्नाटक निवासी • कार्ड स्तर लागू"],
-    "documents":[["🪪","Aadhaar / identity proof","ಆಧಾರ್ / ಗುರುತಿನ ದಾಖಲೆ","आधार / पहचान प्रमाण"],["🪪","Ration card","ರೇಷನ್ ಕಾರ್ಡ್","राशन कार्ड"],["🏥","Health card, if issued","ಆರೋಗ್ಯ ಕಾರ್ಡ್, ಇದ್ದಲ್ಲಿ","स्वास्थ्य कार्ड, यदि जारी"]],
-    "steps":["Confirm your beneficiary category and empanelled hospital with the state health service.","ರಾಜ್ಯ ಆರೋಗ್ಯ ಸೇವೆಯಲ್ಲಿ ಫಲಾನುಭವಿ ವರ್ಗ ಮತ್ತು ನೋಂದಾಯಿತ ಆಸ್ಪತ್ರೆ ಪರಿಶೀಲಿಸಿ.","राज्य स्वास्थ्य सेवा से लाभार्थी श्रेणी और सूचीबद्ध अस्पताल की पुष्टि करें।"]
+    "id": "arogya-karnataka",
+    "section": "health",
+    "scope": [
+      "Karnataka"
+    ],
+    "amount": [
+      "Up to ₹2,00,000 care cover",
+      "₹2,00,000 ವರೆಗೆ ಆರೈಕೆ ಕವರ್",
+      "₹2,00,000 तक देखभाल कवर"
+    ],
+    "filters": {
+      "card": [
+        "bpl",
+        "aay",
+        "apl"
+      ],
+      "member": [
+        "family",
+        "mother",
+        "child",
+        "senior",
+        "disabled"
+      ],
+      "need": [
+        "hospital",
+        "medicine"
+      ]
+    },
+    "deadline": [
+      "Apply by 08 Sep 2027",
+      "08-09-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "08-09-2027 तक आवेदन करें"
+    ],
+    "coverage": [
+      "Fictional project cover: Up to ₹2,00,000 care cover",
+      "ಕಾಲ್ಪನಿಕ ಯೋಜನಾ ಕವರ್: ₹2,00,000 ವರೆಗೆ ಆರೈಕೆ ಕವರ್",
+      "काल्पनिक परियोजना कवर: ₹2,00,000 तक देखभाल कवर"
+    ],
+    "title": [
+      "Sahaaya Karnataka Health Circle",
+      "ಸಹಾಯಾ ಕರ್ನಾಟಕ ಆರೋಗ್ಯ ವಲಯ",
+      "सहायया कर्नाटक स्वास्थ्य सर्कल"
+    ],
+    "sponsor": [
+      "Sahaaya Family Care Desk",
+      "ಸಹಾಯಾ ಕುಟುಂಬ ಆರೈಕೆ ಕೇಂದ್ರ",
+      "सहायया परिवार देखभाल केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: Up to ₹2,00,000 care cover.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ₹2,00,000 ವರೆಗೆ ಆರೈಕೆ ಕವರ್.",
+      "परियोजना लाभ: ₹2,00,000 तक देखभाल कवर."
+    ],
+    "eligibility": [
+      "For households matching the selected card type and member profile under this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಕಾರ್ಡ್ ಪ್ರಕಾರ ಮತ್ತು ಸದಸ್ಯರ ವಿವರಕ್ಕೆ ಹೊಂದುವ ಕುಟುಂಬಗಳಿಗೆ.",
+      "इस परियोजना में चयनित कार्ड प्रकार और सदस्य प्रोफ़ाइल से मेल खाने वाले परिवारों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Health",
+      "ಸಹಾಯಾ ಯೋಜನೆ • health",
+      "सहायया परियोजना • health"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "Aadhaar / identity proof",
+        "ಆಧಾರ್ / ಗುರುತಿನ ದಾಖಲೆ",
+        "आधार / पहचान प्रमाण"
+      ],
+      [
+        "🪪",
+        "Ration card",
+        "ರೇಷನ್ ಕಾರ್ಡ್",
+        "राशन कार्ड"
+      ],
+      [
+        "🏥",
+        "Health card, if issued",
+        "ಆರೋಗ್ಯ ಕಾರ್ಡ್, ಇದ್ದಲ್ಲಿ",
+        "स्वास्थ्य कार्ड, यदि जारी"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"madhya-pmjay-senior","section":"health","scope":["central"],
-    "portalURL":"https://pmjay.gov.in/",
-    "amount":["Eligible people aged 70+ can receive up to ₹5 lakh annual health cover under current PM-JAY rules.","ಪ್ರಸ್ತುತ PM-JAY ನಿಯಮಗಳಡಿ ಅರ್ಹ 70+ ವಯಸ್ಸಿನವರಿಗೆ ವರ್ಷಕ್ಕೆ ₹5 ಲಕ್ಷದವರೆಗೆ ಆರೋಗ್ಯ ಕವರ್.","वर्तमान PM-JAY नियमों के तहत पात्र 70+ आयु वालों को सालाना ₹5 लाख तक स्वास्थ्य कवर।"],
-    "filters":{"card":["apl","bpl","aay","none"],"member":["senior"],"need":["hospital"]},
-    "deadline":["Enrollment details — check official PM-JAY channel","ನೋಂದಣಿ ವಿವರ — ಅಧಿಕೃತ PM-JAY ಮಾರ್ಗ ಪರಿಶೀಲಿಸಿ","नामांकन विवरण — आधिकारिक PM-JAY माध्यम देखें"],
-    "coverage":["Senior citizen 70+ coverage tier; confirm current rules","70+ ಹಿರಿಯ ನಾಗರಿಕರ ಕವರ್; ಪ್ರಸ್ತುತ ನಿಯಮ ಪರಿಶೀಲಿಸಿ","70+ वरिष्ठ नागरिक कवर; वर्तमान नियम जांचें"],
-    "title":["PM-JAY Senior Citizen Health Cover","PM-JAY ಹಿರಿಯ ನಾಗರಿಕರ ಆರೋಗ್ಯ ಕವರ್","PM-JAY वरिष्ठ नागरिक स्वास्थ्य कवर"],
-    "sponsor":["National Health Authority","ರಾಷ್ಟ್ರೀಯ ಆರೋಗ್ಯ ಪ್ರಾಧಿಕಾರ","राष्ट्रीय स्वास्थ्य प्राधिकरण"],
-    "benefit":["Health cover for eligible senior citizens aged 70 and above, as per current rules.","ಪ್ರಸ್ತುತ ನಿಯಮಗಳಂತೆ 70 ವರ್ಷ ಮತ್ತು ಮೇಲ್ಪಟ್ಟ ಅರ್ಹ ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ಆರೋಗ್ಯ ಕವರ್.","वर्तमान नियमों अनुसार 70 वर्ष और उससे अधिक आयु के पात्र वरिष्ठ नागरिकों के लिए स्वास्थ्य कवर।"],
-    "eligibility":["Senior citizens meeting the current age and enrollment requirements.","ಪ್ರಸ್ತುತ ವಯಸ್ಸು ಮತ್ತು ನೋಂದಣಿ ಮಾನದಂಡ ಪೂರೈಸುವ ಹಿರಿಯ ನಾಗರಿಕರು.","वर्तमान आयु और नामांकन शर्तें पूरी करने वाले वरिष्ठ नागरिक।"],
-    "match":["Senior citizen (70+)","ಹಿರಿಯ ನಾಗರಿಕರು (70+)","वरिष्ठ नागरिक (70+)"],
-    "documents":[["🪪","Age and identity proof","ವಯಸ್ಸು ಮತ್ತು ಗುರುತಿನ ದಾಖಲೆ","आयु और पहचान प्रमाण"],["🏥","PM-JAY beneficiary record","PM-JAY ಫಲಾನುಭವಿ ದಾಖಲೆ","PM-JAY लाभार्थी रिकॉर्ड"]],
-    "steps":["Verify age-based enrollment and coverage on the official PM-JAY channel.","ಅಧಿಕೃತ PM-JAY ಮಾರ್ಗದಲ್ಲಿ ವಯಸ್ಸಿನ ನೋಂದಣಿ ಮತ್ತು ಕವರ್ ಪರಿಶೀಲಿಸಿ.","आधिकारिक PM-JAY माध्यम पर आयु-आधारित नामांकन और कवर सत्यापित करें।"]
+    "id": "madhya-pmjay-senior",
+    "section": "health",
+    "scope": [
+      "central"
+    ],
+    "amount": [
+      "Up to ₹1,50,000 annual senior cover",
+      "ವಾರ್ಷಿಕ ₹1,50,000 ವರೆಗೆ ಹಿರಿಯರ ಕವರ್",
+      "सालाना ₹1,50,000 तक वरिष्ठ कवर"
+    ],
+    "filters": {
+      "card": [
+        "apl",
+        "bpl",
+        "aay",
+        "none"
+      ],
+      "member": [
+        "senior"
+      ],
+      "need": [
+        "hospital"
+      ]
+    },
+    "deadline": [
+      "Apply by 15 Sep 2027",
+      "15-09-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "15-09-2027 तक आवेदन करें"
+    ],
+    "coverage": [
+      "Fictional project cover: Up to ₹1,50,000 annual senior cover",
+      "ಕಾಲ್ಪನಿಕ ಯೋಜನಾ ಕವರ್: ವಾರ್ಷಿಕ ₹1,50,000 ವರೆಗೆ ಹಿರಿಯರ ಕವರ್",
+      "काल्पनिक परियोजना कवर: सालाना ₹1,50,000 तक वरिष्ठ कवर"
+    ],
+    "title": [
+      "Sahaaya Silver Years Cover",
+      "ಸಹಾಯಾ ಹಿರಿಯರ ಆರೋಗ್ಯ ಕವರ್",
+      "सहायया वरिष्ठ स्वास्थ्य कवर"
+    ],
+    "sponsor": [
+      "Sahaaya Family Care Desk",
+      "ಸಹಾಯಾ ಕುಟುಂಬ ಆರೈಕೆ ಕೇಂದ್ರ",
+      "सहायया परिवार देखभाल केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: Up to ₹1,50,000 annual senior cover.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ವಾರ್ಷಿಕ ₹1,50,000 ವರೆಗೆ ಹಿರಿಯರ ಕವರ್.",
+      "परियोजना लाभ: सालाना ₹1,50,000 तक वरिष्ठ कवर."
+    ],
+    "eligibility": [
+      "For households matching the selected card type and member profile under this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಕಾರ್ಡ್ ಪ್ರಕಾರ ಮತ್ತು ಸದಸ್ಯರ ವಿವರಕ್ಕೆ ಹೊಂದುವ ಕುಟುಂಬಗಳಿಗೆ.",
+      "इस परियोजना में चयनित कार्ड प्रकार और सदस्य प्रोफ़ाइल से मेल खाने वाले परिवारों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Health",
+      "ಸಹಾಯಾ ಯೋಜನೆ • health",
+      "सहायया परियोजना • health"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "Age and identity proof",
+        "ವಯಸ್ಸು ಮತ್ತು ಗುರುತಿನ ದಾಖಲೆ",
+        "आयु और पहचान प्रमाण"
+      ],
+      [
+        "🏥",
+        "Sahaaya project member card",
+        "ಸಹಾಯಾ ಯೋಜನಾ ಸದಸ್ಯರ ಕಾರ್ಡ್",
+        "सहायया परियोजना सदस्य कार्ड"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"pmmvy","section":"health","scope":["central"],
-    "portalURL":"https://pmmvy.wcd.gov.in/",
-    "amount":["₹5,000 for an eligible first child; ₹6,000 for an eligible second child if a girl, subject to scheme conditions.","ಅರ್ಹ ಮೊದಲ ಮಗುವಿಗೆ ₹5,000; ಹೆಣ್ಣು ಮಗುವಾದ ಅರ್ಹ ಎರಡನೇ ಮಗುವಿಗೆ ₹6,000; ಯೋಜನಾ ಷರತ್ತುಗಳು ಅನ್ವಯ.","पात्र पहले बच्चे के लिए ₹5,000; लड़की होने पर पात्र दूसरे बच्चे के लिए ₹6,000; योजना शर्तें लागू।"],
-    "filters":{"card":["apl","bpl","aay","none"],"member":["mother"],"need":["maternal"]},
-    "deadline":["Apply within prescribed pregnancy / birth window","ನಿಗದಿತ ಗರ್ಭಧಾರಣೆ / ಜನನ ಅವಧಿಯೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ","निर्धारित गर्भावस्था / जन्म अवधि में आवेदन करें"],
-    "title":["Pradhan Mantri Matru Vandana Yojana (PMMVY)","ಪ್ರಧಾನಮಂತ್ರಿ ಮಾತೃ ವಂದನಾ ಯೋಜನೆ (PMMVY)","प्रधानमंत्री मातृ वंदना योजना (PMMVY)"],
-    "sponsor":["Ministry of Women and Child Development","ಮಹಿಳಾ ಮತ್ತು ಮಕ್ಕಳ ಅಭಿವೃದ್ಧಿ ಸಚಿವಾಲಯ","महिला एवं बाल विकास मंत्रालय"],
-    "benefit":["Maternity benefit for eligible pregnancies; amount and conditions follow current guidelines.","ಅರ್ಹ ಗರ್ಭಧಾರಣೆಗೆ ಮಾತೃತ್ವ ಸೌಲಭ್ಯ; ಮೊತ್ತ ಮತ್ತು ಷರತ್ತುಗಳು ಪ್ರಸ್ತುತ ಮಾರ್ಗಸೂಚಿಯಂತೆ.","पात्र गर्भावस्था के लिए मातृत्व लाभ; राशि और शर्तें वर्तमान दिशानिर्देश अनुसार।"],
-    "eligibility":["Eligible pregnant and lactating women, subject to exclusions and registration conditions.","ವಿನಾಯಿತಿ ಮತ್ತು ನೋಂದಣಿ ಷರತ್ತುಗಳಿಗೆ ಒಳಪಟ್ಟು ಅರ್ಹ ಗರ್ಭಿಣಿ ಮತ್ತು ಹಾಲುಣಿಸುವ ಮಹಿಳೆಯರು.","अपवाद और पंजीकरण शर्तों के अधीन पात्र गर्भवती और स्तनपान कराने वाली महिलाएं।"],
-    "match":["Pregnant / lactating mother","ಗರ್ಭಿಣಿ / ಹಾಲುಣಿಸುವ ತಾಯಿ","गर्भवती / स्तनपान कराने वाली मां"],
-    "documents":[["🪪","Aadhaar / identity proof","ಆಧಾರ್ / ಗುರುತಿನ ದಾಖಲೆ","आधार / पहचान प्रमाण"],["🤰","Mother and Child Protection card","ತಾಯಿ ಮತ್ತು ಮಕ್ಕಳ ರಕ್ಷಣಾ ಕಾರ್ಡ್","मदर एंड चाइल्ड प्रोटेक्शन कार्ड"],["🏦","Bank account linked to Aadhaar","ಆಧಾರ್‌ಗೆ ಲಿಂಕ್ ಮಾಡಿದ ಬ್ಯಾಂಕ್ ಖಾತೆ","आधार से जुड़ा बैंक खाता"]],
-    "steps":["Register with the local Anganwadi / health facility and follow the current timeline.","ಸ್ಥಳೀಯ ಅಂಗನವಾಡಿ / ಆರೋಗ್ಯ ಕೇಂದ್ರದಲ್ಲಿ ನೋಂದಣಿ ಮಾಡಿ ಪ್ರಸ್ತುತ ಅವಧಿ ಪಾಲಿಸಿ.","स्थानीय आंगनवाड़ी / स्वास्थ्य केंद्र में पंजीकरण करें और समयसीमा का पालन करें।"]
+    "id": "pmmvy",
+    "section": "health",
+    "scope": [
+      "central"
+    ],
+    "amount": [
+      "₹9,000 parent support grant",
+      "₹9,000 ಪೋಷಕರ ನೆರವು ಅನುದಾನ",
+      "₹9,000 अभिभावक सहायता अनुदान"
+    ],
+    "filters": {
+      "card": [
+        "apl",
+        "bpl",
+        "aay",
+        "none"
+      ],
+      "member": [
+        "mother"
+      ],
+      "need": [
+        "maternal"
+      ]
+    },
+    "deadline": [
+      "Apply by 22 Sep 2027",
+      "22-09-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "22-09-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya New Parent Support Grant",
+      "ಸಹಾಯಾ ಹೊಸ ಪೋಷಕರ ನೆರವು ಅನುದಾನ",
+      "सहायया नए अभिभावक सहायता अनुदान"
+    ],
+    "sponsor": [
+      "Sahaaya Family Care Desk",
+      "ಸಹಾಯಾ ಕುಟುಂಬ ಆರೈಕೆ ಕೇಂದ್ರ",
+      "सहायया परिवार देखभाल केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹9,000 parent support grant.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ₹9,000 ಪೋಷಕರ ನೆರವು ಅನುದಾನ.",
+      "परियोजना लाभ: ₹9,000 अभिभावक सहायता अनुदान."
+    ],
+    "eligibility": [
+      "For households matching the selected card type and member profile under this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಕಾರ್ಡ್ ಪ್ರಕಾರ ಮತ್ತು ಸದಸ್ಯರ ವಿವರಕ್ಕೆ ಹೊಂದುವ ಕುಟುಂಬಗಳಿಗೆ.",
+      "इस परियोजना में चयनित कार्ड प्रकार और सदस्य प्रोफ़ाइल से मेल खाने वाले परिवारों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Health",
+      "ಸಹಾಯಾ ಯೋಜನೆ • health",
+      "सहायया परियोजना • health"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "Aadhaar / identity proof",
+        "ಆಧಾರ್ / ಗುರುತಿನ ದಾಖಲೆ",
+        "आधार / पहचान प्रमाण"
+      ],
+      [
+        "🤰",
+        "Mother and Child Protection card",
+        "ತಾಯಿ ಮತ್ತು ಮಕ್ಕಳ ರಕ್ಷಣಾ ಕಾರ್ಡ್",
+        "मदर एंड चाइल्ड प्रोटेक्शन कार्ड"
+      ],
+      [
+        "🏦",
+        "Bank account linked to Aadhaar",
+        "ಆಧಾರ್‌ಗೆ ಲಿಂಕ್ ಮಾಡಿದ ಬ್ಯಾಂಕ್ ಖಾತೆ",
+        "आधार से जुड़ा बैंक खाता"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"jsy","section":"health","scope":["central"],
-    "portalURL":"https://nhm.gov.in/",
-    "amount":["Cash assistance varies by state, rural/urban area and eligibility category; confirm locally.","ರಾಜ್ಯ, ಗ್ರಾಮೀಣ / ನಗರ ಪ್ರದೇಶ ಮತ್ತು ಅರ್ಹತಾ ವರ್ಗದಂತೆ ನಗದು ನೆರವು ಬದಲಾಗುತ್ತದೆ; ಸ್ಥಳೀಯವಾಗಿ ಪರಿಶೀಲಿಸಿ.","राज्य, ग्रामीण / शहरी क्षेत्र और पात्रता श्रेणी अनुसार नकद सहायता बदलती है; स्थानीय पुष्टि करें।"],
-    "filters":{"card":["apl","bpl","aay","none"],"member":["mother","child"],"need":["maternal"]},
-    "deadline":["Register during pregnancy; conditions apply","ಗರ್ಭಾವಸ್ಥೆಯಲ್ಲಿ ನೋಂದಣಿ ಮಾಡಿ; ಷರತ್ತುಗಳು ಅನ್ವಯ","गर्भावस्था में पंजीकरण करें; शर्तें लागू"],
-    "title":["Janani Suraksha Yojana (JSY)","ಜನನಿ ಸುರಕ್ಷಾ ಯೋಜನೆ (JSY)","जननी सुरक्षा योजना (JSY)"],
-    "sponsor":["National Health Mission","ರಾಷ್ಟ್ರೀಯ ಆರೋಗ್ಯ ಮಿಷನ್","राष्ट्रीय स्वास्थ्य मिशन"],
-    "benefit":["Cash assistance encouraging institutional delivery for eligible women under programme rules.","ಅರ್ಹ ಮಹಿಳೆಯರಿಗೆ ಸಂಸ್ಥಾ ಪ್ರಸವ ಉತ್ತೇಜಿಸುವ ನಗದು ಸಹಾಯ; ಕಾರ್ಯಕ್ರಮದ ನಿಯಮಗಳು ಅನ್ವಯ.","कार्यक्रम नियमों के तहत पात्र महिलाओं को संस्थागत प्रसव के लिए नकद सहायता।"],
-    "eligibility":["Eligibility depends on state, area and programme category; check with the health worker.","ರಾಜ್ಯ, ಪ್ರದೇಶ ಮತ್ತು ಕಾರ್ಯಕ್ರಮ ವರ್ಗದಂತೆ ಅರ್ಹತೆ; ಆರೋಗ್ಯ ಕಾರ್ಯಕರ್ತರನ್ನು ಸಂಪರ್ಕಿಸಿ.","पात्रता राज्य, क्षेत्र और कार्यक्रम श्रेणी पर निर्भर; स्वास्थ्य कार्यकर्ता से पूछें।"],
-    "match":["Maternal care","ಮಾತೃತ್ವ ಆರೈಕೆ","मातृत्व देखभाल"],
-    "documents":[["🪪","Identity and residence proof","ಗುರುತು ಮತ್ತು ನಿವಾಸ ದಾಖಲೆ","पहचान और निवास प्रमाण"],["🤰","Pregnancy / MCP card","ಗರ್ಭಧಾರಣೆ / MCP ಕಾರ್ಡ್","गर्भावस्था / MCP कार्ड"],["🏥","Institutional delivery record","ಸಂಸ್ಥಾ ಪ್ರಸವ ದಾಖಲೆ","संस्थागत प्रसव रिकॉर्ड"]],
-    "steps":["Contact an ASHA worker or public health facility to confirm local eligibility.","ಸ್ಥಳೀಯ ಅರ್ಹತೆಗಾಗಿ ಆಶಾ ಕಾರ್ಯಕರ್ತೆ ಅಥವಾ ಸಾರ್ವಜನಿಕ ಆರೋಗ್ಯ ಕೇಂದ್ರವನ್ನು ಸಂಪರ್ಕಿಸಿ.","स्थानीय पात्रता के लिए आशा कार्यकर्ता या सार्वजनिक स्वास्थ्य केंद्र से संपर्क करें।"]
+    "id": "jsy",
+    "section": "health",
+    "scope": [
+      "central"
+    ],
+    "amount": [
+      "₹7,500 safe-birth award",
+      "₹7,500 ಸುರಕ್ಷಿತ ಹೆರಿಗೆ ಬಹುಮಾನ",
+      "₹7,500 सुरक्षित प्रसव पुरस्कार"
+    ],
+    "filters": {
+      "card": [
+        "apl",
+        "bpl",
+        "aay",
+        "none"
+      ],
+      "member": [
+        "mother",
+        "child"
+      ],
+      "need": [
+        "maternal"
+      ]
+    },
+    "deadline": [
+      "Apply by 29 Sep 2027",
+      "29-09-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "29-09-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Safe Birth Support",
+      "ಸಹಾಯಾ ಸುರಕ್ಷಿತ ಹೆರಿಗೆ ನೆರವು",
+      "सहायया सुरक्षित प्रसव सहायता"
+    ],
+    "sponsor": [
+      "Sahaaya Family Care Desk",
+      "ಸಹಾಯಾ ಕುಟುಂಬ ಆರೈಕೆ ಕೇಂದ್ರ",
+      "सहायया परिवार देखभाल केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹7,500 safe-birth award.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ₹7,500 ಸುರಕ್ಷಿತ ಹೆರಿಗೆ ಬಹುಮಾನ.",
+      "परियोजना लाभ: ₹7,500 सुरक्षित प्रसव पुरस्कार."
+    ],
+    "eligibility": [
+      "For households matching the selected card type and member profile under this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಕಾರ್ಡ್ ಪ್ರಕಾರ ಮತ್ತು ಸದಸ್ಯರ ವಿವರಕ್ಕೆ ಹೊಂದುವ ಕುಟುಂಬಗಳಿಗೆ.",
+      "इस परियोजना में चयनित कार्ड प्रकार और सदस्य प्रोफ़ाइल से मेल खाने वाले परिवारों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Health",
+      "ಸಹಾಯಾ ಯೋಜನೆ • health",
+      "सहायया परियोजना • health"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "Identity and residence proof",
+        "ಗುರುತು ಮತ್ತು ನಿವಾಸ ದಾಖಲೆ",
+        "पहचान और निवास प्रमाण"
+      ],
+      [
+        "🤰",
+        "Pregnancy / MCP card",
+        "ಗರ್ಭಧಾರಣೆ / MCP ಕಾರ್ಡ್",
+        "गर्भावस्था / MCP कार्ड"
+      ],
+      [
+        "🏥",
+        "Institutional delivery record",
+        "ಸಂಸ್ಥಾ ಪ್ರಸವ ದಾಖಲೆ",
+        "संस्थागत प्रसव रिकॉर्ड"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"pm-kisan","section":"farmers","scope":["central"],
-    "portalURL":"https://pmkisan.gov.in/",
-    "amount":["₹6,000 per year in three eligible DBT installments of ₹2,000 each; exclusions apply.","ವರ್ಷಕ್ಕೆ ₹6,000 — ಅರ್ಹರಿಗೆ ₹2,000ರ ಮೂರು DBT ಕಂತುಗಳು; ವಿನಾಯಿತಿಗಳು ಅನ್ವಯ.","सालाना ₹6,000 — पात्र लाभार्थियों को ₹2,000 की तीन DBT किस्तें; अपवाद लागू।"],
-    "filters":{"crop":["seasonal","floriculture","annual"],"land":["below5","below10","below25","below50","below100"],"support":["income"]},
-    "deadline":["Installments ongoing — complete e-KYC","ಕಂತುಗಳು ಮುಂದುವರಿಯುತ್ತವೆ — e-KYC ಪೂರ್ಣಗೊಳಿಸಿ","किस्तें जारी — e-KYC पूरा करें"],
-    "title":["PM-KISAN Samman Nidhi","ಪಿಎಂ-ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ","पीएम-किसान सम्मान निधि"],
-    "sponsor":["Ministry of Agriculture","ಕೃಷಿ ಸಚಿವಾಲಯ","कृषि मंत्रालय"],
-    "benefit":["₹6,000 per year in eligible DBT installments; scheme exclusions apply.","ಅರ್ಹರಿಗೆ ವರ್ಷಕ್ಕೆ ₹6,000 DBT ಕಂತುಗಳಲ್ಲಿ; ಯೋಜನಾ ವಿನಾಯಿತಿಗಳು ಅನ್ವಯ.","पात्र लाभार्थियों को सालाना ₹6,000 DBT किस्तों में; योजना अपवाद लागू।"],
-    "eligibility":["Eligible landholding farmer families as per current PM-KISAN rules.","ಪ್ರಸ್ತುತ PM-KISAN ನಿಯಮಗಳಂತೆ ಅರ್ಹ ಭೂಮಿ ಹೊಂದಿರುವ ರೈತ ಕುಟುಂಬಗಳು.","वर्तमान PM-KISAN नियमों के अनुसार पात्र भूमिधारक किसान परिवार।"],
-    "match":["Farmer • income support","ರೈತ • ಆದಾಯ ಬೆಂಬಲ","किसान • आय सहायता"],
-    "documents":[["🌾","RTC / Pahani / land record","RTC / ಪಹಣಿ / ಭೂ ದಾಖಲೆ","RTC / भूमि रिकॉर्ड"],["🪪","Aadhaar","ಆಧಾರ್","आधार"],["🏦","Bank passbook","ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್","बैंक पासबुक"]],
-    "steps":["Complete e-KYC and verify land and bank details on the official PM-KISAN portal.","ಅಧಿಕೃತ PM-KISAN ಪೋರ್ಟಲ್‌ನಲ್ಲಿ e-KYC ಪೂರ್ಣಗೊಳಿಸಿ ಭೂಮಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರ ಪರಿಶೀಲಿಸಿ.","आधिकारिक PM-KISAN पोर्टल पर e-KYC पूरा कर भूमि और बैंक विवरण जांचें।"]
+    "id": "pm-kisan",
+    "section": "farmers",
+    "scope": [
+      "central"
+    ],
+    "amount": [
+      "₹8,000 per year",
+      "ವರ್ಷಕ್ಕೆ ₹8,000",
+      "प्रति वर्ष ₹8,000"
+    ],
+    "filters": {
+      "crop": [
+        "seasonal",
+        "floriculture",
+        "annual"
+      ],
+      "land": [
+        "below5",
+        "below10",
+        "below25",
+        "below50",
+        "below100"
+      ],
+      "support": [
+        "income"
+      ]
+    },
+    "deadline": [
+      "Apply by 06 Oct 2027",
+      "06-10-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "06-10-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Green Fields Allowance",
+      "ಸಹಾಯಾ ಹಸಿರು ಹೊಲಗಳ ಭತ್ಯೆ",
+      "सहायया हरित खेत भत्ता"
+    ],
+    "sponsor": [
+      "Sahaaya Farm Desk",
+      "ಸಹಾಯಾ ಕೃಷಿ ಕೇಂದ್ರ",
+      "सहायया कृषि केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹8,000 per year.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ವರ್ಷಕ್ಕೆ ₹8,000.",
+      "परियोजना लाभ: प्रति वर्ष ₹8,000."
+    ],
+    "eligibility": [
+      "For the selected crop type and landholding range under this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಬೆಳೆ ಮತ್ತು ಜಮೀನಿನ ವಿಸ್ತೀರ್ಣಕ್ಕೆ ಹೊಂದುವ ರೈತರಿಗೆ.",
+      "इस परियोजना में चयनित फसल और भूमि क्षेत्र से मेल खाने वाले किसानों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Farmers",
+      "ಸಹಾಯಾ ಯೋಜನೆ • farmers",
+      "सहायया परियोजना • farmers"
+    ],
+    "documents": [
+      [
+        "🌾",
+        "RTC / Pahani / land record",
+        "RTC / ಪಹಣಿ / ಭೂ ದಾಖಲೆ",
+        "RTC / भूमि रिकॉर्ड"
+      ],
+      [
+        "🪪",
+        "Aadhaar",
+        "ಆಧಾರ್",
+        "आधार"
+      ],
+      [
+        "🏦",
+        "Bank passbook",
+        "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "बैंक पासबुक"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"pmfby","section":"farmers","scope":["central"],
-    "portalURL":"https://pmfby.gov.in/",
-    "amount":["Farmer premium is generally capped at 2% for Kharif, 1.5% for Rabi and 5% for commercial / horticultural crops; notified terms apply.","ರೈತರ ಪ್ರೀಮಿಯಂ ಸಾಮಾನ್ಯವಾಗಿ ಖಾರಿಫ್‌ಗೆ 2%, ರಬಿಗೆ 1.5%, ವಾಣಿಜ್ಯ / ತೋಟಗಾರಿಕೆ ಬೆಳೆಗಳಿಗೆ 5% ಮಿತಿ; ಅಧಿಸೂಚಿತ ನಿಯಮ ಅನ್ವಯ.","किसान प्रीमियम सामान्यतः खरीफ 2%, रबी 1.5%, वाणिज्यिक / बागवानी फसल 5% तक; अधिसूचित शर्तें लागू।"],
-    "filters":{"crop":["seasonal","floriculture","annual"],"land":["below5","below10","below25","below50","below100"],"support":["insurance"]},
-    "deadline":["Seasonal — state / crop cutoff dates apply","ಋತುಮಾನ — ರಾಜ್ಯ / ಬೆಳೆಯ ಕೊನೆಯ ದಿನಾಂಕ ಅನ್ವಯ","मौसमी — राज्य / फसल कटऑफ तिथियां लागू"],
-    "title":["Pradhan Mantri Fasal Bima Yojana","ಪ್ರಧಾನಮಂತ್ರಿ ಫಸಲ್ ಬಿಮಾ ಯೋಜನೆ","प्रधानमंत्री फसल बीमा योजना"],
-    "sponsor":["Ministry of Agriculture","ಕೃಷಿ ಸಚಿವಾಲಯ","कृषि मंत्रालय"],
-    "benefit":["Crop insurance against notified risks; premium and coverage depend on crop and season.","ಅಧಿಸೂಚಿತ ಅಪಾಯಗಳಿಗೆ ಬೆಳೆ ವಿಮೆ; ಪ್ರೀಮಿಯಂ ಮತ್ತು ಕವರ್ ಬೆಳೆ / ಋತುವಿನಂತೆ.","अधिसूचित जोखिमों के लिए फसल बीमा; प्रीमियम और कवर फसल / मौसम अनुसार।"],
-    "eligibility":["Farmers growing notified crops in notified areas and within the enrollment window.","ಅಧಿಸೂಚಿತ ಪ್ರದೇಶದಲ್ಲಿ ಅಧಿಸೂಚಿತ ಬೆಳೆ ಬೆಳೆದು ನೋಂದಣಿ ಅವಧಿಯೊಳಗಿರುವ ರೈತರು.","अधिसूचित क्षेत्र में अधिसूचित फसल उगाने वाले और नामांकन अवधि में आवेदन करने वाले किसान।"],
-    "match":["Farmer • crop insurance","ರೈತ • ಬೆಳೆ ವಿಮೆ","किसान • फसल बीमा"],
-    "documents":[["🌾","RTC / Pahani / land record","RTC / ಪಹಣಿ / ಭೂ ದಾಖಲೆ","RTC / भूमि रिकॉर्ड"],["🌱","Sowing / crop details","ಬಿತ್ತನೆ / ಬೆಳೆ ವಿವರ","बुवाई / फसल विवरण"],["🪪","Aadhaar and bank passbook","ಆಧಾರ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್","आधार और बैंक पासबुक"]],
-    "steps":["Check notified crops and the current cutoff; enroll through an approved channel.","ಅಧಿಸೂಚಿತ ಬೆಳೆ ಮತ್ತು ಪ್ರಸ್ತುತ ಕೊನೆಯ ದಿನಾಂಕ ಪರಿಶೀಲಿಸಿ ಅನುಮೋದಿತ ಮಾರ್ಗದಲ್ಲಿ ನೋಂದಣಿ ಮಾಡಿ.","अधिसूचित फसल और कटऑफ जांचें; मान्य माध्यम से नामांकन करें।"]
+    "id": "pmfby",
+    "section": "farmers",
+    "scope": [
+      "central"
+    ],
+    "amount": [
+      "Up to ₹1,00,000 harvest cover",
+      "₹1,00,000 ವರೆಗೆ ಬೆಳೆ ಕವರ್",
+      "₹1,00,000 तक फसल कवर"
+    ],
+    "filters": {
+      "crop": [
+        "seasonal",
+        "floriculture",
+        "annual"
+      ],
+      "land": [
+        "below5",
+        "below10",
+        "below25",
+        "below50",
+        "below100"
+      ],
+      "support": [
+        "insurance"
+      ]
+    },
+    "deadline": [
+      "Apply by 13 Oct 2027",
+      "13-10-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "13-10-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Harvest Shield Cover",
+      "ಸಹಾಯಾ ಬೆಳೆ ರಕ್ಷಣೆ ಕವರ್",
+      "सहायया फसल सुरक्षा कवर"
+    ],
+    "sponsor": [
+      "Sahaaya Farm Desk",
+      "ಸಹಾಯಾ ಕೃಷಿ ಕೇಂದ್ರ",
+      "सहायया कृषि केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: Up to ₹1,00,000 harvest cover.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ₹1,00,000 ವರೆಗೆ ಬೆಳೆ ಕವರ್.",
+      "परियोजना लाभ: ₹1,00,000 तक फसल कवर."
+    ],
+    "eligibility": [
+      "For the selected crop type and landholding range under this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಬೆಳೆ ಮತ್ತು ಜಮೀನಿನ ವಿಸ್ತೀರ್ಣಕ್ಕೆ ಹೊಂದುವ ರೈತರಿಗೆ.",
+      "इस परियोजना में चयनित फसल और भूमि क्षेत्र से मेल खाने वाले किसानों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Farmers",
+      "ಸಹಾಯಾ ಯೋಜನೆ • farmers",
+      "सहायया परियोजना • farmers"
+    ],
+    "documents": [
+      [
+        "🌾",
+        "RTC / Pahani / land record",
+        "RTC / ಪಹಣಿ / ಭೂ ದಾಖಲೆ",
+        "RTC / भूमि रिकॉर्ड"
+      ],
+      [
+        "🌱",
+        "Sowing / crop details",
+        "ಬಿತ್ತನೆ / ಬೆಳೆ ವಿವರ",
+        "बुवाई / फसल विवरण"
+      ],
+      [
+        "🪪",
+        "Aadhaar and bank passbook",
+        "ಆಧಾರ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "आधार और बैंक पासबुक"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"kcc","section":"farmers","scope":["central"],
-    "portalURL":"https://pmkisan.gov.in/",
-    "amount":["Credit limit and interest depend on crop, scale of finance, eligible activities and lending bank.","ಸಾಲ ಮಿತಿ ಮತ್ತು ಬಡ್ಡಿ ಬೆಳೆ, ಹಣಕಾಸು ಪ್ರಮಾಣ, ಅರ್ಹ ಚಟುವಟಿಕೆ ಮತ್ತು ಬ್ಯಾಂಕ್‌ನಂತೆ.","ऋण सीमा और ब्याज फसल, वित्त मानक, पात्र गतिविधियों और बैंक पर निर्भर।"],
-    "filters":{"crop":["seasonal","floriculture","annual"],"land":["below5","below10","below25","below50","below100"],"support":["loans"]},
-    "deadline":["Apply through banks year-round","ಬ್ಯಾಂಕ್‌ಗಳ ಮೂಲಕ ವರ್ಷಪೂರ್ತಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ","बैंकों के माध्यम से सालभर आवेदन करें"],
-    "title":["Kisan Credit Card (KCC)","ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ (KCC)","किसान क्रेडिट कार्ड (KCC)"],
-    "sponsor":["Banks / Ministry of Agriculture","ಬ್ಯಾಂಕ್‌ಗಳು / ಕೃಷಿ ಸಚಿವಾಲಯ","बैंक / कृषि मंत्रालय"],
-    "benefit":["Flexible short-term credit for eligible farming and allied activities; lender terms apply.","ಅರ್ಹ ಕೃಷಿ ಮತ್ತು ಸಂಬಂಧಿತ ಚಟುವಟಿಕೆಗಳಿಗೆ ಹೊಂದಿಕೊಳ್ಳುವ ಅಲ್ಪಾವಧಿ ಸಾಲ; ಬ್ಯಾಂಕ್ ಷರತ್ತು ಅನ್ವಯ.","पात्र कृषि और संबद्ध गतिविधियों के लिए लचीला अल्पकालिक ऋण; बैंक शर्तें लागू।"],
-    "eligibility":["Farmers and eligible tenant / sharecropper groups as accepted by the lender.","ಸಾಲದಾತರು ಒಪ್ಪುವ ರೈತರು ಮತ್ತು ಅರ್ಹ ಗುತ್ತಿಗೆ / ಪಾಲು ಬೆಳೆಗಾರರು.","ऋणदाता द्वारा स्वीकृत किसान और पात्र किरायेदार / बटाईदार।"],
-    "match":["Farmer • credit","ರೈತ • ಸಾಲ","किसान • ऋण"],
-    "documents":[["🌾","RTC / Pahani / cultivation proof","RTC / ಪಹಣಿ / ಕೃಷಿ ದಾಖಲೆ","RTC / खेती प्रमाण"],["🪪","Aadhaar and identity proof","ಆಧಾರ್ ಮತ್ತು ಗುರುತಿನ ದಾಖಲೆ","आधार और पहचान प्रमाण"],["🏦","Bank application and passbook","ಬ್ಯಾಂಕ್ ಅರ್ಜಿ ಮತ್ತು ಪಾಸ್‌ಬುಕ್","बैंक आवेदन और पासबुक"]],
-    "steps":["Apply at a participating bank with land / cultivation records and KYC.","ಭೂಮಿ / ಕೃಷಿ ದಾಖಲೆ ಮತ್ತು KYC ಯೊಂದಿಗೆ ಭಾಗವಹಿಸುವ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.","भूमि / खेती रिकॉर्ड और KYC के साथ भागीदार बैंक में आवेदन करें।"]
+    "id": "kcc",
+    "section": "farmers",
+    "scope": [
+      "central"
+    ],
+    "amount": [
+      "Credit from ₹30,000 to ₹3,00,000",
+      "₹30,000 ರಿಂದ ₹3,00,000 ವರೆಗೆ ಸಾಲ",
+      "₹30,000 से ₹3,00,000 तक ऋण"
+    ],
+    "filters": {
+      "crop": [
+        "seasonal",
+        "floriculture",
+        "annual"
+      ],
+      "land": [
+        "below5",
+        "below10",
+        "below25",
+        "below50",
+        "below100"
+      ],
+      "support": [
+        "loans"
+      ]
+    },
+    "deadline": [
+      "Apply by 20 Oct 2027",
+      "20-10-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "20-10-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Grower Credit Line",
+      "ಸಹಾಯಾ ಬೆಳೆಗಾರರ ಸಾಲ ಸೌಲಭ್ಯ",
+      "सहायया कृषक ऋण सुविधा"
+    ],
+    "sponsor": [
+      "Sahaaya Farm Desk",
+      "ಸಹಾಯಾ ಕೃಷಿ ಕೇಂದ್ರ",
+      "सहायया कृषि केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: Credit from ₹30,000 to ₹3,00,000.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ₹30,000 ರಿಂದ ₹3,00,000 ವರೆಗೆ ಸಾಲ.",
+      "परियोजना लाभ: ₹30,000 से ₹3,00,000 तक ऋण."
+    ],
+    "eligibility": [
+      "For the selected crop type and landholding range under this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಬೆಳೆ ಮತ್ತು ಜಮೀನಿನ ವಿಸ್ತೀರ್ಣಕ್ಕೆ ಹೊಂದುವ ರೈತರಿಗೆ.",
+      "इस परियोजना में चयनित फसल और भूमि क्षेत्र से मेल खाने वाले किसानों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Farmers",
+      "ಸಹಾಯಾ ಯೋಜನೆ • farmers",
+      "सहायया परियोजना • farmers"
+    ],
+    "documents": [
+      [
+        "🌾",
+        "RTC / Pahani / cultivation proof",
+        "RTC / ಪಹಣಿ / ಕೃಷಿ ದಾಖಲೆ",
+        "RTC / खेती प्रमाण"
+      ],
+      [
+        "🪪",
+        "Aadhaar and identity proof",
+        "ಆಧಾರ್ ಮತ್ತು ಗುರುತಿನ ದಾಖಲೆ",
+        "आधार और पहचान प्रमाण"
+      ],
+      [
+        "🏦",
+        "Bank application and passbook",
+        "ಬ್ಯಾಂಕ್ ಅರ್ಜಿ ಮತ್ತು ಪಾಸ್‌ಬುಕ್",
+        "बैंक आवेदन और पासबुक"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"pmksy","section":"farmers","scope":["central","Karnataka"],
-    "portalURL":"https://pmksy.gov.in/",
-    "amount":["Micro-irrigation subsidy rate and cap vary by state, farmer category and equipment; confirm current allocation.","ಸೂಕ್ಷ್ಮ ನೀರಾವರಿ ಸಹಾಯಧನ ದರ ಮತ್ತು ಮಿತಿ ರಾಜ್ಯ, ರೈತ ವರ್ಗ ಮತ್ತು ಉಪಕರಣದಂತೆ; ಪ್ರಸ್ತುತ ಹಂಚಿಕೆ ಪರಿಶೀಲಿಸಿ.","सूक्ष्म सिंचाई सब्सिडी दर और सीमा राज्य, किसान श्रेणी और उपकरण अनुसार; वर्तमान आवंटन देखें।"],
-    "filters":{"crop":["seasonal","floriculture","annual"],"land":["below5","below10","below25","below50"],"support":["irrigation"]},
-    "deadline":["Annual state allocation — check local department","ವಾರ್ಷಿಕ ರಾಜ್ಯ ಹಂಚಿಕೆ — ಸ್ಥಳೀಯ ಇಲಾಖೆ ಪರಿಶೀಲಿಸಿ","वार्षिक राज्य आवंटन — स्थानीय विभाग देखें"],
-    "title":["PMKSY Per Drop More Crop / Drip Irrigation","PMKSY ಪ್ರತಿ ಹನಿಗೆ ಹೆಚ್ಚು ಬೆಳೆ / ಹನಿ ನೀರಾವರಿ","PMKSY प्रति बूंद अधिक फसल / ड्रिप सिंचाई"],
-    "sponsor":["State Agriculture / Horticulture Department","ರಾಜ್ಯ ಕೃಷಿ / ತೋಟಗಾರಿಕೆ ಇಲಾಖೆ","राज्य कृषि / बागवानी विभाग"],
-    "benefit":["Micro-irrigation assistance as per state norms, crop and approved equipment.","ರಾಜ್ಯ ನಿಯಮ, ಬೆಳೆ ಮತ್ತು ಅನುಮೋದಿತ ಉಪಕರಣದಂತೆ ಸೂಕ್ಷ್ಮ ನೀರಾವರಿ ಸಹಾಯ.","राज्य मानदंड, फसल और अनुमोदित उपकरण अनुसार सूक्ष्म सिंचाई सहायता।"],
-    "eligibility":["Farmers meeting current state guidelines and irrigation asset requirements.","ಪ್ರಸ್ತುತ ರಾಜ್ಯ ಮಾರ್ಗಸೂಚಿ ಮತ್ತು ನೀರಾವರಿ ಸೌಲಭ್ಯ ಮಾನದಂಡ ಪೂರೈಸುವ ರೈತರು.","वर्तमान राज्य दिशानिर्देश और सिंचाई सुविधा शर्तें पूरी करने वाले किसान।"],
-    "match":["Farmer • irrigation","ರೈತ • ನೀರಾವರಿ","किसान • सिंचाई"],
-    "documents":[["🌾","RTC / Pahani","RTC / ಪಹಣಿ","RTC / भूमि रिकॉर्ड"],["💧","Water source proof","ನೀರಿನ ಮೂಲ ದಾಖಲೆ","जल स्रोत प्रमाण"],["🧾","Quotation / equipment details","ದರಪಟ್ಟಿ / ಉಪಕರಣ ವಿವರ","कोटेशन / उपकरण विवरण"],["🏦","Aadhaar and bank passbook","ಆಧಾರ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್","आधार और बैंक पासबुक"]],
-    "steps":["Ask the district agriculture or horticulture office about active subsidy applications.","ಸಕ್ರಿಯ ಸಹಾಯಧನ ಅರ್ಜಿಗಳಿಗಾಗಿ ಜಿಲ್ಲಾ ಕೃಷಿ ಅಥವಾ ತೋಟಗಾರಿಕೆ ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.","सक्रिय सब्सिडी आवेदन के लिए जिला कृषि या बागवानी कार्यालय से पूछें।"]
+    "id": "pmksy",
+    "section": "farmers",
+    "scope": [
+      "central",
+      "Karnataka"
+    ],
+    "amount": [
+      "₹40,000 irrigation grant",
+      "₹40,000 ನೀರಾವರಿ ಅನುದಾನ",
+      "₹40,000 सिंचाई अनुदान"
+    ],
+    "filters": {
+      "crop": [
+        "seasonal",
+        "floriculture",
+        "annual"
+      ],
+      "land": [
+        "below5",
+        "below10",
+        "below25",
+        "below50"
+      ],
+      "support": [
+        "irrigation"
+      ]
+    },
+    "deadline": [
+      "Apply by 27 Oct 2027",
+      "27-10-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "27-10-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Waterwise Farm Grant",
+      "ಸಹಾಯಾ ಜಲಸಂರಕ್ಷಕ ಕೃಷಿ ಅನುದಾನ",
+      "सहायया जल-स्मार्ट कृषि अनुदान"
+    ],
+    "sponsor": [
+      "Sahaaya Farm Desk",
+      "ಸಹಾಯಾ ಕೃಷಿ ಕೇಂದ್ರ",
+      "सहायया कृषि केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹40,000 irrigation grant.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ₹40,000 ನೀರಾವರಿ ಅನುದಾನ.",
+      "परियोजना लाभ: ₹40,000 सिंचाई अनुदान."
+    ],
+    "eligibility": [
+      "For the selected crop type and landholding range under this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಬೆಳೆ ಮತ್ತು ಜಮೀನಿನ ವಿಸ್ತೀರ್ಣಕ್ಕೆ ಹೊಂದುವ ರೈತರಿಗೆ.",
+      "इस परियोजना में चयनित फसल और भूमि क्षेत्र से मेल खाने वाले किसानों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Farmers",
+      "ಸಹಾಯಾ ಯೋಜನೆ • farmers",
+      "सहायया परियोजना • farmers"
+    ],
+    "documents": [
+      [
+        "🌾",
+        "RTC / Pahani",
+        "RTC / ಪಹಣಿ",
+        "RTC / भूमि रिकॉर्ड"
+      ],
+      [
+        "💧",
+        "Water source proof",
+        "ನೀರಿನ ಮೂಲ ದಾಖಲೆ",
+        "जल स्रोत प्रमाण"
+      ],
+      [
+        "🧾",
+        "Quotation / equipment details",
+        "ದರಪಟ್ಟಿ / ಉಪಕರಣ ವಿವರ",
+        "कोटेशन / उपकरण विवरण"
+      ],
+      [
+        "🏦",
+        "Aadhaar and bank passbook",
+        "ಆಧಾರ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "आधार और बैंक पासबुक"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"horticulture-mission","section":"farmers","scope":["central","Karnataka"],
-    "portalURL":"https://nhm.gov.in/",
-    "amount":["Project assistance and subsidy rates vary by activity, location and annual state plan.","ಚಟುವಟಿಕೆ, ಸ್ಥಳ ಮತ್ತು ವಾರ್ಷಿಕ ರಾಜ್ಯ ಯೋಜನೆಯಂತೆ ಯೋಜನಾ ನೆರವು / ಸಹಾಯಧನ ದರ ಬದಲಾಗುತ್ತದೆ.","गतिविधि, स्थान और वार्षिक राज्य योजना अनुसार परियोजना सहायता / सब्सिडी दर बदलती है।"],
-    "filters":{"crop":["floriculture","annual"],"land":["below5","below10","below25","below50"],"support":["irrigation","equipment"]},
-    "deadline":["Seasonal / annual departmental calls","ಋತುಮಾನ / ವಾರ್ಷಿಕ ಇಲಾಖಾ ಪ್ರಕಟಣೆ","मौसमी / वार्षिक विभागीय सूचना"],
-    "title":["National Horticulture Mission / Floriculture Support","ರಾಷ್ಟ್ರೀಯ ತೋಟಗಾರಿಕೆ ಮಿಷನ್ / ಹೂಗಾರಿಕೆ ನೆರವು","राष्ट्रीय बागवानी मिशन / पुष्पकृषि सहायता"],
-    "sponsor":["Horticulture Department","ತೋಟಗಾರಿಕೆ ಇಲಾಖೆ","बागवानी विभाग"],
-    "benefit":["Project-based support for eligible horticulture, protected cultivation and post-harvest activities.","ಅರ್ಹ ತೋಟಗಾರಿಕೆ, ರಕ್ಷಿತ ಕೃಷಿ ಮತ್ತು ಕೊಯ್ಲಿನ ನಂತರದ ಚಟುವಟಿಕೆಗಳಿಗೆ ಯೋಜನಾ ಸಹಾಯ.","पात्र बागवानी, संरक्षित खेती और कटाई-पश्चात गतिविधियों के लिए परियोजना सहायता।"],
-    "eligibility":["Farmers / producer groups meeting current state mission guidelines and project criteria.","ಪ್ರಸ್ತುತ ರಾಜ್ಯ ಮಿಷನ್ ಮಾರ್ಗಸೂಚಿ ಮತ್ತು ಯೋಜನಾ ಮಾನದಂಡ ಪೂರೈಸುವ ರೈತರು / ಉತ್ಪಾದಕರ ಗುಂಪುಗಳು.","वर्तमान राज्य मिशन दिशानिर्देश और परियोजना मानदंड पूरे करने वाले किसान / उत्पादक समूह।"],
-    "match":["Floriculturist • horticulture","ಹೂ ಬೆಳೆಗಾರ • ತೋಟಗಾರಿಕೆ","पुष्प उत्पादक • बागवानी"],
-    "documents":[["🌾","RTC / Pahani and land record","RTC / ಪಹಣಿ ಮತ್ತು ಭೂ ದಾಖಲೆ","RTC / भूमि रिकॉर्ड"],["🌼","Crop / project plan","ಬೆಳೆ / ಯೋಜನಾ ವಿವರ","फसल / परियोजना योजना"],["🧾","Cost estimate and quotations","ವೆಚ್ಚ ಅಂದಾಜು ಮತ್ತು ದರಪಟ್ಟಿ","लागत अनुमान और कोटेशन"],["🏦","Aadhaar and bank details","ಆಧಾರ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರ","आधार और बैंक विवरण"]],
-    "steps":["Submit a project enquiry to the district horticulture office before purchasing equipment.","ಉಪಕರಣ ಖರೀದಿಸುವ ಮೊದಲು ಜಿಲ್ಲಾ ತೋಟಗಾರಿಕೆ ಕಚೇರಿಗೆ ಯೋಜನಾ ವಿಚಾರಣೆ ಸಲ್ಲಿಸಿ.","उपकरण खरीदने से पहले जिला बागवानी कार्यालय में परियोजना जानकारी दें।"]
+    "id": "horticulture-mission",
+    "section": "farmers",
+    "scope": [
+      "central",
+      "Karnataka"
+    ],
+    "amount": [
+      "₹35,000 garden grant",
+      "₹35,000 ತೋಟಗಾರಿಕೆ ಅನುದಾನ",
+      "₹35,000 बागवानी अनुदान"
+    ],
+    "filters": {
+      "crop": [
+        "floriculture",
+        "annual"
+      ],
+      "land": [
+        "below5",
+        "below10",
+        "below25",
+        "below50"
+      ],
+      "support": [
+        "irrigation",
+        "equipment"
+      ]
+    },
+    "deadline": [
+      "Apply by 03 Nov 2027",
+      "03-11-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "03-11-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Bloom & Orchard Support",
+      "ಸಹಾಯಾ ಹೂವು ಮತ್ತು ತೋಟ ನೆರವು",
+      "सहायया पुष्प और बाग सहायता"
+    ],
+    "sponsor": [
+      "Sahaaya Farm Desk",
+      "ಸಹಾಯಾ ಕೃಷಿ ಕೇಂದ್ರ",
+      "सहायया कृषि केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹35,000 garden grant.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ₹35,000 ತೋಟಗಾರಿಕೆ ಅನುದಾನ.",
+      "परियोजना लाभ: ₹35,000 बागवानी अनुदान."
+    ],
+    "eligibility": [
+      "For the selected crop type and landholding range under this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಬೆಳೆ ಮತ್ತು ಜಮೀನಿನ ವಿಸ್ತೀರ್ಣಕ್ಕೆ ಹೊಂದುವ ರೈತರಿಗೆ.",
+      "इस परियोजना में चयनित फसल और भूमि क्षेत्र से मेल खाने वाले किसानों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Farmers",
+      "ಸಹಾಯಾ ಯೋಜನೆ • farmers",
+      "सहायया परियोजना • farmers"
+    ],
+    "documents": [
+      [
+        "🌾",
+        "RTC / Pahani and land record",
+        "RTC / ಪಹಣಿ ಮತ್ತು ಭೂ ದಾಖಲೆ",
+        "RTC / भूमि रिकॉर्ड"
+      ],
+      [
+        "🌼",
+        "Crop / project plan",
+        "ಬೆಳೆ / ಯೋಜನಾ ವಿವರ",
+        "फसल / परियोजना योजना"
+      ],
+      [
+        "🧾",
+        "Cost estimate and quotations",
+        "ವೆಚ್ಚ ಅಂದಾಜು ಮತ್ತು ದರಪಟ್ಟಿ",
+        "लागत अनुमान और कोटेशन"
+      ],
+      [
+        "🏦",
+        "Aadhaar and bank details",
+        "ಆಧಾರ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರ",
+        "आधार और बैंक विवरण"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"smam","section":"farmers","scope":["central"],
-    "portalURL":"https://agrimachinery.nic.in/",
-    "amount":["Machinery subsidy varies by equipment, beneficiary category and state allocation; rates are notified locally.","ಯಂತ್ರೋಪಕರಣ, ಫಲಾನುಭವಿ ವರ್ಗ ಮತ್ತು ರಾಜ್ಯ ಹಂಚಿಕೆಯಂತೆ ಸಹಾಯಧನ ಬದಲಾಗುತ್ತದೆ; ಸ್ಥಳೀಯವಾಗಿ ಪ್ರಕಟಿಸಲಾಗುತ್ತದೆ.","मशीनरी, लाभार्थी श्रेणी और राज्य आवंटन अनुसार सब्सिडी बदलती है; स्थानीय अधिसूचना देखें।"],
-    "filters":{"crop":["seasonal","floriculture","annual"],"land":["below5","below10","below25","below50","below100"],"support":["equipment"]},
-    "deadline":["State application window / available allocation","ರಾಜ್ಯ ಅರ್ಜಿ ಅವಧಿ / ಲಭ್ಯ ಹಂಚಿಕೆ","राज्य आवेदन अवधि / उपलब्ध आवंटन"],
-    "title":["Sub-Mission on Agricultural Mechanization (SMAM)","ಕೃಷಿ ಯಾಂತ್ರೀಕರಣ ಉಪಮಿಷನ್ (SMAM)","कृषि यंत्रीकरण उप-मिशन (SMAM)"],
-    "sponsor":["Ministry / State Agriculture Department","ಸಚಿವಾಲಯ / ರಾಜ್ಯ ಕೃಷಿ ಇಲಾಖೆ","मंत्रालय / राज्य कृषि विभाग"],
-    "benefit":["Support for eligible farm machinery and custom hiring centres; rates vary by category.","ಅರ್ಹ ಕೃಷಿ ಯಂತ್ರೋಪಕರಣ ಮತ್ತು ಕಸ್ಟಮ್ ಹೈರಿಂಗ್ ಕೇಂದ್ರಗಳಿಗೆ ನೆರವು; ದರ ವರ್ಗದಂತೆ.","पात्र कृषि मशीनरी और कस्टम हायरिंग केंद्रों के लिए सहायता; दर श्रेणी अनुसार।"],
-    "eligibility":["Farmers and groups eligible under current state mechanization guidelines.","ಪ್ರಸ್ತುತ ರಾಜ್ಯ ಯಾಂತ್ರೀಕರಣ ಮಾರ್ಗಸೂಚಿಯಂತೆ ಅರ್ಹ ರೈತರು ಮತ್ತು ಗುಂಪುಗಳು.","वर्तमान राज्य यंत्रीकरण दिशानिर्देशों के तहत पात्र किसान और समूह।"],
-    "match":["Farmer • equipment support","ರೈತ • ಉಪಕರಣ ನೆರವು","किसान • उपकरण सहायता"],
-    "documents":[["🌾","RTC / Pahani","RTC / ಪಹಣಿ","RTC / भूमि रिकॉर्ड"],["🧾","Machinery quotation","ಯಂತ್ರೋಪಕರಣ ದರಪಟ್ಟಿ","मशीनरी कोटेशन"],["🪪","Aadhaar / category proof","ಆಧಾರ್ / ವರ್ಗ ಪ್ರಮಾಣ","आधार / श्रेणी प्रमाण"],["🏦","Bank passbook","ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್","बैंक पासबुक"]],
-    "steps":["Check the state portal for current machinery lists and subsidy application dates.","ಪ್ರಸ್ತುತ ಯಂತ್ರೋಪಕರಣ ಪಟ್ಟಿ ಮತ್ತು ಸಹಾಯಧನ ದಿನಾಂಕಗಳಿಗಾಗಿ ರಾಜ್ಯ ಪೋರ್ಟಲ್ ಪರಿಶೀಲಿಸಿ.","वर्तमान मशीनरी सूची और सब्सिडी तिथियों के लिए राज्य पोर्टल देखें।"]
+    "id": "smam",
+    "section": "farmers",
+    "scope": [
+      "central"
+    ],
+    "amount": [
+      "₹28,000 equipment grant",
+      "₹28,000 ಉಪಕರಣ ಅನುದಾನ",
+      "₹28,000 उपकरण अनुदान"
+    ],
+    "filters": {
+      "crop": [
+        "seasonal",
+        "floriculture",
+        "annual"
+      ],
+      "land": [
+        "below5",
+        "below10",
+        "below25",
+        "below50",
+        "below100"
+      ],
+      "support": [
+        "equipment"
+      ]
+    },
+    "deadline": [
+      "Apply by 10 Nov 2027",
+      "10-11-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "10-11-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Farm Tools Grant",
+      "ಸಹಾಯಾ ಕೃಷಿ ಉಪಕರಣ ಅನುದಾನ",
+      "सहायया कृषि उपकरण अनुदान"
+    ],
+    "sponsor": [
+      "Sahaaya Farm Desk",
+      "ಸಹಾಯಾ ಕೃಷಿ ಕೇಂದ್ರ",
+      "सहायया कृषि केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹28,000 equipment grant.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ₹28,000 ಉಪಕರಣ ಅನುದಾನ.",
+      "परियोजना लाभ: ₹28,000 उपकरण अनुदान."
+    ],
+    "eligibility": [
+      "For the selected crop type and landholding range under this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಬೆಳೆ ಮತ್ತು ಜಮೀನಿನ ವಿಸ್ತೀರ್ಣಕ್ಕೆ ಹೊಂದುವ ರೈತರಿಗೆ.",
+      "इस परियोजना में चयनित फसल और भूमि क्षेत्र से मेल खाने वाले किसानों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Farmers",
+      "ಸಹಾಯಾ ಯೋಜನೆ • farmers",
+      "सहायया परियोजना • farmers"
+    ],
+    "documents": [
+      [
+        "🌾",
+        "RTC / Pahani",
+        "RTC / ಪಹಣಿ",
+        "RTC / भूमि रिकॉर्ड"
+      ],
+      [
+        "🧾",
+        "Machinery quotation",
+        "ಯಂತ್ರೋಪಕರಣ ದರಪಟ್ಟಿ",
+        "मशीनरी कोटेशन"
+      ],
+      [
+        "🪪",
+        "Aadhaar / category proof",
+        "ಆಧಾರ್ / ವರ್ಗ ಪ್ರಮಾಣ",
+        "आधार / श्रेणी प्रमाण"
+      ],
+      [
+        "🏦",
+        "Bank passbook",
+        "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "बैंक पासबुक"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"gruha-jyothi","section":"ration","scope":["Karnataka"],
-    "portalURL":"https://sevasindhu.karnataka.gov.in/",
-    "amount":["Up to 200 eligible units of domestic electricity; bill savings depend on usage and current rules.","ಅರ್ಹ ಗೃಹ ಬಳಕೆಗೆ 200 ಯೂನಿಟ್‌ವರೆಗೆ; ಬಿಲ್ ಉಳಿತಾಯ ಬಳಕೆ ಮತ್ತು ಪ್ರಸ್ತುತ ನಿಯಮದಂತೆ.","पात्र घरेलू उपयोग के लिए 200 यूनिट तक; बिल बचत उपयोग और वर्तमान नियम अनुसार।"],
-    "filters":{"card":["apl","bpl","aay"],"member":["family","woman","mother","student","senior"],"support":["energy"]},
-    "deadline":["Open year-round — registration / consumer rules apply","ವರ್ಷಪೂರ್ತಿ — ನೋಂದಣಿ / ಗ್ರಾಹಕ ನಿಯಮಗಳು ಅನ್ವಯ","सालभर खुला — पंजीकरण / उपभोक्ता नियम लागू"],
-    "title":["Gruha Jyothi","ಗೃಹಜ್ಯೋತಿ","गृह ज्योति"],
-    "sponsor":["Karnataka Energy Department","ಕರ್ನಾಟಕ ಇಂಧನ ಇಲಾಖೆ","कर्नाटक ऊर्जा विभाग"],
-    "benefit":["Eligible domestic electricity consumption support up to the scheme limit (commonly 200 units); conditions apply.","ಯೋಜನಾ ಮಿತಿವರೆಗೆ ಅರ್ಹ ಗೃಹ ವಿದ್ಯುತ್ ಬಳಕೆಗೆ ನೆರವು (ಸಾಮಾನ್ಯವಾಗಿ 200 ಯೂನಿಟ್); ಷರತ್ತುಗಳು ಅನ್ವಯ.","योजना सीमा तक पात्र घरेलू बिजली सहायता (आमतौर पर 200 यूनिट); शर्तें लागू।"],
-    "eligibility":["Eligible Karnataka domestic electricity consumers registered under current rules; not restricted to BPL only.","ಪ್ರಸ್ತುತ ನಿಯಮದಂತೆ ನೋಂದಾಯಿತ ಅರ್ಹ ಕರ್ನಾಟಕ ಗೃಹ ವಿದ್ಯುತ್ ಗ್ರಾಹಕರು; BPLಗೆ ಮಾತ್ರ ಸೀಮಿತವಲ್ಲ.","वर्तमान नियमों में पंजीकृत पात्र कर्नाटक घरेलू उपभोक्ता; केवल BPL तक सीमित नहीं।"],
-    "match":["Karnataka • APL / BPL eligible","ಕರ್ನಾಟಕ • APL / BPL ಅರ್ಹ","कर्नाटक • APL / BPL पात्र"],
-    "documents":[["⚡","Electricity account / consumer ID","ವಿದ್ಯುತ್ ಖಾತೆ / ಗ್ರಾಹಕ ID","बिजली खाता / उपभोक्ता ID"],["🪪","Aadhaar and mobile number","ಆಧಾರ್ ಮತ್ತು ಮೊಬೈಲ್ ಸಂಖ್ಯೆ","आधार और मोबाइल नंबर"],["🏠","Address proof, if requested","ವಿಳಾಸ ದಾಖಲೆ, ಕೇಳಿದರೆ","पता प्रमाण, यदि मांगा जाए"]],
-    "steps":["Register / verify the consumer account through the official Karnataka service.","ಅಧಿಕೃತ ಕರ್ನಾಟಕ ಸೇವೆಯಲ್ಲಿ ಗ್ರಾಹಕ ಖಾತೆ ನೋಂದಣಿ / ಪರಿಶೀಲನೆ ಮಾಡಿ.","आधिकारिक कर्नाटक सेवा पर उपभोक्ता खाता पंजीकृत / सत्यापित करें।"]
+    "id": "gruha-jyothi",
+    "section": "ration",
+    "scope": [
+      "Karnataka"
+    ],
+    "amount": [
+      "₹1,200 monthly utility credit",
+      "ತಿಂಗಳಿಗೆ ₹1,200 ಉಪಯೋಗ ಕ್ರೆಡಿಟ್",
+      "₹1,200 मासिक उपयोगिता क्रेडिट"
+    ],
+    "filters": {
+      "card": [
+        "apl",
+        "bpl",
+        "aay"
+      ],
+      "member": [
+        "family",
+        "woman",
+        "mother",
+        "student",
+        "senior"
+      ],
+      "support": [
+        "energy"
+      ]
+    },
+    "deadline": [
+      "Apply by 17 Nov 2027",
+      "17-11-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "17-11-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Bright Home Credit",
+      "ಸಹಾಯಾ ಪ್ರಕಾಶಮಾನ ಮನೆ ಕ್ರೆಡಿಟ್",
+      "सहायया उज्ज्वल घर क्रेडिट"
+    ],
+    "sponsor": [
+      "Sahaaya Community Desk",
+      "ಸಹಾಯಾ ಸಮುದಾಯ ಕೇಂದ್ರ",
+      "सहायया समुदाय केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹1,200 monthly utility credit.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ತಿಂಗಳಿಗೆ ₹1,200 ಉಪಯೋಗ ಕ್ರೆಡಿಟ್.",
+      "परियोजना लाभ: ₹1,200 मासिक उपयोगिता क्रेडिट."
+    ],
+    "eligibility": [
+      "For households matching the selected card type and support category in this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಕಾರ್ಡ್ ಪ್ರಕಾರ ಮತ್ತು ನೆರವು ವರ್ಗಕ್ಕೆ ಹೊಂದುವ ಕುಟುಂಬಗಳಿಗೆ.",
+      "इस परियोजना में चयनित कार्ड प्रकार और सहायता श्रेणी से मेल खाने वाले परिवारों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Ration",
+      "ಸಹಾಯಾ ಯೋಜನೆ • ration",
+      "सहायया परियोजना • ration"
+    ],
+    "documents": [
+      [
+        "⚡",
+        "Electricity account / consumer ID",
+        "ವಿದ್ಯುತ್ ಖಾತೆ / ಗ್ರಾಹಕ ID",
+        "बिजली खाता / उपभोक्ता ID"
+      ],
+      [
+        "🪪",
+        "Aadhaar and mobile number",
+        "ಆಧಾರ್ ಮತ್ತು ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
+        "आधार और मोबाइल नंबर"
+      ],
+      [
+        "🏠",
+        "Address proof, if requested",
+        "ವಿಳಾಸ ದಾಖಲೆ, ಕೇಳಿದರೆ",
+        "पता प्रमाण, यदि मांगा जाए"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"shakti","section":"ration","scope":["Karnataka"],
-    "portalURL":"https://sevasindhu.karnataka.gov.in/",
-    "amount":["Eligible journeys have zero fare on covered services; no cash payment.","ಒಳಗೊಂಡ ಸೇವೆಗಳಲ್ಲಿ ಅರ್ಹ ಪ್ರಯಾಣಕ್ಕೆ ಶೂನ್ಯ ದರ; ನಗದು ಪಾವತಿ ಇಲ್ಲ.","कवर की गई सेवाओं में पात्र यात्रा का शून्य किराया; नकद भुगतान नहीं।"],
-    "filters":{"card":["apl","bpl","aay"],"member":["woman","mother","student"],"support":["travel"]},
-    "deadline":["Ongoing — travel and ID conditions apply","ಮುಂದುವರಿಯುತ್ತದೆ — ಪ್ರಯಾಣ ಮತ್ತು ID ಷರತ್ತುಗಳು ಅನ್ವಯ","जारी — यात्रा और ID शर्तें लागू"],
-    "title":["Shakti Free Bus Travel","ಶಕ್ತಿ ಉಚಿತ ಬಸ್ ಪ್ರಯಾಣ","शक्ति निःशुल्क बस यात्रा"],
-    "sponsor":["Karnataka Transport Department","ಕರ್ನಾಟಕ ಸಾರಿಗೆ ಇಲಾಖೆ","कर्नाटक परिवहन विभाग"],
-    "benefit":["Free travel for eligible women in covered state-run bus services.","ಒಳಗೊಂಡ ಸರ್ಕಾರಿ ಬಸ್ ಸೇವೆಗಳಲ್ಲಿ ಅರ್ಹ ಮಹಿಳೆಯರಿಗೆ ಉಚಿತ ಪ್ರಯಾಣ.","कवर की गई सरकारी बस सेवाओं में पात्र महिलाओं के लिए मुफ्त यात्रा।"],
-    "eligibility":["Eligible women residents; ration-card category is not the sole eligibility test.","ಅರ್ಹ ಮಹಿಳಾ ನಿವಾಸಿಗಳು; ರೇಷನ್ ಕಾರ್ಡ್ ವರ್ಗ ಮಾತ್ರ ಅರ್ಹತೆಯ ಮಾನದಂಡವಲ್ಲ.","पात्र महिला निवासी; राशन कार्ड श्रेणी अकेली पात्रता शर्त नहीं।"],
-    "match":["Karnataka • women / eligible residents","ಕರ್ನಾಟಕ • ಮಹಿಳೆಯರು / ಅರ್ಹ ನಿವಾಸಿಗಳು","कर्नाटक • महिलाएं / पात्र निवासी"],
-    "documents":[["🪪","Eligible photo identity / smart ID","ಅರ್ಹ ಫೋಟೋ ಗುರುತು / ಸ್ಮಾರ್ಟ್ ID","पात्र फोटो पहचान / स्मार्ट ID"],["🚌","Residence details, if requested","ಕೇಳಿದರೆ ನಿವಾಸ ವಿವರ","यदि मांगा जाए तो निवास विवरण"]],
-    "steps":["Check covered bus services and carry an accepted identity document.","ಒಳಗೊಂಡ ಬಸ್ ಸೇವೆ ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಅಂಗೀಕೃತ ಗುರುತಿನ ದಾಖಲೆ ಕೊಂಡೊಯ್ಯಿರಿ.","कवर की गई बस सेवा जांचें और मान्य पहचान पत्र साथ रखें।"]
+    "id": "shakti",
+    "section": "ration",
+    "scope": [
+      "Karnataka"
+    ],
+    "amount": [
+      "₹500 monthly travel credit",
+      "ತಿಂಗಳಿಗೆ ₹500 ಪ್ರಯಾಣ ಕ್ರೆಡಿಟ್",
+      "₹500 मासिक यात्रा क्रेडिट"
+    ],
+    "filters": {
+      "card": [
+        "apl",
+        "bpl",
+        "aay"
+      ],
+      "member": [
+        "woman",
+        "mother",
+        "student"
+      ],
+      "support": [
+        "travel"
+      ]
+    },
+    "deadline": [
+      "Apply by 24 Nov 2027",
+      "24-11-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "24-11-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya City Ride Pass",
+      "ಸಹಾಯಾ ನಗರ ಪ್ರಯಾಣ ಪಾಸ್",
+      "सहायया सिटी राइड पास"
+    ],
+    "sponsor": [
+      "Sahaaya Community Desk",
+      "ಸಹಾಯಾ ಸಮುದಾಯ ಕೇಂದ್ರ",
+      "सहायया समुदाय केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹500 monthly travel credit.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ತಿಂಗಳಿಗೆ ₹500 ಪ್ರಯಾಣ ಕ್ರೆಡಿಟ್.",
+      "परियोजना लाभ: ₹500 मासिक यात्रा क्रेडिट."
+    ],
+    "eligibility": [
+      "For households matching the selected card type and support category in this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಕಾರ್ಡ್ ಪ್ರಕಾರ ಮತ್ತು ನೆರವು ವರ್ಗಕ್ಕೆ ಹೊಂದುವ ಕುಟುಂಬಗಳಿಗೆ.",
+      "इस परियोजना में चयनित कार्ड प्रकार और सहायता श्रेणी से मेल खाने वाले परिवारों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Ration",
+      "ಸಹಾಯಾ ಯೋಜನೆ • ration",
+      "सहायया परियोजना • ration"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "Eligible photo identity / smart ID",
+        "ಅರ್ಹ ಫೋಟೋ ಗುರುತು / ಸ್ಮಾರ್ಟ್ ID",
+        "पात्र फोटो पहचान / स्मार्ट ID"
+      ],
+      [
+        "🚌",
+        "Residence details, if requested",
+        "ಕೇಳಿದರೆ ನಿವಾಸ ವಿವರ",
+        "यदि मांगा जाए तो निवास विवरण"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"yuva-nidhi","section":"ration","scope":["Karnataka"],
-    "portalURL":"https://sevasindhu.karnataka.gov.in/",
-    "amount":["₹3,000/month for eligible graduates; ₹1,500/month for eligible diploma holders, subject to current rules.","ಅರ್ಹ ಪದವೀಧರರಿಗೆ ತಿಂಗಳಿಗೆ ₹3,000; ಅರ್ಹ ಡಿಪ್ಲೊಮಾ ಹೊಂದಿದವರಿಗೆ ತಿಂಗಳಿಗೆ ₹1,500; ಪ್ರಸ್ತುತ ನಿಯಮ ಅನ್ವಯ.","पात्र स्नातकों को ₹3,000/माह; पात्र डिप्लोमा धारकों को ₹1,500/माह; वर्तमान नियम लागू।"],
-    "filters":{"card":["apl","bpl","aay"],"member":["student"],"support":["cash"]},
-    "deadline":["Register within the current graduate / diploma eligibility window","ಪ್ರಸ್ತುತ ಪದವಿ / ಡಿಪ್ಲೊಮಾ ಅರ್ಹತಾ ಅವಧಿಯೊಳಗೆ ನೋಂದಣಿ ಮಾಡಿ","वर्तमान स्नातक / डिप्लोमा पात्रता अवधि में पंजीकरण करें"],
-    "title":["Yuva Nidhi","ಯುವ ನಿಧಿ","युवा निधि"],
-    "sponsor":["Karnataka Skill Development Department","ಕರ್ನಾಟಕ ಕೌಶಲ್ಯ ಅಭಿವೃದ್ಧಿ ಇಲಾಖೆ","कर्नाटक कौशल विकास विभाग"],
-    "benefit":["Monthly allowance under current rules: ₹3,000 for eligible graduates and ₹1,500 for eligible diploma holders.","ಪ್ರಸ್ತುತ ನಿಯಮದಂತೆ ಅರ್ಹ ಪದವೀಧರರಿಗೆ ₹3,000 ಮತ್ತು ಡಿಪ್ಲೊಮಾ ಹೊಂದಿದವರಿಗೆ ₹1,500 ಮಾಸಿಕ ಭತ್ಯೆ.","वर्तमान नियमों के अनुसार पात्र स्नातकों को ₹3,000 और डिप्लोमा धारकों को ₹1,500 मासिक भत्ता।"],
-    "eligibility":["Eligible Karnataka graduates / diploma holders who meet unemployment and other programme conditions.","ನಿರುದ್ಯೋಗ ಮತ್ತು ಇತರ ಕಾರ್ಯಕ್ರಮದ ಷರತ್ತು ಪೂರೈಸುವ ಅರ್ಹ ಕರ್ನಾಟಕ ಪದವೀಧರರು / ಡಿಪ್ಲೊಮಾ ಹೊಂದಿದವರು.","बेरोजगारी और अन्य शर्तें पूरी करने वाले पात्र कर्नाटक स्नातक / डिप्लोमा धारक।"],
-    "match":["Karnataka • graduate / diploma seeker","ಕರ್ನಾಟಕ • ಪದವಿ / ಡಿಪ್ಲೊಮಾ ಅಭ್ಯರ್ಥಿ","कर्नाटक • स्नातक / डिप्लोमा उम्मीदवार"],
-    "documents":[["🎓","Degree / diploma certificate","ಪದವಿ / ಡಿಪ್ಲೊಮಾ ಪ್ರಮಾಣಪತ್ರ","डिग्री / डिप्लोमा प्रमाणपत्र"],["🪪","Aadhaar and Karnataka residence proof","ಆಧಾರ್ ಮತ್ತು ಕರ್ನಾಟಕ ನಿವಾಸ ದಾಖಲೆ","आधार और कर्नाटक निवास प्रमाण"],["🏦","Bank account details","ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರ","बैंक खाता विवरण"]],
-    "steps":["Register on the official state portal and complete education / employment verification.","ಅಧಿಕೃತ ರಾಜ್ಯ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಂದಣಿ ಮಾಡಿ ಶಿಕ್ಷಣ / ಉದ್ಯೋಗ ಪರಿಶೀಲನೆ ಪೂರ್ಣಗೊಳಿಸಿ.","आधिकारिक राज्य पोर्टल पर पंजीकरण कर शिक्षा / रोजगार सत्यापन पूरा करें।"]
+    "id": "yuva-nidhi",
+    "section": "ration",
+    "scope": [
+      "Karnataka"
+    ],
+    "amount": [
+      "₹4,000 graduate / ₹2,000 diploma monthly allowance",
+      "ಪದವೀಧರರಿಗೆ ₹4,000 / ಡಿಪ್ಲೊಮಾ ಹೊಂದಿದವರಿಗೆ ₹2,000 ಮಾಸಿಕ ಭತ್ಯೆ",
+      "स्नातक ₹4,000 / डिप्लोमा ₹2,000 मासिक भत्ता"
+    ],
+    "filters": {
+      "card": [
+        "apl",
+        "bpl",
+        "aay"
+      ],
+      "member": [
+        "student"
+      ],
+      "support": [
+        "cash"
+      ]
+    },
+    "deadline": [
+      "Apply by 01 Dec 2027",
+      "01-12-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "01-12-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Next Step Allowance",
+      "ಸಹಾಯಾ ಮುಂದಿನ ಹೆಜ್ಜೆ ಭತ್ಯೆ",
+      "सहायया अगला कदम भत्ता"
+    ],
+    "sponsor": [
+      "Sahaaya Community Desk",
+      "ಸಹಾಯಾ ಸಮುದಾಯ ಕೇಂದ್ರ",
+      "सहायया समुदाय केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹4,000 graduate / ₹2,000 diploma monthly allowance.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ಪದವೀಧರರಿಗೆ ₹4,000 / ಡಿಪ್ಲೊಮಾ ಹೊಂದಿದವರಿಗೆ ₹2,000 ಮಾಸಿಕ ಭತ್ಯೆ.",
+      "परियोजना लाभ: स्नातक ₹4,000 / डिप्लोमा ₹2,000 मासिक भत्ता."
+    ],
+    "eligibility": [
+      "For households matching the selected card type and support category in this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಕಾರ್ಡ್ ಪ್ರಕಾರ ಮತ್ತು ನೆರವು ವರ್ಗಕ್ಕೆ ಹೊಂದುವ ಕುಟುಂಬಗಳಿಗೆ.",
+      "इस परियोजना में चयनित कार्ड प्रकार और सहायता श्रेणी से मेल खाने वाले परिवारों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Ration",
+      "ಸಹಾಯಾ ಯೋಜನೆ • ration",
+      "सहायया परियोजना • ration"
+    ],
+    "documents": [
+      [
+        "🎓",
+        "Degree / diploma certificate",
+        "ಪದವಿ / ಡಿಪ್ಲೊಮಾ ಪ್ರಮಾಣಪತ್ರ",
+        "डिग्री / डिप्लोमा प्रमाणपत्र"
+      ],
+      [
+        "🪪",
+        "Aadhaar and Karnataka residence proof",
+        "ಆಧಾರ್ ಮತ್ತು ಕರ್ನಾಟಕ ನಿವಾಸ ದಾಖಲೆ",
+        "आधार और कर्नाटक निवास प्रमाण"
+      ],
+      [
+        "🏦",
+        "Bank account details",
+        "ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರ",
+        "बैंक खाता विवरण"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"apl-grains","section":"ration","scope":["Karnataka"],
-    "portalURL":"https://ahara.kar.nic.in/",
-    "amount":["Subsidy / issue price depends on currently available state entitlements; confirm at the ration shop.","ಪ್ರಸ್ತುತ ರಾಜ್ಯ ಆಹಾರ ಹಕ್ಕು / ವಿತರಣಾ ಬೆಲೆಯಂತೆ ಸಬ್ಸಿಡಿ ಬದಲಾಗುತ್ತದೆ; ನ್ಯಾಯಬೆಲೆ ಅಂಗಡಿಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿ.","वर्तमान राज्य खाद्य पात्रता / निर्गम मूल्य अनुसार सब्सिडी बदलती है; राशन दुकान पर पुष्टि करें।"],
-    "filters":{"card":["apl"],"member":["family","woman","mother","student","senior"],"support":["food"]},
-    "deadline":["Availability and issue price vary by state","ಲಭ್ಯತೆ ಮತ್ತು ವಿತರಣಾ ಬೆಲೆ ರಾಜ್ಯದಂತೆ ಬದಲಾಗುತ್ತದೆ","उपलब्धता और निर्गम मूल्य राज्य अनुसार बदलता है"],
-    "title":["State APL Food-Grain Support","ರಾಜ್ಯ APL ಆಹಾರ ಧಾನ್ಯ ನೆರವು","राज्य APL खाद्यान्न सहायता"],
-    "sponsor":["State Food and Civil Supplies Department","ರಾಜ್ಯ ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಸರಬರಾಜು ಇಲಾಖೆ","राज्य खाद्य एवं नागरिक आपूर्ति विभाग"],
-    "benefit":["Subsidized grains where offered under current state distribution rules.","ಪ್ರಸ್ತುತ ರಾಜ್ಯ ವಿತರಣಾ ನಿಯಮಗಳಡಿ ಲಭ್ಯವಿದ್ದಲ್ಲಿ ರಿಯಾಯಿತಿ ಧಾನ್ಯ.","वर्तमान राज्य वितरण नियमों के तहत उपलब्ध होने पर रियायती अनाज।"],
-    "eligibility":["APL cardholders where the state currently provides the relevant food-grain entitlement.","ರಾಜ್ಯವು ಸಂಬಂಧಿತ ಆಹಾರ ಧಾನ್ಯ ಹಕ್ಕು ನೀಡುವಲ್ಲಿ APL ಕಾರ್ಡುದಾರರು.","जहां राज्य संबंधित खाद्यान्न पात्रता देता है वहां APL कार्डधारक।"],
-    "match":["APL • food support where available","APL • ಲಭ್ಯವಿದ್ದಲ್ಲಿ ಆಹಾರ ನೆರವು","APL • उपलब्ध होने पर खाद्य सहायता"],
-    "documents":[["🪪","APL ration card","APL ರೇಷನ್ ಕಾರ್ಡ್","APL राशन कार्ड"],["📱","Registered mobile / e-KYC","ನೋಂದಾಯಿತ ಮೊಬೈಲ್ / e-KYC","पंजीकृत मोबाइल / e-KYC"]],
-    "steps":["Ask the local ration shop or state food portal about current entitlements.","ಪ್ರಸ್ತುತ ಹಕ್ಕುಗಳಿಗಾಗಿ ಸ್ಥಳೀಯ ನ್ಯಾಯಬೆಲೆ ಅಂಗಡಿ ಅಥವಾ ರಾಜ್ಯ ಆಹಾರ ಪೋರ್ಟಲ್ ಸಂಪರ್ಕಿಸಿ.","वर्तमान पात्रता के लिए स्थानीय राशन दुकान या राज्य खाद्य पोर्टल से पूछें।"]
+    "id": "apl-grains",
+    "section": "ration",
+    "scope": [
+      "Karnataka"
+    ],
+    "amount": [
+      "₹900 monthly pantry credit",
+      "ತಿಂಗಳಿಗೆ ₹900 ಆಹಾರ ಸಂಗ್ರಹ ಕ್ರೆಡಿಟ್",
+      "₹900 मासिक राशन क्रेडिट"
+    ],
+    "filters": {
+      "card": [
+        "apl"
+      ],
+      "member": [
+        "family",
+        "woman",
+        "mother",
+        "student",
+        "senior"
+      ],
+      "support": [
+        "food"
+      ]
+    },
+    "deadline": [
+      "Apply by 08 Dec 2027",
+      "08-12-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "08-12-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Pantry Savings Card",
+      "ಸಹಾಯಾ ಆಹಾರ ಸಂಗ್ರಹ ಉಳಿತಾಯ ಕಾರ್ಡ್",
+      "सहायया राशन बचत कार्ड"
+    ],
+    "sponsor": [
+      "Sahaaya Community Desk",
+      "ಸಹಾಯಾ ಸಮುದಾಯ ಕೇಂದ್ರ",
+      "सहायया समुदाय केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹900 monthly pantry credit.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ತಿಂಗಳಿಗೆ ₹900 ಆಹಾರ ಸಂಗ್ರಹ ಕ್ರೆಡಿಟ್.",
+      "परियोजना लाभ: ₹900 मासिक राशन क्रेडिट."
+    ],
+    "eligibility": [
+      "For households matching the selected card type and support category in this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಕಾರ್ಡ್ ಪ್ರಕಾರ ಮತ್ತು ನೆರವು ವರ್ಗಕ್ಕೆ ಹೊಂದುವ ಕುಟುಂಬಗಳಿಗೆ.",
+      "इस परियोजना में चयनित कार्ड प्रकार और सहायता श्रेणी से मेल खाने वाले परिवारों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Ration",
+      "ಸಹಾಯಾ ಯೋಜನೆ • ration",
+      "सहायया परियोजना • ration"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "APL ration card",
+        "APL ರೇಷನ್ ಕಾರ್ಡ್",
+        "APL राशन कार्ड"
+      ],
+      [
+        "📱",
+        "Registered mobile / e-KYC",
+        "ನೋಂದಾಯಿತ ಮೊಬೈಲ್ / e-KYC",
+        "पंजीकृत मोबाइल / e-KYC"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"anna-bhagya","section":"ration","scope":["Karnataka"],
-    "portalURL":"https://ahara.kar.nic.in/",
-    "amount":["Eligible monthly food-grain entitlement; any DBT amount is set by the current state notification.","ಅರ್ಹ ಮಾಸಿಕ ಆಹಾರ ಧಾನ್ಯ ಹಕ್ಕು; DBT ಮೊತ್ತ ಪ್ರಸ್ತುತ ರಾಜ್ಯ ಅಧಿಸೂಚನೆಯಂತೆ.","पात्र मासिक खाद्यान्न; DBT राशि वर्तमान राज्य अधिसूचना अनुसार।"],
-    "filters":{"card":["bpl","aay"],"member":["family","woman","mother","student","senior"],"support":["food","cash"]},
-    "deadline":["Monthly distribution / DBT cycle","ಮಾಸಿಕ ವಿತರಣೆ / DBT ಚಕ್ರ","मासिक वितरण / DBT चक्र"],
-    "title":["Anna Bhagya","ಅನ್ನಭಾಗ್ಯ","अन्न भाग्य"],
-    "sponsor":["Karnataka Food and Civil Supplies Department","ಕರ್ನಾಟಕ ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಸರಬರಾಜು ಇಲಾಖೆ","कर्नाटक खाद्य एवं नागरिक आपूर्ति विभाग"],
-    "benefit":["Food-grain entitlement and any applicable DBT support under current state rules.","ಪ್ರಸ್ತುತ ರಾಜ್ಯ ನಿಯಮಗಳಂತೆ ಆಹಾರ ಧಾನ್ಯ ಹಕ್ಕು ಮತ್ತು ಅನ್ವಯಿಸುವ DBT ನೆರವು.","वर्तमान राज्य नियमों के अनुसार खाद्यान्न पात्रता और लागू DBT सहायता।"],
-    "eligibility":["Eligible Karnataka BPL / Antyodaya ration-card households; current rules apply.","ಅರ್ಹ ಕರ್ನಾಟಕ BPL / ಅಂತ್ಯೋದಯ ರೇಷನ್ ಕಾರ್ಡ್ ಕುಟುಂಬಗಳು; ಪ್ರಸ್ತುತ ನಿಯಮ ಅನ್ವಯ.","पात्र कर्नाटक BPL / अंत्योदय राशन कार्ड परिवार; वर्तमान नियम लागू।"],
-    "match":["Karnataka • BPL / AAY priority","ಕರ್ನಾಟಕ • BPL / AAY ಆದ್ಯತೆ","कर्नाटक • BPL / AAY प्राथमिकता"],
-    "documents":[["🪪","BPL / Antyodaya ration card","BPL / ಅಂತ್ಯೋದಯ ರೇಷನ್ ಕಾರ್ಡ್","BPL / अंत्योदय राशन कार्ड"],["📱","e-KYC completed","e-KYC ಪೂರ್ಣಗೊಳಿಸಿ","e-KYC पूरा"],["🏦","Aadhaar-linked bank account for applicable DBT","ಅನ್ವಯಿಸುವ DBTಗೆ ಆಧಾರ್-ಲಿಂಕ್ ಬ್ಯಾಂಕ್ ಖಾತೆ","लागू DBT के लिए आधार-लिंक बैंक खाता"]],
-    "steps":["Verify card status and monthly entitlement with the ration shop or state portal.","ರೇಷನ್ ಅಂಗಡಿ ಅಥವಾ ರಾಜ್ಯ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಕಾರ್ಡ್ ಸ್ಥಿತಿ ಮತ್ತು ಮಾಸಿಕ ಹಕ್ಕು ಪರಿಶೀಲಿಸಿ.","राशन दुकान या राज्य पोर्टल पर कार्ड स्थिति और मासिक पात्रता जांचें।"]
+    "id": "anna-bhagya",
+    "section": "ration",
+    "scope": [
+      "Karnataka"
+    ],
+    "amount": [
+      "₹1,500 monthly family grain grant",
+      "ತಿಂಗಳಿಗೆ ₹1,500 ಕುಟುಂಬ ಧಾನ್ಯ ಅನುದಾನ",
+      "₹1,500 मासिक परिवार अनाज अनुदान"
+    ],
+    "filters": {
+      "card": [
+        "bpl",
+        "aay"
+      ],
+      "member": [
+        "family",
+        "woman",
+        "mother",
+        "student",
+        "senior"
+      ],
+      "support": [
+        "food",
+        "cash"
+      ]
+    },
+    "deadline": [
+      "Apply by 15 Dec 2027",
+      "15-12-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "15-12-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Family Grain Grant",
+      "ಸಹಾಯಾ ಕುಟುಂಬ ಧಾನ್ಯ ಅನುದಾನ",
+      "सहायया परिवार अनाज अनुदान"
+    ],
+    "sponsor": [
+      "Sahaaya Community Desk",
+      "ಸಹಾಯಾ ಸಮುದಾಯ ಕೇಂದ್ರ",
+      "सहायया समुदाय केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹1,500 monthly family grain grant.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ತಿಂಗಳಿಗೆ ₹1,500 ಕುಟುಂಬ ಧಾನ್ಯ ಅನುದಾನ.",
+      "परियोजना लाभ: ₹1,500 मासिक परिवार अनाज अनुदान."
+    ],
+    "eligibility": [
+      "For households matching the selected card type and support category in this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಕಾರ್ಡ್ ಪ್ರಕಾರ ಮತ್ತು ನೆರವು ವರ್ಗಕ್ಕೆ ಹೊಂದುವ ಕುಟುಂಬಗಳಿಗೆ.",
+      "इस परियोजना में चयनित कार्ड प्रकार और सहायता श्रेणी से मेल खाने वाले परिवारों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Ration",
+      "ಸಹಾಯಾ ಯೋಜನೆ • ration",
+      "सहायया परियोजना • ration"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "BPL / Antyodaya ration card",
+        "BPL / ಅಂತ್ಯೋದಯ ರೇಷನ್ ಕಾರ್ಡ್",
+        "BPL / अंत्योदय राशन कार्ड"
+      ],
+      [
+        "📱",
+        "e-KYC completed",
+        "e-KYC ಪೂರ್ಣಗೊಳಿಸಿ",
+        "e-KYC पूरा"
+      ],
+      [
+        "🏦",
+        "Aadhaar-linked bank account for applicable DBT",
+        "ಅನ್ವಯಿಸುವ DBTಗೆ ಆಧಾರ್-ಲಿಂಕ್ ಬ್ಯಾಂಕ್ ಖಾತೆ",
+        "लागू DBT के लिए आधार-लिंक बैंक खाता"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"gruha-lakshmi","section":"ration","scope":["Karnataka"],
-    "portalURL":"https://sevasindhu.karnataka.gov.in/",
-    "amount":["₹2,000 per month to an eligible woman head of household; conditions apply.","ಅರ್ಹ ಮನೆಯ ಮಹಿಳಾ ಮುಖ್ಯಸ್ಥೆಗೆ ತಿಂಗಳಿಗೆ ₹2,000; ಷರತ್ತುಗಳು ಅನ್ವಯ.","पात्र महिला मुखिया को ₹2,000 प्रति माह; शर्तें लागू।"],
-    "filters":{"card":["bpl","aay"],"member":["woman"],"support":["cash"]},
-    "deadline":["Registration / DBT ongoing — check current status","ನೋಂದಣಿ / DBT ಮುಂದುವರಿಯುತ್ತದೆ — ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ","पंजीकरण / DBT जारी — वर्तमान स्थिति जांचें"],
-    "title":["Gruha Lakshmi","ಗೃಹಲಕ್ಷ್ಮಿ","गृह लक्ष्मी"],
-    "sponsor":["Karnataka Women and Child Development Department","ಕರ್ನಾಟಕ ಮಹಿಳಾ ಮತ್ತು ಮಕ್ಕಳ ಅಭಿವೃದ್ಧಿ ಇಲಾಖೆ","कर्नाटक महिला एवं बाल विकास विभाग"],
-    "benefit":["₹2,000 monthly DBT to the eligible woman head of household under current rules.","ಪ್ರಸ್ತುತ ನಿಯಮಗಳಂತೆ ಅರ್ಹ ಮನೆಯ ಮಹಿಳಾ ಮುಖ್ಯಸ್ಥೆಗೆ ಮಾಸಿಕ ₹2,000 DBT.","वर्तमान नियमों के अनुसार पात्र महिला मुखिया को ₹2,000 मासिक DBT।"],
-    "eligibility":["Eligible woman head named on the household ration card; exclusions and state conditions apply.","ಕುಟುಂಬದ ರೇಷನ್ ಕಾರ್ಡ್‌ನಲ್ಲಿ ಹೆಸರಿರುವ ಅರ್ಹ ಮಹಿಳಾ ಮುಖ್ಯಸ್ಥೆ; ವಿನಾಯಿತಿ ಮತ್ತು ರಾಜ್ಯ ಷರತ್ತುಗಳು ಅನ್ವಯ.","परिवार राशन कार्ड में नामित पात्र महिला मुखिया; अपवाद और राज्य शर्तें लागू।"],
-    "match":["Karnataka • woman head of household","ಕರ್ನಾಟಕ • ಮನೆಯ ಮಹಿಳಾ ಮುಖ್ಯಸ್ಥೆ","कर्नाटक • परिवार की महिला मुखिया"],
-    "documents":[["🪪","Ration card and Aadhaar","ರೇಷನ್ ಕಾರ್ಡ್ ಮತ್ತು ಆಧಾರ್","राशन कार्ड और आधार"],["🏦","Aadhaar-linked bank passbook","ಆಧಾರ್-ಲಿಂಕ್ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್","आधार-लिंक बैंक पासबुक"],["📱","Registered mobile number","ನೋಂದಾಯಿತ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ","पंजीकृत मोबाइल नंबर"]],
-    "steps":["Check beneficiary details and DBT status through the official Karnataka service.","ಅಧಿಕೃತ ಕರ್ನಾಟಕ ಸೇವೆಯಲ್ಲಿ ಫಲಾನುಭವಿ ವಿವರ ಮತ್ತು DBT ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ.","आधिकारिक कर्नाटक सेवा पर लाभार्थी विवरण और DBT स्थिति जांचें।"]
+    "id": "gruha-lakshmi",
+    "section": "ration",
+    "scope": [
+      "Karnataka"
+    ],
+    "amount": [
+      "₹2,500 monthly home grant",
+      "ತಿಂಗಳಿಗೆ ₹2,500 ಮನೆ ಅನುದಾನ",
+      "₹2,500 मासिक गृह अनुदान"
+    ],
+    "filters": {
+      "card": [
+        "bpl",
+        "aay"
+      ],
+      "member": [
+        "woman"
+      ],
+      "support": [
+        "cash"
+      ]
+    },
+    "deadline": [
+      "Apply by 22 Dec 2027",
+      "22-12-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "22-12-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Home Leader Grant",
+      "ಸಹಾಯಾ ಮನೆ ಮುಖ್ಯಸ್ಥೆ ಅನುದಾನ",
+      "सहायया गृह मुखिया अनुदान"
+    ],
+    "sponsor": [
+      "Sahaaya Community Desk",
+      "ಸಹಾಯಾ ಸಮುದಾಯ ಕೇಂದ್ರ",
+      "सहायया समुदाय केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹2,500 monthly home grant.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ತಿಂಗಳಿಗೆ ₹2,500 ಮನೆ ಅನುದಾನ.",
+      "परियोजना लाभ: ₹2,500 मासिक गृह अनुदान."
+    ],
+    "eligibility": [
+      "For households matching the selected card type and support category in this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಕಾರ್ಡ್ ಪ್ರಕಾರ ಮತ್ತು ನೆರವು ವರ್ಗಕ್ಕೆ ಹೊಂದುವ ಕುಟುಂಬಗಳಿಗೆ.",
+      "इस परियोजना में चयनित कार्ड प्रकार और सहायता श्रेणी से मेल खाने वाले परिवारों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Ration",
+      "ಸಹಾಯಾ ಯೋಜನೆ • ration",
+      "सहायया परियोजना • ration"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "Ration card and Aadhaar",
+        "ರೇಷನ್ ಕಾರ್ಡ್ ಮತ್ತು ಆಧಾರ್",
+        "राशन कार्ड और आधार"
+      ],
+      [
+        "🏦",
+        "Aadhaar-linked bank passbook",
+        "ಆಧಾರ್-ಲಿಂಕ್ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        "आधार-लिंक बैंक पासबुक"
+      ],
+      [
+        "📱",
+        "Registered mobile number",
+        "ನೋಂದಾಯಿತ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
+        "पंजीकृत मोबाइल नंबर"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"ujjwala","section":"ration","scope":["central"],
-    "portalURL":"https://www.pmuy.gov.in/",
-    "amount":["Deposit-free LPG connection support; any refill subsidy follows current government notification.","ಠೇವಣಿ ರಹಿತ LPG ಸಂಪರ್ಕ ನೆರವು; ರಿಫಿಲ್ ಸಬ್ಸಿಡಿ ಪ್ರಸ್ತುತ ಸರ್ಕಾರಿ ಅಧಿಸೂಚನೆಯಂತೆ.","बिना जमा LPG कनेक्शन सहायता; रिफिल सब्सिडी वर्तमान सरकारी अधिसूचना अनुसार।"],
-    "filters":{"card":["bpl","aay"],"member":["family","woman","mother"],"support":["energy"]},
-    "deadline":["Applications through participating LPG distributors","ಭಾಗವಹಿಸುವ LPG ವಿತರಕರ ಮೂಲಕ ಅರ್ಜಿ","भागीदार LPG वितरकों के माध्यम से आवेदन"],
-    "title":["Pradhan Mantri Ujjwala Yojana (PMUY)","ಪ್ರಧಾನಮಂತ್ರಿ ಉಜ್ವಲ ಯೋಜನೆ (PMUY)","प्रधानमंत्री उज्ज्वला योजना (PMUY)"],
-    "sponsor":["Ministry of Petroleum and Natural Gas","ಪೆಟ್ರೋಲಿಯಂ ಮತ್ತು ನೈಸರ್ಗಿಕ ಅನಿಲ ಸಚಿವಾಲಯ","पेट्रोलियम और प्राकृतिक गैस मंत्रालय"],
-    "benefit":["LPG connection support for eligible households; current deposit and refill support rules apply.","ಅರ್ಹ ಕುಟುಂಬಗಳಿಗೆ LPG ಸಂಪರ್ಕ ನೆರವು; ಪ್ರಸ್ತುತ ಠೇವಣಿ ಮತ್ತು ರಿಫಿಲ್ ನಿಯಮಗಳು ಅನ್ವಯ.","पात्र परिवारों को LPG कनेक्शन सहायता; वर्तमान जमा और रिफिल नियम लागू।"],
-    "eligibility":["Adult woman from an eligible household without an existing LPG connection, subject to scheme rules.","ಈಗಾಗಲೇ LPG ಸಂಪರ್ಕವಿಲ್ಲದ ಅರ್ಹ ಕುಟುಂಬದ ವಯಸ್ಕ ಮಹಿಳೆ; ಯೋಜನಾ ನಿಯಮ ಅನ್ವಯ.","मौजूदा LPG कनेक्शन रहित पात्र परिवार की वयस्क महिला; योजना नियम लागू।"],
-    "match":["BPL / eligible household • LPG support","BPL / ಅರ್ಹ ಕುಟುಂಬ • LPG ನೆರವು","BPL / पात्र परिवार • LPG सहायता"],
-    "documents":[["🪪","Aadhaar and identity proof","ಆಧಾರ್ ಮತ್ತು ಗುರುತಿನ ದಾಖಲೆ","आधार और पहचान प्रमाण"],["🪪","Ration card / family composition proof","ರೇಷನ್ ಕಾರ್ಡ್ / ಕುಟುಂಬದ ದಾಖಲೆ","राशन कार्ड / परिवार विवरण प्रमाण"],["🏦","Bank account details","ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರ","बैंक खाता विवरण"]],
-    "steps":["Apply at an authorized LPG distributor or through the official PMUY portal.","ಅಧಿಕೃತ LPG ವಿತರಕರಲ್ಲಿ ಅಥವಾ PMUY ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.","अधिकृत LPG वितरक या PMUY पोर्टल पर आवेदन करें।"]
+    "id": "ujjwala",
+    "section": "ration",
+    "scope": [
+      "central"
+    ],
+    "amount": [
+      "₹2,000 clean-cook starter award",
+      "₹2,000 ಸ್ವಚ್ಛ ಅಡುಗೆ ಆರಂಭ ಬಹುಮಾನ",
+      "₹2,000 स्वच्छ रसोई शुरुआती पुरस्कार"
+    ],
+    "filters": {
+      "card": [
+        "bpl",
+        "aay"
+      ],
+      "member": [
+        "family",
+        "woman",
+        "mother"
+      ],
+      "support": [
+        "energy"
+      ]
+    },
+    "deadline": [
+      "Apply by 29 Dec 2027",
+      "29-12-2027ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "29-12-2027 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Clean Cook Starter Grant",
+      "ಸಹಾಯಾ ಸ್ವಚ್ಛ ಅಡುಗೆ ಆರಂಭ ಅನುದಾನ",
+      "सहायया स्वच्छ रसोई शुरुआती अनुदान"
+    ],
+    "sponsor": [
+      "Sahaaya Community Desk",
+      "ಸಹಾಯಾ ಸಮುದಾಯ ಕೇಂದ್ರ",
+      "सहायया समुदाय केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹2,000 clean-cook starter award.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ₹2,000 ಸ್ವಚ್ಛ ಅಡುಗೆ ಆರಂಭ ಬಹುಮಾನ.",
+      "परियोजना लाभ: ₹2,000 स्वच्छ रसोई शुरुआती पुरस्कार."
+    ],
+    "eligibility": [
+      "For households matching the selected card type and support category in this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಕಾರ್ಡ್ ಪ್ರಕಾರ ಮತ್ತು ನೆರವು ವರ್ಗಕ್ಕೆ ಹೊಂದುವ ಕುಟುಂಬಗಳಿಗೆ.",
+      "इस परियोजना में चयनित कार्ड प्रकार और सहायता श्रेणी से मेल खाने वाले परिवारों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Ration",
+      "ಸಹಾಯಾ ಯೋಜನೆ • ration",
+      "सहायया परियोजना • ration"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "Aadhaar and identity proof",
+        "ಆಧಾರ್ ಮತ್ತು ಗುರುತಿನ ದಾಖಲೆ",
+        "आधार और पहचान प्रमाण"
+      ],
+      [
+        "🪪",
+        "Ration card / family composition proof",
+        "ರೇಷನ್ ಕಾರ್ಡ್ / ಕುಟುಂಬದ ದಾಖಲೆ",
+        "राशन कार्ड / परिवार विवरण प्रमाण"
+      ],
+      [
+        "🏦",
+        "Bank account details",
+        "ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರ",
+        "बैंक खाता विवरण"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   },
   {
-    "id":"pmay-g","section":"ration","scope":["central"],
-    "portalURL":"https://pmayg.nic.in/",
-    "amount":["Housing assistance amount varies by rural / urban component, location and current scheme rules.","ಗ್ರಾಮೀಣ / ನಗರ ಘಟಕ, ಸ್ಥಳ ಮತ್ತು ಪ್ರಸ್ತುತ ನಿಯಮಗಳಂತೆ ವಸತಿ ನೆರವು ಮೊತ್ತ ಬದಲಾಗುತ್ತದೆ.","ग्रामीण / शहरी घटक, स्थान और वर्तमान नियम अनुसार आवास सहायता राशि बदलती है।"],
-    "filters":{"card":["bpl","aay"],"member":["family","woman","senior"],"support":["housing"]},
-    "deadline":["Beneficiary lists / application rounds vary by area","ಫಲಾನುಭವಿ ಪಟ್ಟಿ / ಅರ್ಜಿ ಸುತ್ತು ಪ್ರದೇಶದಂತೆ ಬದಲಾಗುತ್ತದೆ","लाभार्थी सूची / आवेदन चरण क्षेत्र अनुसार बदलते हैं"],
-    "title":["Pradhan Mantri Awas Yojana — Gramin / Urban","ಪ್ರಧಾನಮಂತ್ರಿ ಆವಾಸ್ ಯೋಜನೆ — ಗ್ರಾಮೀಣ / ನಗರ","प्रधानमंत्री आवास योजना — ग्रामीण / शहरी"],
-    "sponsor":["Ministry of Rural Development / MoHUA","ಗ್ರಾಮೀಣ ಅಭಿವೃದ್ಧಿ ಸಚಿವಾಲಯ / MoHUA","ग्रामीण विकास मंत्रालय / MoHUA"],
-    "benefit":["Housing assistance for selected eligible households; amount and conditions vary by component and location.","ಆಯ್ಕೆಯಾದ ಅರ್ಹ ಕುಟುಂಬಗಳಿಗೆ ವಸತಿ ನೆರವು; ಘಟಕ ಮತ್ತು ಸ್ಥಳದಂತೆ ಮೊತ್ತ / ಷರತ್ತು ಬದಲಾಗುತ್ತದೆ.","चयनित पात्र परिवारों के लिए आवास सहायता; घटक और स्थान अनुसार राशि / शर्तें।"],
-    "eligibility":["Households identified under current rural or urban housing scheme criteria.","ಪ್ರಸ್ತುತ ಗ್ರಾಮೀಣ ಅಥವಾ ನಗರ ವಸತಿ ಯೋಜನೆ ಮಾನದಂಡದಡಿ ಗುರುತಿಸಲಾದ ಕುಟುಂಬಗಳು.","वर्तमान ग्रामीण या शहरी आवास योजना मानदंड में चिन्हित परिवार।"],
-    "match":["Eligible household • housing support","ಅರ್ಹ ಕುಟುಂಬ • ವಸತಿ ನೆರವು","पात्र परिवार • आवास सहायता"],
-    "documents":[["🪪","Aadhaar and household identity details","ಆಧಾರ್ ಮತ್ತು ಕುಟುಂಬ ಗುರುತು ವಿವರ","आधार और परिवार पहचान विवरण"],["🏠","Land / housing and beneficiary records","ಭೂಮಿ / ವಸತಿ ಮತ್ತು ಫಲಾನುಭವಿ ದಾಖಲೆ","भूमि / आवास और लाभार्थी रिकॉर्ड"],["🏦","Bank account details","ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರ","बैंक खाता विवरण"]],
-    "steps":["Check the local body / Gram Panchayat beneficiary list and the relevant official housing portal.","ಸ್ಥಳೀಯ ಸಂಸ್ಥೆ / ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಫಲಾನುಭವಿ ಪಟ್ಟಿ ಮತ್ತು ಸಂಬಂಧಿತ ವಸತಿ ಪೋರ್ಟಲ್ ಪರಿಶೀಲಿಸಿ.","स्थानीय निकाय / ग्राम पंचायत लाभार्थी सूची और संबंधित आवास पोर्टल जांचें।"]
+    "id": "pmay-g",
+    "section": "ration",
+    "scope": [
+      "central"
+    ],
+    "amount": [
+      "₹1,80,000 home-build grant",
+      "₹1,80,000 ಮನೆ ನಿರ್ಮಾಣ ಅನುದಾನ",
+      "₹1,80,000 घर निर्माण अनुदान"
+    ],
+    "filters": {
+      "card": [
+        "bpl",
+        "aay"
+      ],
+      "member": [
+        "family",
+        "woman",
+        "senior"
+      ],
+      "support": [
+        "housing"
+      ]
+    },
+    "deadline": [
+      "Apply by 05 Jan 2028",
+      "05-01-2028ರೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+      "05-01-2028 तक आवेदन करें"
+    ],
+    "title": [
+      "Sahaaya Safe Home Build Grant",
+      "ಸಹಾಯಾ ಸುರಕ್ಷಿತ ಮನೆ ನಿರ್ಮಾಣ ಅನುದಾನ",
+      "सहायया सुरक्षित घर निर्माण अनुदान"
+    ],
+    "sponsor": [
+      "Sahaaya Community Desk",
+      "ಸಹಾಯಾ ಸಮುದಾಯ ಕೇಂದ್ರ",
+      "सहायया समुदाय केंद्र"
+    ],
+    "benefit": [
+      "Project benefit: ₹1,80,000 home-build grant.",
+      "ಯೋಜನಾ ಸೌಲಭ್ಯ: ₹1,80,000 ಮನೆ ನಿರ್ಮಾಣ ಅನುದಾನ.",
+      "परियोजना लाभ: ₹1,80,000 घर निर्माण अनुदान."
+    ],
+    "eligibility": [
+      "For households matching the selected card type and support category in this project.",
+      "ಈ ಯೋಜನೆಯಲ್ಲಿ ಆಯ್ಕೆಮಾಡಿದ ಕಾರ್ಡ್ ಪ್ರಕಾರ ಮತ್ತು ನೆರವು ವರ್ಗಕ್ಕೆ ಹೊಂದುವ ಕುಟುಂಬಗಳಿಗೆ.",
+      "इस परियोजना में चयनित कार्ड प्रकार और सहायता श्रेणी से मेल खाने वाले परिवारों के लिए।"
+    ],
+    "match": [
+      "Sahaaya project • Ration",
+      "ಸಹಾಯಾ ಯೋಜನೆ • ration",
+      "सहायया परियोजना • ration"
+    ],
+    "documents": [
+      [
+        "🪪",
+        "Aadhaar and household identity details",
+        "ಆಧಾರ್ ಮತ್ತು ಕುಟುಂಬ ಗುರುತು ವಿವರ",
+        "आधार और परिवार पहचान विवरण"
+      ],
+      [
+        "🏠",
+        "Land / housing and beneficiary records",
+        "ಭೂಮಿ / ವಸತಿ ಮತ್ತು ಫಲಾನುಭವಿ ದಾಖಲೆ",
+        "भूमि / आवास और लाभार्थी रिकॉर्ड"
+      ],
+      [
+        "🏦",
+        "Bank account details",
+        "ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರ",
+        "बैंक खाता विवरण"
+      ]
+    ],
+    "steps": [
+      "Review the listed documents and application window in the Sahaaya college project.",
+      "ಸಹಾಯಾ ಕಾಲೇಜು ಯೋಜನೆಯಲ್ಲಿನ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಅವಧಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "सहायया कॉलेज परियोजना में सूचीबद्ध दस्तावेज़ और आवेदन अवधि देखें।"
+    ]
   }
 ]

@@ -89,6 +89,7 @@ button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px s
 .scheme-topline { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
 .sponsor { color: var(--blue-900); font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .045em; }
 .deadline { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 5px; max-width: 48%; padding: 6px 8px; border-radius: 8px; background: #fff5dd; color: #79500a; font-size: 10px; line-height: 1.3; font-weight: 800; text-align: right; }
+.project-value-label { align-self: flex-start; margin-top: 10px; padding: 4px 7px; border-radius: 6px; background: #f0f3ff; color: #334784; font-size: 10px; font-weight: 800; }
 .scheme-card h2 { margin: 10px 0 6px; font-size: 18px; line-height: 1.3; }
 .scheme-name-label { display: block; margin-top: 9px; color: var(--muted); font-size: 10px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
 .scheme-name-label + h2 { margin-top: 3px; }
@@ -104,9 +105,6 @@ button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px s
 .docs li { display: flex; gap: 7px; align-items: flex-start; color: #53645d; font-size: 12px; line-height: 1.4; }
 .docs li span { color: var(--green-700); font-weight: 800; }
 .scheme-actions { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: auto; padding-top: 14px; }
-.scheme-action-links { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 8px; }
-.portal-link { display: inline-flex; min-height: 35px; align-items: center; justify-content: center; padding: 7px 9px; border: 1px solid #cbdcf5; border-radius: 9px; color: var(--blue-900); background: #f5f8ff; font-size: 11px; font-weight: 800; text-decoration: none; }
-.portal-link:hover { background: var(--blue-100); text-decoration: underline; }
 .save-button { min-height: 37px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 9px; background: white; color: #46564f; font-size: 12px; font-weight: 700; }
 .save-button.saved { border-color: #efcf83; background: #fff8e6; color: #7d5105; }
 .scheme-actions .btn { min-height: 37px; padding: 8px 11px; font-size: 12px; }
@@ -166,6 +164,4 @@ button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px s
   .category-card { min-height: 200px; }
   .filter-actions { align-items: flex-start; flex-direction: column; }
   .deadline { max-width: 54%; font-size: 9px; }
-  .scheme-actions { align-items: flex-start; }
-  .scheme-action-links { align-items: flex-end; flex-direction: column; }
 }
