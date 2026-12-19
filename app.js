@@ -167,6 +167,7 @@ function matchTag(scheme) {
 function renderSchemeCard(scheme) {
   const isSaved = savedIds.includes(scheme.id);
   const coverage = scheme.coverage ? `<div class="coverage-pill">${escapeHTML(translated(scheme.coverage))}</div>` : "";
+  const portalURL = /^https:\/\/[a-z0-9.-]+(?:\/[^\s]*)?$/i.test(scheme.portalURL || "") ? scheme.portalURL : "";
   const docs = scheme.documents.map(([icon, en, kn, hi]) =>
     `<li><span aria-hidden="true">${icon}</span>${escapeHTML({ en, kn, hi }[lang])}</li>`
   ).join("");
@@ -175,7 +176,6 @@ function renderSchemeCard(scheme) {
       <span class="sponsor">${escapeHTML(translated(scheme.sponsor))}</span>
       <span class="deadline"><span aria-hidden="true">◷</span><span>${escapeHTML(t("deadlineLabel"))}: ${escapeHTML(translated(scheme.deadline))}</span></span>
     </div>
-    <span class="project-value-label">${escapeHTML(t("projectValues"))}</span>
     <span class="scheme-name-label">${escapeHTML(t("schemeName"))}</span>
     <h2>${escapeHTML(translated(scheme.title))}</h2>
     ${coverage}
@@ -186,7 +186,10 @@ function renderSchemeCard(scheme) {
     <div class="docs"><h3 class="docs-heading">${escapeHTML(t("documents"))}</h3><ul>${docs}</ul></div>
     <div class="scheme-actions">
       <button type="button" class="save-button ${isSaved ? "saved" : ""}" data-save="${escapeHTML(scheme.id)}" aria-pressed="${isSaved}">${isSaved ? "★ " + escapeHTML(t("saved")) : "☆ " + escapeHTML(t("save"))}</button>
-      <button type="button" class="btn btn-blue" data-details="${escapeHTML(scheme.id)}">${escapeHTML(t("howApply"))} →</button>
+      <div class="scheme-action-links">
+        ${portalURL ? `<a class="portal-link" href="${escapeHTML(portalURL)}" target="_blank" rel="noopener noreferrer">${escapeHTML(t("openPortal"))} ↗</a>` : ""}
+        <button type="button" class="btn btn-blue" data-details="${escapeHTML(scheme.id)}">${escapeHTML(t("howApply"))} →</button>
+      </div>
     </div>
   </article>`;
 }
@@ -245,6 +248,7 @@ function render() {
 function populateModal(id) {
   const scheme = schemes.find((item) => item.id === id);
   if (!scheme) return;
+  const portalURL = /^https:\/\/[a-z0-9.-]+(?:\/[^\s]*)?$/i.test(scheme.portalURL || "") ? scheme.portalURL : "";
   const docs = scheme.documents.map(([, en, kn, hi]) => `<li>${escapeHTML({ en, kn, hi }[lang])}</li>`).join("");
   $("#modal-content").innerHTML = `
     <span class="sponsor">${escapeHTML(translated(scheme.sponsor))}</span>
@@ -257,6 +261,7 @@ function populateModal(id) {
     <h3>${escapeHTML(t("eligibility"))}</h3><p>${escapeHTML(translated(scheme.eligibility))}</p>
     <h3>${escapeHTML(t("documents"))}</h3><ul>${docs}</ul>
     <h3>${escapeHTML(t("steps"))}</h3><p>${escapeHTML(translated(scheme.steps))}</p>
+    ${portalURL ? `<h3>${escapeHTML(t("officialPortal"))}</h3><p><a class="portal-link" href="${escapeHTML(portalURL)}" target="_blank" rel="noopener noreferrer">${escapeHTML(t("openPortal"))} ↗</a></p>` : ""}
     <div class="official-note">${escapeHTML(t("officialDisclaimer"))}</div>`;
 }
 
