@@ -11,12 +11,7 @@
         "degree"
       ],
       "category": [
-        "general",
-        "obc",
-        "sc",
-        "st",
-        "minority",
-        "women"
+        "general"
       ],
       "income": [
         "below1",
@@ -105,12 +100,7 @@
         "pu"
       ],
       "category": [
-        "general",
-        "obc",
-        "sc",
-        "st",
-        "minority",
-        "women"
+        "general"
       ],
       "income": [
         "below1",
