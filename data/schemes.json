@@ -14,8 +14,6 @@
         "general"
       ],
       "income": [
-        "below1",
-        "below2_5",
         "below5"
       ]
     },
@@ -103,9 +101,7 @@
         "general"
       ],
       "income": [
-        "below1",
-        "below2_5",
-        "below5"
+        "below2_5"
       ]
     },
     "deadline": [
@@ -193,7 +189,6 @@
         "obc"
       ],
       "income": [
-        "below1",
         "below2_5"
       ]
     },
@@ -282,7 +277,6 @@
         "sc"
       ],
       "income": [
-        "below1",
         "below2_5"
       ]
     },
@@ -371,8 +365,7 @@
         "st"
       ],
       "income": [
-        "below1",
-        "below2_5"
+        "below5"
       ]
     },
     "deadline": [
@@ -460,8 +453,7 @@
         "minority"
       ],
       "income": [
-        "below1",
-        "below2_5"
+        "below5"
       ]
     },
     "deadline": [
@@ -548,9 +540,6 @@
         "women"
       ],
       "income": [
-        "below1",
-        "below2_5",
-        "below5",
         "between5_8"
       ]
     },

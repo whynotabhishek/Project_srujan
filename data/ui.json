@@ -201,11 +201,6 @@
           "key": "income",
           "label": "filterIncome",
           "options": {
-            "below1": [
-              "Below ₹1 lakh",
-              "₹1 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ",
-              "₹1 लाख से कम"
-            ],
             "below2_5": [
               "Below ₹2.5 lakh",
               "₹2.5 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ",
