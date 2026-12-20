@@ -1,0 +1,2633 @@
+{
+  "labels": {
+    "brand": [
+      "VidyaSahaaya",
+      "ವಿದ್ಯಾಸಹಾಯ",
+      "विद्यासहाय"
+    ],
+    "navHome": [
+      "Home",
+      "ಮುಖಪುಟ",
+      "होम"
+    ],
+    "navScholarships": [
+      "Scholarships",
+      "ವಿದ್ಯಾರ್ಥಿವೇತನ",
+      "छात्रवृत्तियां"
+    ],
+    "navWelfare": [
+      "Government Schemes",
+      "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+      "सरकारी योजनाएं"
+    ],
+    "navSaved": [
+      "Saved",
+      "ಉಳಿಸಿದವು",
+      "सेव किए"
+    ],
+    "language": [
+      "Language",
+      "ಭಾಷೆ",
+      "भाषा"
+    ],
+    "heroKicker": [
+      "STUDENT OPPORTUNITY FINDER",
+      "ವಿದ್ಯಾರ್ಥಿ ಅವಕಾಶಗಳ ಹುಡುಕಾಟ",
+      "छात्र अवसर खोजक"
+    ],
+    "heroTitle": [
+      "Find support for your next step.",
+      "ನಿಮ್ಮ ಮುಂದಿನ ಹೆಜ್ಜೆಗೆ ನೆರವು ಕಂಡುಕೊಳ್ಳಿ.",
+      "अपने अगले कदम के लिए सहायता खोजें।"
+    ],
+    "heroBody": [
+      "Explore scholarships and student welfare programmes matched to your education, interests and circumstances.",
+      "ನಿಮ್ಮ ಶಿಕ್ಷಣ, ಆಸಕ್ತಿ ಮತ್ತು ಪರಿಸ್ಥಿತಿಗೆ ಹೊಂದುವ ವಿದ್ಯಾರ್ಥಿವೇತನ ಹಾಗೂ ವಿದ್ಯಾರ್ಥಿ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಿ.",
+      "अपनी शिक्षा, रुचियों और परिस्थितियों के अनुसार छात्रवृत्तियां और छात्र कल्याण योजनाएं खोजें।"
+    ],
+    "profileHeading": [
+      "Enter your basic profile",
+      "ನಿಮ್ಮ ಮೂಲ ವಿವರಗಳನ್ನು ನಮೂದಿಸಿ",
+      "अपनी मूल जानकारी भरें"
+    ],
+    "name": [
+      "Student name (optional)",
+      "ವಿದ್ಯಾರ್ಥಿಯ ಹೆಸರು (ಐಚ್ಛಿಕ)",
+      "विद्यार्थी का नाम (वैकल्पिक)"
+    ],
+    "namePlaceholder": [
+      "Your name",
+      "ನಿಮ್ಮ ಹೆಸರು",
+      "आपका नाम"
+    ],
+    "state": [
+      "State / UT",
+      "ರಾಜ್ಯ / ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶ",
+      "राज्य / केंद्र शासित प्रदेश"
+    ],
+    "education": [
+      "Current education level",
+      "ಪ್ರಸ್ತುತ ಶಿಕ್ಷಣ ಮಟ್ಟ",
+      "वर्तमान शिक्षा स्तर"
+    ],
+    "income": [
+      "Annual family income",
+      "ವಾರ್ಷಿಕ ಕುಟುಂಬ ಆದಾಯ",
+      "वार्षिक पारिवारिक आय"
+    ],
+    "category": [
+      "Category",
+      "ವರ್ಗ",
+      "श्रेणी"
+    ],
+    "saveProfile": [
+      "Save profile",
+      "ವಿವರ ಉಳಿಸಿ",
+      "प्रोफ़ाइल सहेजें"
+    ],
+    "homeWelcome": [
+      "Welcome back",
+      "ಮತ್ತೆ ಸ್ವಾಗತ",
+      "वापस स्वागत है"
+    ],
+    "portalsHeading": [
+      "Choose where to start",
+      "ಎಲ್ಲಿ ಪ್ರಾರಂಭಿಸಬೇಕೆಂದು ಆಯ್ಕೆಮಾಡಿ",
+      "शुरू करने के लिए चुनें"
+    ],
+    "scholarPortalTitle": [
+      "Scholarships",
+      "ವಿದ್ಯಾರ್ಥಿವೇತನ",
+      "छात्रवृत्तियां"
+    ],
+    "scholarPortalBody": [
+      "Grants, stipends and fee support that do not need to be repaid.",
+      "ಮರುಪಾವತಿ ಅಗತ್ಯವಿಲ್ಲದ ಅನುದಾನ, ವಿದ್ಯಾರ್ಥಿವೇತನ ಮತ್ತು ಶುಲ್ಕ ನೆರವು.",
+      "ऐसे अनुदान, वजीफे और शुल्क सहायता जिन्हें लौटाना नहीं होता।"
+    ],
+    "welfarePortalTitle": [
+      "Government welfare schemes",
+      "ಸರ್ಕಾರಿ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳು",
+      "सरकारी कल्याण योजनाएं"
+    ],
+    "welfarePortalBody": [
+      "Explore education loans, coaching, hostels, skilling and school support.",
+      "ಶಿಕ್ಷಣ ಸಾಲ, ತರಬೇತಿ, ವಸತಿ, ಕೌಶಲ್ಯ ಮತ್ತು ಶಾಲಾ ನೆರವುಗಳನ್ನು ಅನ್ವೇಷಿಸಿ.",
+      "शिक्षा ऋण, कोचिंग, छात्रावास, कौशल और स्कूल सहायता देखें।"
+    ],
+    "checkerScholarTitle": [
+      "Scholarship eligibility checker",
+      "ವಿದ್ಯಾರ್ಥಿವೇತನ ಅರ್ಹತಾ ಪರಿಶೀಲಕ",
+      "छात्रवृत्ति पात्रता जांचक"
+    ],
+    "checkerScholarIntro": [
+      "Filter real scholarship programmes by your study level, stream and profile. Always confirm current rules with the provider.",
+      "ನಿಮ್ಮ ಅಧ್ಯಯನ ಮಟ್ಟ, ವಿಷಯ ಮತ್ತು ವಿವರಗಳ ಆಧಾರದ ಮೇಲೆ ವಿದ್ಯಾರ್ಥಿವೇತನಗಳನ್ನು ವಿಂಗಡಿಸಿ. ಪ್ರಸ್ತುತ ನಿಯಮಗಳನ್ನು ಪೂರೈಕೆದಾರರೊಂದಿಗೆ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+      "अपनी पढ़ाई के स्तर, विषय और जानकारी के आधार पर छात्रवृत्तियां छांटें। वर्तमान नियम संबंधित संस्था से अवश्य जांचें।"
+    ],
+    "checkerWelfareTitle": [
+      "Student government schemes",
+      "ವಿದ್ಯಾರ್ಥಿ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+      "छात्र सरकारी योजनाएं"
+    ],
+    "checkerWelfareIntro": [
+      "Compare education finance and non-cash support. Scheme availability and conditions vary by year and location.",
+      "ಶಿಕ್ಷಣ ಹಣಕಾಸು ಮತ್ತು ಹಣವಲ್ಲದ ನೆರವನ್ನು ಹೋಲಿಸಿ. ಲಭ್ಯತೆ ಮತ್ತು ಷರತ್ತುಗಳು ವರ್ಷ ಹಾಗೂ ಸ್ಥಳದಂತೆ ಬದಲಾಗುತ್ತವೆ.",
+      "शिक्षा वित्त और गैर-नकद सहायता की तुलना करें। उपलब्धता और शर्तें वर्ष तथा स्थान के अनुसार बदलती हैं।"
+    ],
+    "filterHeading": [
+      "Your filters",
+      "ನಿಮ್ಮ ಫಿಲ್ಟರ್‌ಗಳು",
+      "आपके फ़िल्टर"
+    ],
+    "course": [
+      "Course / stream",
+      "ಕೋರ್ಸ್ / ವಿಷಯ",
+      "कोर्स / विषय"
+    ],
+    "gender": [
+      "Gender",
+      "ಲಿಂಗ",
+      "लिंग"
+    ],
+    "marks": [
+      "Previous exam percentage",
+      "ಹಿಂದಿನ ಪರೀಕ್ಷೆಯ ಶೇಕಡಾವಾರು",
+      "पिछली परीक्षा का प्रतिशत"
+    ],
+    "special": [
+      "Special circumstances",
+      "ವಿಶೇಷ ಪರಿಸ್ಥಿತಿಗಳು",
+      "विशेष परिस्थितियां"
+    ],
+    "disability": [
+      "Disability benchmark (40%+)",
+      "ಅಂಗವೈಕಲ್ಯ ಪ್ರಮಾಣ (40%+)",
+      "दिव्यांगता (40%+)"
+    ],
+    "orphan": [
+      "Orphan / single-parent household",
+      "ಅನಾಥ / ಏಕ ಪೋಷಕ ಕುಟುಂಬ",
+      "अनाथ / एकल-अभिभावक परिवार"
+    ],
+    "serviceWard": [
+      "Ward of armed forces / ex-servicemen",
+      "ಸಶಸ್ತ್ರ ಪಡೆ / ಮಾಜಿ ಸೈನಿಕರ ಅವಲಂಬಿತ",
+      "सशस्त्र बल / पूर्व सैनिक के आश्रित"
+    ],
+    "domicile": [
+      "State of domicile",
+      "ವಾಸಸ್ಥಳದ ರಾಜ್ಯ",
+      "निवास का राज्य"
+    ],
+    "reset": [
+      "Reset filters",
+      "ಫಿಲ್ಟರ್ ಮರುಹೊಂದಿಸಿ",
+      "फ़िल्टर रीसेट करें"
+    ],
+    "showing": [
+      "Showing",
+      "ತೋರಿಸಲಾಗುತ್ತಿದೆ",
+      "दिखाए जा रहे हैं"
+    ],
+    "matchesScholar": [
+      "matched scholarships",
+      "ಹೊಂದುವ ವಿದ್ಯಾರ್ಥಿವೇತನಗಳು",
+      "मिलती छात्रवृत्तियां"
+    ],
+    "matchesWelfare": [
+      "matched schemes",
+      "ಹೊಂದುವ ಯೋಜನೆಗಳು",
+      "मिलती योजनाएं"
+    ],
+    "eligible": [
+      "Eligible match",
+      "ಅರ್ಹತೆಗೆ ಹೊಂದಿಕೆ",
+      "पात्रता मेल"
+    ],
+    "almost": [
+      "Almost eligible",
+      "ಬಹುತೇಕ ಅರ್ಹ",
+      "लगभग पात्र"
+    ],
+    "provider": [
+      "Issuing authority",
+      "ನೀಡುವ ಪ್ರಾಧಿಕಾರ",
+      "जारीकर्ता प्राधिकरण"
+    ],
+    "benefit": [
+      "Award / benefit",
+      "ಪ್ರಶಸ್ತಿ / ನೆರವು",
+      "पुरस्कार / लाभ"
+    ],
+    "deadline": [
+      "Application window",
+      "ಅರ್ಜಿ ಅವಧಿ",
+      "आवेदन अवधि"
+    ],
+    "viewDetails": [
+      "View details & documents",
+      "ವಿವರಗಳು ಮತ್ತು ದಾಖಲೆಗಳು",
+      "विवरण और दस्तावेज़ देखें"
+    ],
+    "officialLink": [
+      "Official portal",
+      "ಅಧಿಕೃತ ಪೋರ್ಟಲ್",
+      "आधिकारिक पोर्टल"
+    ],
+    "bookmark": [
+      "Save",
+      "ಉಳಿಸಿ",
+      "सहेजें"
+    ],
+    "bookmarked": [
+      "Saved",
+      "ಉಳಿಸಲಾಗಿದೆ",
+      "सहेजा गया"
+    ],
+    "emptyTitle": [
+      "No close matches yet",
+      "ಸದ್ಯಕ್ಕೆ ಹೊಂದಿಕೆಗಳಿಲ್ಲ",
+      "अभी कोई नज़दीकी मेल नहीं"
+    ],
+    "emptyBody": [
+      "Try a broader course, income or category filter. You can also clear filters to see all programmes.",
+      "ವಿಷಯ, ಆದಾಯ ಅಥವಾ ವರ್ಗದ ಫಿಲ್ಟರ್ ಸಡಿಲಿಸಿ. ಎಲ್ಲಾ ಯೋಜನೆಗಳನ್ನು ನೋಡಲು ಫಿಲ್ಟರ್ ತೆರವುಗೊಳಿಸಿ.",
+      "कोर्स, आय या श्रेणी फ़िल्टर को व्यापक करें। सभी योजनाएं देखने के लिए फ़िल्टर हटाएं।"
+    ],
+    "allCategories": [
+      "All Schemes",
+      "ಎಲ್ಲಾ ಯೋಜನೆಗಳು",
+      "सभी योजनाएं"
+    ],
+    "loans": [
+      "Loans & Subsidies",
+      "ಸಾಲ ಮತ್ತು ಸಹಾಯಧನ",
+      "ऋण और सब्सिडी"
+    ],
+    "coaching": [
+      "Free Coaching",
+      "ಉಚಿತ ತರಬೇತಿ",
+      "निःशुल्क कोचिंग"
+    ],
+    "hostels": [
+      "Hostels",
+      "ವಿದ್ಯಾರ್ಥಿನಿಲಯಗಳು",
+      "छात्रावास"
+    ],
+    "internships": [
+      "Internships & Skilling",
+      "ಇಂಟರ್ನ್‌ಶಿಪ್ ಮತ್ತು ಕೌಶಲ್ಯ",
+      "इंटर्नशिप और कौशल"
+    ],
+    "schoolWelfare": [
+      "School Welfare",
+      "ಶಾಲಾ ಕಲ್ಯಾಣ",
+      "स्कूल कल्याण"
+    ],
+    "schemeType": [
+      "Scheme type",
+      "ಯೋಜನೆಯ ಪ್ರಕಾರ",
+      "योजना का प्रकार"
+    ],
+    "stage": [
+      "Student stage",
+      "ವಿದ್ಯಾರ್ಥಿ ಹಂತ",
+      "छात्र स्तर"
+    ],
+    "ration": [
+      "Ration card",
+      "ಪಡಿತರ ಚೀಟಿ",
+      "राशन कार्ड"
+    ],
+    "away": [
+      "Studying away from home?",
+      "ಮನೆಯಿಂದ ದೂರ ಓದುತ್ತಿದ್ದೀರಾ?",
+      "घर से दूर पढ़ते हैं?"
+    ],
+    "exam": [
+      "Coaching / exam interest",
+      "ತರಬೇತಿ / ಪರೀಕ್ಷೆ ಆಸಕ್ತಿ",
+      "कोचिंग / परीक्षा रुचि"
+    ],
+    "compare": [
+      "Compare",
+      "ಹೋಲಿಸಿ",
+      "तुलना करें"
+    ],
+    "compareDrawer": [
+      "Compare schemes",
+      "ಯೋಜನೆಗಳನ್ನು ಹೋಲಿಸಿ",
+      "योजनाओं की तुलना करें"
+    ],
+    "compareHint": [
+      "Choose up to three schemes to compare side by side.",
+      "ಪಕ್ಕಪಕ್ಕದಲ್ಲಿ ಹೋಲಿಸಲು ಗರಿಷ್ಠ ಮೂರು ಯೋಜನೆಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+      "साथ-साथ तुलना के लिए अधिकतम तीन योजनाएं चुनें।"
+    ],
+    "remove": [
+      "Remove",
+      "ತೆಗೆದುಹಾಕಿ",
+      "हटाएं"
+    ],
+    "savedTitle": [
+      "Your shortlist",
+      "ನಿಮ್ಮ ಆಯ್ಕೆಪಟ್ಟಿ",
+      "आपकी शॉर्टलिस्ट"
+    ],
+    "savedHint": [
+      "Saved scholarships and schemes stay on this device.",
+      "ಉಳಿಸಿದ ವಿದ್ಯಾರ್ಥಿವೇತನ ಮತ್ತು ಯೋಜನೆಗಳು ಈ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತವೆ.",
+      "सहेजी गई छात्रवृत्तियां और योजनाएं इसी डिवाइस पर रहेंगी।"
+    ],
+    "noSaved": [
+      "Nothing saved yet",
+      "ಇನ್ನೂ ಏನೂ ಉಳಿಸಿಲ್ಲ",
+      "अभी कुछ भी नहीं सहेजा"
+    ],
+    "print": [
+      "Print / save eligible list",
+      "ಅರ್ಹತಾ ಪಟ್ಟಿಯನ್ನು ಮುದ್ರಿಸಿ / ಉಳಿಸಿ",
+      "पात्र सूची प्रिंट / सेव करें"
+    ],
+    "documents": [
+      "Documents to prepare",
+      "ಸಿದ್ಧಪಡಿಸಬೇಕಾದ ದಾಖಲೆಗಳು",
+      "तैयार रखने योग्य दस्तावेज़"
+    ],
+    "steps": [
+      "How to apply",
+      "ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ",
+      "आवेदन कैसे करें"
+    ],
+    "categoryTags": [
+      "Category tags",
+      "ವರ್ಗ ಟ್ಯಾಗ್‌ಗಳು",
+      "श्रेणी टैग"
+    ],
+    "benefitType": [
+      "Support type",
+      "ನೆರವು ಪ್ರಕಾರ",
+      "सहायता प्रकार"
+    ],
+    "matchedChecklist": [
+      "Profile match",
+      "ವಿವರ ಹೊಂದಿಕೆ",
+      "प्रोफ़ाइल मेल"
+    ],
+    "compareAdd": [
+      "Add to comparison",
+      "ಹೋಲಿಕೆಗೆ ಸೇರಿಸಿ",
+      "तुलना में जोड़ें"
+    ],
+    "comparisonFull": [
+      "Comparison holds up to three schemes.",
+      "ಹೋಲಿಕೆಯಲ್ಲಿ ಗರಿಷ್ಠ ಮೂರು ಯೋಜನೆಗಳು.",
+      "तुलना में अधिकतम तीन योजनाएं हो सकती हैं।"
+    ],
+    "home": [
+      "Home",
+      "ಮುಖಪುಟ",
+      "होम"
+    ],
+    "select": [
+      "Select",
+      "ಆಯ್ಕೆಮಾಡಿ",
+      "चुनें"
+    ],
+    "all": [
+      "All",
+      "ಎಲ್ಲಾ",
+      "सभी"
+    ],
+    "any": [
+      "Any",
+      "ಯಾವುದಾದರೂ",
+      "कोई भी"
+    ],
+    "yes": [
+      "Yes",
+      "ಹೌದು",
+      "हाँ"
+    ],
+    "no": [
+      "No",
+      "ಇಲ್ಲ",
+      "नहीं"
+    ],
+    "below1": [
+      "Below ₹1 lakh",
+      "₹1 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ",
+      "₹1 लाख से कम"
+    ],
+    "income1_25": [
+      "₹1–2.5 lakh",
+      "₹1–2.5 ಲಕ್ಷ",
+      "₹1–2.5 लाख"
+    ],
+    "income25_45": [
+      "₹2.5–4.5 lakh",
+      "₹2.5–4.5 ಲಕ್ಷ",
+      "₹2.5–4.5 लाख"
+    ],
+    "income45_8": [
+      "₹4.5–8 lakh",
+      "₹4.5–8 ಲಕ್ಷ",
+      "₹4.5–8 लाख"
+    ],
+    "noLimit": [
+      "No Limit",
+      "ಆದಾಯ ಮಿತಿ ಇಲ್ಲ",
+      "कोई आय सीमा नहीं"
+    ],
+    "school10": [
+      "School (Classes 1–10)",
+      "ಶಾಲೆ (1–10ನೇ ತರಗತಿ)",
+      "स्कूल (कक्षा 1–10)"
+    ],
+    "puc": [
+      "PUC / Classes 11–12",
+      "ಪಿಯುಸಿ / 11–12ನೇ ತರಗತಿ",
+      "पीयूसी / कक्षा 11–12"
+    ],
+    "diploma": [
+      "Diploma / ITI",
+      "ಡಿಪ್ಲೊಮಾ / ಐಟಿಐ",
+      "डिप्लोमा / आईटीआई"
+    ],
+    "ug": [
+      "Undergraduate / Degree",
+      "ಪದವಿ",
+      "स्नातक / डिग्री"
+    ],
+    "pg": [
+      "Postgraduate",
+      "ಸ್ನಾತಕೋತ್ತರ",
+      "स्नातकोत्तर"
+    ],
+    "eng": [
+      "Engineering / Technical",
+      "ಎಂಜಿನಿಯರಿಂಗ್ / ತಾಂತ್ರಿಕ",
+      "इंजीनियरिंग / तकनीकी"
+    ],
+    "medical": [
+      "Medical / Health",
+      "ವೈದ್ಯಕೀಯ / ಆರೋಗ್ಯ",
+      "चिकित्सा / स्वास्थ्य"
+    ],
+    "science": [
+      "Science",
+      "ವಿಜ್ಞಾನ",
+      "विज्ञान"
+    ],
+    "arts": [
+      "Arts / Commerce",
+      "ಕಲೆ / ವಾಣಿಜ್ಯ",
+      "कला / वाणिज्य"
+    ],
+    "generalCourse": [
+      "General / Other",
+      "ಸಾಮಾನ್ಯ / ಇತರೆ",
+      "सामान्य / अन्य"
+    ],
+    "general": [
+      "General",
+      "ಸಾಮಾನ್ಯ",
+      "सामान्य"
+    ],
+    "obc": [
+      "OBC / EBC / DNT",
+      "ಒಬಿಸಿ / ಇಬಿಸಿ / ಡಿಎನ್‌ಟಿ",
+      "ओबीसी / ईबीसी / डीएनटी"
+    ],
+    "sc": [
+      "SC",
+      "ಪ.ಜಾ.",
+      "एससी"
+    ],
+    "st": [
+      "ST",
+      "ಪ.ಪಂ.",
+      "एसटी"
+    ],
+    "minority": [
+      "Minority",
+      "ಅಲ್ಪಸಂಖ್ಯಾತ",
+      "अल्पसंख्यक"
+    ],
+    "ews": [
+      "EWS",
+      "ಆರ್ಥಿಕವಾಗಿ ದುರ್ಬಲ ವರ್ಗ",
+      "आर्थिक रूप से कमजोर वर्ग"
+    ],
+    "female": [
+      "Female",
+      "ಮಹಿಳೆ",
+      "महिला"
+    ],
+    "male": [
+      "Male",
+      "ಪುರುಷ",
+      "पुरुष"
+    ],
+    "otherGender": [
+      "Other / prefer not to say",
+      "ಇತರೆ / ಹೇಳಲು ಇಷ್ಟವಿಲ್ಲ",
+      "अन्य / बताना नहीं चाहते"
+    ],
+    "stateAll": [
+      "All India",
+      "ಅಖಿಲ ಭಾರತ",
+      "अखिल भारत"
+    ],
+    "otherState": [
+      "Other State / UT",
+      "ಇತರೆ ರಾಜ್ಯ / ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶ",
+      "अन्य राज्य / केंद्र शासित प्रदेश"
+    ],
+    "stateKarnataka": [
+      "Karnataka",
+      "ಕರ್ನಾಟಕ",
+      "कर्नाटक"
+    ],
+    "stateMaharashtra": [
+      "Maharashtra",
+      "ಮಹಾರಾಷ್ಟ್ರ",
+      "महाराष्ट्र"
+    ],
+    "stateUP": [
+      "Uttar Pradesh",
+      "ಉತ್ತರ ಪ್ರದೇಶ",
+      "उत्तर प्रदेश"
+    ],
+    "amountsVary": [
+      "Amount varies by course, institution and current notification; check the official scheme rules.",
+      "ಕೋರ್ಸ್, ಸಂಸ್ಥೆ ಮತ್ತು ಪ್ರಸ್ತುತ ಅಧಿಸೂಚನೆಯಂತೆ ಮೊತ್ತ ಬದಲಾಗುತ್ತದೆ; ಅಧಿಕೃತ ನಿಯಮ ಪರಿಶೀಲಿಸಿ.",
+      "राशि पाठ्यक्रम, संस्थान और वर्तमान अधिसूचना के अनुसार बदलती है; आधिकारिक नियम जांचें।"
+    ],
+    "annualWindow": [
+      "Annual window; check the current official notice.",
+      "ವಾರ್ಷಿಕ ಅವಧಿ; ಪ್ರಸ್ತುತ ಅಧಿಕೃತ ಪ್ರಕಟಣೆ ಪರಿಶೀಲಿಸಿ.",
+      "वार्षिक अवधि; वर्तमान आधिकारिक सूचना देखें।"
+    ],
+    "disclaimer": [
+      "Eligibility and amounts are indicative summaries, not a guarantee of selection. Scheme rules, deadlines and availability may change; verify on the linked official portal.",
+      "ಅರ್ಹತೆ ಮತ್ತು ಮೊತ್ತ ಮಾರ್ಗದರ್ಶಕ ಸಾರಾಂಶ ಮಾತ್ರ; ಆಯ್ಕೆಯ ಖಾತರಿ ಅಲ್ಲ. ನಿಯಮ, ಗಡುವು ಮತ್ತು ಲಭ್ಯತೆ ಬದಲಾಗಬಹುದು; ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
+      "पात्रता और राशि केवल मार्गदर्शक सारांश हैं, चयन की गारंटी नहीं। नियम, समय-सीमा और उपलब्धता बदल सकती है; आधिकारिक पोर्टल पर जांचें।"
+    ],
+    "close": [
+      "Close",
+      "ಮುಚ್ಚಿ",
+      "बंद करें"
+    ],
+    "awardAmount": [
+      "Award / amount",
+      "ಪ್ರಶಸ್ತಿ / ಮೊತ್ತ",
+      "पुरस्कार / राशि"
+    ],
+    "stageSchool": [
+      "School (Classes 1–12)",
+      "ಶಾಲೆ (1–12ನೇ ತರಗತಿ)",
+      "स्कूल (कक्षा 1–12)"
+    ],
+    "stageCollege": [
+      "College / technical",
+      "ಕಾಲೇಜು / ತಾಂತ್ರಿಕ",
+      "कॉलेज / तकनीकी"
+    ],
+    "stageGraduate": [
+      "Final year / fresh graduate",
+      "ಅಂತಿಮ ವರ್ಷ / ಹೊಸ ಪದವೀಧರ",
+      "अंतिम वर्ष / नए स्नातक"
+    ],
+    "typeLoan": [
+      "Education loan / interest support",
+      "ಶಿಕ್ಷಣ ಸಾಲ / ಬಡ್ಡಿ ನೆರವು",
+      "शिक्षा ऋण / ब्याज सहायता"
+    ],
+    "typeCoaching": [
+      "Coaching",
+      "ತರಬೇತಿ",
+      "कोचिंग"
+    ],
+    "typeHostel": [
+      "Hostel / residential",
+      "ವಿದ್ಯಾರ್ಥಿನಿಲಯ / ವಸತಿ",
+      "छात्रावास / आवासीय"
+    ],
+    "typeInternship": [
+      "Internship / apprenticeship",
+      "ಇಂಟರ್ನ್‌ಶಿಪ್ / ಶಿಷ್ಯವೃತ್ತಿ",
+      "इंटर्नशिप / अप्रेंटिसशिप"
+    ],
+    "typeSchool": [
+      "School welfare",
+      "ಶಾಲಾ ಕಲ್ಯಾಣ",
+      "स्कूल कल्याण"
+    ],
+    "bpl": [
+      "BPL",
+      "ಬಿಪಿಎಲ್",
+      "बीपीएल"
+    ],
+    "apl": [
+      "APL",
+      "ಎಪಿಎಲ್",
+      "एपीएल"
+    ],
+    "ratioAny": [
+      "Any / not applicable",
+      "ಯಾವುದಾದರೂ / ಅನ್ವಯಿಸುವುದಿಲ್ಲ",
+      "कोई भी / लागू नहीं"
+    ],
+    "examJee": [
+      "JEE",
+      "ಜೆಇಇ",
+      "जेईई"
+    ],
+    "examNeet": [
+      "NEET",
+      "ನೀಟ್",
+      "नीट"
+    ],
+    "examCat": [
+      "CAT",
+      "ಸಿಎಟಿ",
+      "कैट"
+    ],
+    "examClat": [
+      "CLAT",
+      "ಕ್ಲಾಟ್",
+      "क्लैट"
+    ],
+    "examGre": [
+      "GRE / IELTS",
+      "ಜಿಆರ್‌ಇ / ಐಇಎಲ್ಟಿಎಸ್",
+      "जीआरई / आईईएलटीएस"
+    ],
+    "examAny": [
+      "Any / not seeking coaching",
+      "ಯಾವುದಾದರೂ / ತರಬೇತಿ ಬೇಡ",
+      "कोई भी / कोचिंग नहीं चाहिए"
+    ],
+    "marksBelow60": [
+      "Below 60%",
+      "60% ಕ್ಕಿಂತ ಕಡಿಮೆ",
+      "60% से कम"
+    ],
+    "marks60_75": [
+      "60%–75%",
+      "60%–75%",
+      "60%–75%"
+    ],
+    "marksAbove75": [
+      "Above 75%",
+      "75% ಕ್ಕಿಂತ ಹೆಚ್ಚು",
+      "75% से अधिक"
+    ],
+    "incomeHint": [
+      "Choose an income band that includes your family's annual income.",
+      "ನಿಮ್ಮ ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯವನ್ನು ಒಳಗೊಂಡ ಪಟ್ಟಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+      "अपने परिवार की वार्षिक आय को शामिल करने वाला आय वर्ग चुनें।"
+    ],
+    "footerNote": [
+      "Student opportunities, made easier to find",
+      "ವಿದ್ಯಾರ್ಥಿ ಅವಕಾಶಗಳನ್ನು ಸುಲಭವಾಗಿ ಹುಡುಕಿ",
+      "छात्र अवसर अब आसानी से खोजें"
+    ],
+    "brandTagline": [
+      "Student support, made simpler",
+      "ವಿದ್ಯಾರ್ಥಿ ನೆರವು ಈಗ ಸುಲಭ",
+      "छात्र सहायता अब आसान"
+    ],
+    "pageTitle": [
+      "VidyaSahaaya — Scholarship & Government Scheme Checker",
+      "ವಿದ್ಯಾಸಹಾಯ — ವಿದ್ಯಾರ್ಥಿವೇತನ ಮತ್ತು ಸರ್ಕಾರಿ ಯೋಜನೆ ಪರಿಶೀಲಕ",
+      "विद्यासहाय — छात्रवृत्ति और सरकारी योजना जांचक"
+    ],
+    "menuAria": [
+      "Toggle navigation",
+      "ನ್ಯಾವಿಗೇಶನ್ ತೆರೆಯಿರಿ ಅಥವಾ ಮುಚ್ಚಿ",
+      "नेविगेशन खोलें या बंद करें"
+    ],
+    "mainNav": [
+      "Main navigation",
+      "ಮುಖ್ಯ ನ್ಯಾವಿಗೇಶನ್",
+      "मुख्य नेविगेशन"
+    ],
+    "financialTag": [
+      "01 / FINANCIAL AID",
+      "01 / ಹಣಕಾಸು ನೆರವು",
+      "01 / वित्तीय सहायता"
+    ],
+    "welfareTag": [
+      "02 / STUDENT WELFARE",
+      "02 / ವಿದ್ಯಾರ್ಥಿ ಕಲ್ಯಾಣ",
+      "02 / छात्र कल्याण"
+    ],
+    "profileMatch": [
+      "PROFILE MATCH",
+      "ವಿವರ ಹೊಂದಿಕೆ",
+      "प्रोफ़ाइल मेल"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "ಅರ್ಹತೆ",
+      "पात्रता"
+    ],
+    "school": [
+      "School",
+      "ಶಾಲೆ",
+      "स्कूल"
+    ],
+    "college": [
+      "College / technical",
+      "ಕಾಲೇಜು / ತಾಂತ್ರಿಕ",
+      "कॉलेज / तकनीकी"
+    ],
+    "graduate": [
+      "Final year / fresh graduate",
+      "ಅಂತಿಮ ವರ್ಷ / ಹೊಸ ಪದವೀಧರ",
+      "अंतिम वर्ष / नए स्नातक"
+    ]
+  },
+  "documentLabels": {
+    "aadhaar": [
+      "Aadhaar / identity proof",
+      "ಆಧಾರ್ / ಗುರುತಿನ ದಾಖಲೆ",
+      "आधार / पहचान प्रमाण"
+    ],
+    "income": [
+      "Family income certificate",
+      "ಕುಟುಂಬ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+      "पारिवारिक आय प्रमाणपत्र"
+    ],
+    "caste": [
+      "Caste / category certificate, if applicable",
+      "ಅನ್ವಯಿಸಿದರೆ ಜಾತಿ / ವರ್ಗ ಪ್ರಮಾಣಪತ್ರ",
+      "लागू हो तो जाति / श्रेणी प्रमाणपत्र"
+    ],
+    "marks": [
+      "Previous marks card / exam record",
+      "ಹಿಂದಿನ ಅಂಕಪಟ್ಟಿ / ಪರೀಕ್ಷಾ ದಾಖಲೆ",
+      "पिछली अंकसूची / परीक्षा रिकॉर्ड"
+    ],
+    "bank": [
+      "Bank account passbook / details",
+      "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ / ಖಾತೆ ವಿವರ",
+      "बैंक पासबुक / खाता विवरण"
+    ],
+    "bonafide": [
+      "Bonafide / current admission certificate",
+      "ಬೋನಾಫೈಡ್ / ಪ್ರಸ್ತುತ ಪ್ರವೇಶ ಪ್ರಮಾಣಪತ್ರ",
+      "बोनाफाइड / वर्तमान प्रवेश प्रमाणपत्र"
+    ],
+    "photo": [
+      "Recent passport-size photograph",
+      "ಇತ್ತೀಚಿನ ಪಾಸ್‌ಪೋರ್ಟ್ ಗಾತ್ರದ ಭಾವಚಿತ್ರ",
+      "हाल का पासपोर्ट आकार का फोटो"
+    ],
+    "disabilityDoc": [
+      "Disability certificate (40% or above, where required)",
+      "ಅಂಗವೈಕಲ್ಯ ಪ್ರಮಾಣಪತ್ರ (ಅಗತ್ಯವಿದ್ದರೆ 40% ಅಥವಾ ಹೆಚ್ಚು)",
+      "दिव्यांगता प्रमाणपत्र (जहां आवश्यक हो 40% या अधिक)"
+    ],
+    "serviceDoc": [
+      "Service / ex-servicemen certificate, if applicable",
+      "ಅನ್ವಯಿಸಿದರೆ ಸೇವಾ / ಮಾಜಿ ಸೈನಿಕರ ಪ್ರಮಾಣಪತ್ರ",
+      "लागू हो तो सेवा / पूर्व सैनिक प्रमाणपत्र"
+    ],
+    "domicile": [
+      "Domicile / residence certificate",
+      "ವಾಸಸ್ಥಳ ಪ್ರಮಾಣಪತ್ರ",
+      "निवास प्रमाणपत्र"
+    ],
+    "courseProof": [
+      "Course / institution admission proof",
+      "ಕೋರ್ಸ್ / ಸಂಸ್ಥೆ ಪ್ರವೇಶದ ದಾಖಲೆ",
+      "कोर्स / संस्थान प्रवेश प्रमाण"
+    ],
+    "hostelProof": [
+      "Hostel / away-from-home proof, if required",
+      "ಅಗತ್ಯವಿದ್ದರೆ ಹಾಸ್ಟೆಲ್ / ಮನೆಯಿಂದ ದೂರದ ದಾಖಲೆ",
+      "आवश्यक हो तो छात्रावास / घर से दूर रहने का प्रमाण"
+    ],
+    "ration": [
+      "Ration card / BPL proof, if required",
+      "ಅಗತ್ಯವಿದ್ದರೆ ಪಡಿತರ ಚೀಟಿ / ಬಿಪಿಎಲ್ ದಾಖಲೆ",
+      "आवश्यक हो तो राशन कार्ड / बीपीएल प्रमाण"
+    ],
+    "exam": [
+      "Entrance / competitive exam score, if required",
+      "ಅಗತ್ಯವಿದ್ದರೆ ಪ್ರವೇಶ / ಸ್ಪರ್ಧಾತ್ಮಕ ಪರೀಕ್ಷೆಯ ಅಂಕ",
+      "आवश्यक हो तो प्रवेश / प्रतियोगी परीक्षा अंक"
+    ],
+    "guardian": [
+      "Parent / guardian declaration, if required",
+      "ಅಗತ್ಯವಿದ್ದರೆ ಪೋಷಕರ ಘೋಷಣೆ",
+      "आवश्यक हो तो माता-पिता / अभिभावक घोषणा"
+    ],
+    "project": [
+      "Student undertaking / application form",
+      "ವಿದ್ಯಾರ್ಥಿ ಘೋಷಣೆ / ಅರ್ಜಿ ನಮೂನೆ",
+      "छात्र घोषणा / आवेदन पत्र"
+    ]
+  },
+  "items": [
+    {
+      "id": "csss",
+      "group": "scholarship",
+      "title": [
+        "Central Sector Scheme of Scholarships for College and University Students (CSSS)",
+        "ಕಾಲೇಜು ಮತ್ತು ವಿಶ್ವವಿದ್ಯಾಲಯ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಕೇಂದ್ರ ವಲಯ ವಿದ್ಯಾರ್ಥಿವೇತನ (CSSS)",
+        "कॉलेज और विश्वविद्यालय छात्रों के लिए केंद्रीय क्षेत्र छात्रवृत्ति (CSSS)"
+      ],
+      "authority": "Ministry of Education",
+      "benefit": [
+        "₹12,000/year for the first three years; ₹20,000/year for eligible professional courses in years four and five.",
+        "ಮೊದಲ ಮೂರು ವರ್ಷಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ₹12,000; ಅರ್ಹ ವೃತ್ತಿಪರ ಕೋರ್ಸ್‌ಗಳ ನಾಲ್ಕು ಮತ್ತು ಐದನೇ ವರ್ಷಕ್ಕೆ ವರ್ಷಕ್ಕೆ ₹20,000.",
+        "पहले तीन वर्षों के लिए ₹12,000/वर्ष; पात्र व्यावसायिक पाठ्यक्रमों के चौथे-पांचवें वर्ष में ₹20,000/वर्ष।"
+      ],
+      "eligibility": [
+        "Regular degree students selected by board percentile; family income ceiling ₹4.5 lakh/year under current scheme rules.",
+        "ಮಂಡಳಿ ಪರ್ಸೆಂಟೈಲ್ ಆಧಾರದಲ್ಲಿ ಆಯ್ಕೆಯಾದ ನಿಯಮಿತ ಪದವಿ ವಿದ್ಯಾರ್ಥಿಗಳು; ಪ್ರಸ್ತುತ ನಿಯಮದಂತೆ ಕುಟುಂಬ ಆದಾಯ ಮಿತಿ ವರ್ಷಕ್ಕೆ ₹4.5 ಲಕ್ಷ.",
+        "बोर्ड पर्सेंटाइल से चयनित नियमित डिग्री छात्र; वर्तमान नियमों के अनुसार पारिवारिक आय सीमा ₹4.5 लाख/वर्ष।"
+      ],
+      "education": [
+        "ug"
+      ],
+      "course": [
+        "eng",
+        "medical",
+        "science",
+        "arts",
+        "generalCourse"
+      ],
+      "category": [
+        "general",
+        "ews"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45"
+      ],
+      "gender": [
+        "male",
+        "female",
+        "otherGender"
+      ],
+      "state": [
+        "all"
+      ],
+      "marks": [
+        "marksAbove75"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "marks",
+        "bank",
+        "bonafide"
+      ],
+      "portal": "https://scholarships.gov.in/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "nmms",
+      "group": "scholarship",
+      "title": [
+        "National Means-cum-Merit Scholarship Scheme (NMMS)",
+        "ರಾಷ್ಟ್ರೀಯ ಆದಾಯ ಮತ್ತು ಮೆರಿಟ್ ವಿದ್ಯಾರ್ಥಿವೇತನ ಯೋಜನೆ (NMMS)",
+        "राष्ट्रीय आय-सह-मेधा छात्रवृत्ति योजना (NMMS)"
+      ],
+      "authority": "Department of School Education & Literacy",
+      "benefit": [
+        "₹12,000/year for selected students, subject to renewal and scheme conditions.",
+        "ಆಯ್ಕೆಯಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ₹12,000; ನವೀಕರಣ ಮತ್ತು ಯೋಜನಾ ಷರತ್ತುಗಳು ಅನ್ವಯ.",
+        "चयनित छात्रों को ₹12,000/वर्ष; नवीनीकरण और योजना की शर्तें लागू।"
+      ],
+      "eligibility": [
+        "Selected through the state-level examination; family income ceiling currently ₹3.5 lakh/year. Class VIII selection and renewal rules apply.",
+        "ರಾಜ್ಯ ಮಟ್ಟದ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಆಯ್ಕೆ; ಪ್ರಸ್ತುತ ಕುಟುಂಬ ಆದಾಯ ಮಿತಿ ವರ್ಷಕ್ಕೆ ₹3.5 ಲಕ್ಷ. 8ನೇ ತರಗತಿ ಆಯ್ಕೆ ಮತ್ತು ನವೀಕರಣ ನಿಯಮ ಅನ್ವಯ.",
+        "राज्य स्तरीय परीक्षा से चयन; वर्तमान पारिवारिक आय सीमा ₹3.5 लाख/वर्ष। कक्षा 8 चयन और नवीनीकरण नियम लागू।"
+      ],
+      "education": [
+        "school10",
+        "puc"
+      ],
+      "course": [
+        "generalCourse",
+        "science",
+        "arts"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45"
+      ],
+      "gender": [
+        "male",
+        "female",
+        "otherGender"
+      ],
+      "state": [
+        "all"
+      ],
+      "marks": [
+        "marks60_75",
+        "marksAbove75"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "marks",
+        "bank",
+        "bonafide"
+      ],
+      "portal": "https://scholarships.gov.in/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "postmatric-sc",
+      "group": "scholarship",
+      "title": [
+        "Post-Matric Scholarship for SC Students",
+        "ಪರಿಶಿಷ್ಟ ಜಾತಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "अनुसूचित जाति छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति"
+      ],
+      "authority": "Ministry of Social Justice & Empowerment / State Governments",
+      "benefit": [
+        "Tuition and maintenance support vary by course group and current state guidelines; no single fixed award.",
+        "ಕೋರ್ಸ್ ಗುಂಪು ಮತ್ತು ರಾಜ್ಯದ ಪ್ರಸ್ತುತ ಮಾರ್ಗಸೂಚಿಯಂತೆ ಶುಲ್ಕ ಹಾಗೂ ನಿರ್ವಹಣಾ ನೆರವು ಬದಲಾಗುತ್ತದೆ; ಒಂದೇ ನಿಗದಿತ ಮೊತ್ತವಿಲ್ಲ.",
+        "पाठ्यक्रम समूह और राज्य के वर्तमान दिशानिर्देशों के अनुसार शुल्क और रखरखाव सहायता बदलती है; एक निश्चित राशि नहीं।"
+      ],
+      "eligibility": [
+        "SC students in post-matric study; income ceiling and course conditions depend on the applicable notification.",
+        "ಮೆಟ್ರಿಕ್ ನಂತರದ ಅಧ್ಯಯನದಲ್ಲಿರುವ ಪರಿಶಿಷ್ಟ ಜಾತಿ ವಿದ್ಯಾರ್ಥಿಗಳು; ಆದಾಯ ಮಿತಿ ಮತ್ತು ಕೋರ್ಸ್ ಷರತ್ತುಗಳು ಅನ್ವಯಿಸುವ ಅಧಿಸೂಚನೆಯಂತೆ.",
+        "पोस्ट-मैट्रिक अध्ययन में अनुसूचित जाति के छात्र; आय सीमा और पाठ्यक्रम शर्तें लागू अधिसूचना पर निर्भर।"
+      ],
+      "education": [
+        "puc",
+        "diploma",
+        "ug",
+        "pg"
+      ],
+      "course": [
+        "eng",
+        "medical",
+        "science",
+        "arts",
+        "generalCourse"
+      ],
+      "category": [
+        "sc"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45"
+      ],
+      "gender": [
+        "male",
+        "female",
+        "otherGender"
+      ],
+      "state": [
+        "all"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "caste",
+        "marks",
+        "bank",
+        "bonafide",
+        "domicile"
+      ],
+      "portal": "https://scholarships.gov.in/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "postmatric-st",
+      "group": "scholarship",
+      "title": [
+        "Post-Matric Scholarship for ST Students",
+        "ಪರಿಶಿಷ್ಟ ಪಂಗಡ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "अनुसूचित जनजाति छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति"
+      ],
+      "authority": "Ministry of Tribal Affairs / State Governments",
+      "benefit": [
+        "Course-based scholarship, compulsory fees and maintenance allowance under current guidelines.",
+        "ಪ್ರಸ್ತುತ ಮಾರ್ಗಸೂಚಿಯಂತೆ ಕೋರ್ಸ್ ಆಧಾರಿತ ವಿದ್ಯಾರ್ಥಿವೇತನ, ಕಡ್ಡಾಯ ಶುಲ್ಕ ಮತ್ತು ನಿರ್ವಹಣಾ ಭತ್ಯೆ.",
+        "वर्तमान दिशानिर्देशों के अनुसार पाठ्यक्रम आधारित छात्रवृत्ति, अनिवार्य शुल्क और रखरखाव भत्ता।"
+      ],
+      "eligibility": [
+        "ST students in post-matric study; income and course-group limits apply as notified by the state or scheme.",
+        "ಮೆಟ್ರಿಕ್ ನಂತರದ ಅಧ್ಯಯನದಲ್ಲಿರುವ ಪಂಗಡ ವಿದ್ಯಾರ್ಥಿಗಳು; ರಾಜ್ಯ ಅಥವಾ ಯೋಜನೆಯ ಅಧಿಸೂಚನೆಯ ಆದಾಯ ಮತ್ತು ಕೋರ್ಸ್ ಮಿತಿಗಳು ಅನ್ವಯ.",
+        "पोस्ट-मैट्रिक अध्ययन में जनजातीय छात्र; राज्य या योजना की अधिसूचित आय और पाठ्यक्रम सीमाएं लागू।"
+      ],
+      "education": [
+        "puc",
+        "diploma",
+        "ug",
+        "pg"
+      ],
+      "course": [
+        "eng",
+        "medical",
+        "science",
+        "arts",
+        "generalCourse"
+      ],
+      "category": [
+        "st"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45"
+      ],
+      "gender": [
+        "male",
+        "female",
+        "otherGender"
+      ],
+      "state": [
+        "all"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "caste",
+        "marks",
+        "bank",
+        "bonafide",
+        "domicile"
+      ],
+      "portal": "https://tribal.nic.in/Scholarship.aspx",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "pm-yasasvi",
+      "group": "scholarship",
+      "title": [
+        "PM YASASVI Scholarships for OBC, EBC and DNT Students",
+        "OBC, EBC ಮತ್ತು DNT ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ PM YASASVI ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "PM YASASVI: OBC, EBC और DNT छात्रों के लिए छात्रवृत्ति"
+      ],
+      "authority": "Ministry of Social Justice & Empowerment",
+      "benefit": [
+        "Award and eligible class/course vary by PM YASASVI component and current notification; check the official notice.",
+        "PM YASASVI ಘಟಕ ಮತ್ತು ಪ್ರಸ್ತುತ ಅಧಿಸೂಚನೆಯಂತೆ ಪ್ರಶಸ್ತಿ ಹಾಗೂ ಅರ್ಹ ತರಗತಿ / ಕೋರ್ಸ್ ಬದಲಾಗುತ್ತದೆ; ಅಧಿಕೃತ ಪ್ರಕಟಣೆ ಪರಿಶೀಲಿಸಿ.",
+        "PM YASASVI घटक और वर्तमान अधिसूचना के अनुसार पुरस्कार और पात्र कक्षा / पाठ्यक्रम बदलते हैं; आधिकारिक सूचना देखें।"
+      ],
+      "eligibility": [
+        "Notified OBC, EBC or DNT students; class, family-income ceiling and institution rules depend on the component.",
+        "ಅಧಿಸೂಚಿತ OBC, EBC ಅಥವಾ DNT ವಿದ್ಯಾರ್ಥಿಗಳು; ಘಟಕದಂತೆ ತರಗತಿ, ಕುಟುಂಬ ಆದಾಯ ಮಿತಿ ಮತ್ತು ಸಂಸ್ಥೆಯ ನಿಯಮಗಳು ಅನ್ವಯ.",
+        "अधिसूचित OBC, EBC या DNT छात्र; घटक के अनुसार कक्षा, पारिवारिक आय सीमा और संस्थान नियम लागू।"
+      ],
+      "education": [
+        "school10",
+        "puc",
+        "diploma",
+        "ug"
+      ],
+      "course": [
+        "eng",
+        "medical",
+        "science",
+        "arts",
+        "generalCourse"
+      ],
+      "category": [
+        "obc"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45"
+      ],
+      "gender": [
+        "male",
+        "female",
+        "otherGender"
+      ],
+      "state": [
+        "all"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "caste",
+        "marks",
+        "bank",
+        "bonafide"
+      ],
+      "portal": "https://socialjustice.gov.in/schemes/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "minority-postmatric",
+      "group": "scholarship",
+      "title": [
+        "Post-Matric Scholarship for Students from Minority Communities",
+        "ಅಲ್ಪಸಂಖ್ಯಾತ ಸಮುದಾಯದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "अल्पसंख्यक समुदायों के छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति"
+      ],
+      "authority": "Ministry of Minority Affairs",
+      "benefit": [
+        "Course-based fee and maintenance rates are notification-specific; check whether applications are open for the current year.",
+        "ಕೋರ್ಸ್ ಆಧಾರಿತ ಶುಲ್ಕ ಮತ್ತು ನಿರ್ವಹಣಾ ದರಗಳು ಅಧಿಸೂಚನೆಯಂತೆ; ಈ ವರ್ಷ ಅರ್ಜಿ ತೆರೆದಿದೆಯೇ ಪರಿಶೀಲಿಸಿ.",
+        "पाठ्यक्रम आधारित शुल्क और रखरखाव दरें अधिसूचना पर निर्भर हैं; जांचें कि इस वर्ष आवेदन खुले हैं या नहीं।"
+      ],
+      "eligibility": [
+        "Students from notified minority communities; previous-year marks, family income and current-year availability conditions apply.",
+        "ಅಧಿಸೂಚಿತ ಅಲ್ಪಸಂಖ್ಯಾತ ಸಮುದಾಯದ ವಿದ್ಯಾರ್ಥಿಗಳು; ಹಿಂದಿನ ವರ್ಷದ ಅಂಕ, ಕುಟುಂಬ ಆದಾಯ ಮತ್ತು ಪ್ರಸ್ತುತ ವರ್ಷದ ಲಭ್ಯತೆ ಷರತ್ತುಗಳು ಅನ್ವಯ.",
+        "अधिसूचित अल्पसंख्यक समुदायों के छात्र; पिछले वर्ष के अंक, पारिवारिक आय और चालू वर्ष की उपलब्धता की शर्तें लागू।"
+      ],
+      "education": [
+        "puc",
+        "diploma",
+        "ug",
+        "pg"
+      ],
+      "course": [
+        "eng",
+        "medical",
+        "science",
+        "arts",
+        "generalCourse"
+      ],
+      "category": [
+        "minority"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45"
+      ],
+      "gender": [
+        "male",
+        "female",
+        "otherGender"
+      ],
+      "state": [
+        "all"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "caste",
+        "marks",
+        "bank",
+        "bonafide"
+      ],
+      "portal": "https://scholarships.gov.in/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "inspire-she",
+      "group": "scholarship",
+      "title": [
+        "INSPIRE Scholarship for Higher Education (SHE)",
+        "ಉನ್ನತ ಶಿಕ್ಷಣಕ್ಕಾಗಿ INSPIRE ವಿದ್ಯಾರ್ಥಿವೇತನ (SHE)",
+        "उच्च शिक्षा के लिए INSPIRE छात्रवृत्ति (SHE)"
+      ],
+      "authority": "Department of Science & Technology",
+      "benefit": [
+        "Up to ₹80,000/year for eligible students pursuing basic and natural sciences, subject to current rules.",
+        "ಮೂಲ ಮತ್ತು ನೈಸರ್ಗಿಕ ವಿಜ್ಞಾನಗಳ ಅರ್ಹ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ₹80,000 ವರೆಗೆ; ಪ್ರಸ್ತುತ ನಿಯಮ ಅನ್ವಯ.",
+        "मूल और प्राकृतिक विज्ञानों के पात्र छात्रों के लिए ₹80,000/वर्ष तक; वर्तमान नियम लागू।"
+      ],
+      "eligibility": [
+        "High-performing Class XII students admitted to eligible basic/natural science degrees; merit route and course list apply. No general income test stated.",
+        "ಅರ್ಹ ಮೂಲ / ನೈಸರ್ಗಿಕ ವಿಜ್ಞಾನ ಪದವಿಗೆ ಸೇರಿದ ಉತ್ತಮ ಅಂಕದ 12ನೇ ತರಗತಿ ವಿದ್ಯಾರ್ಥಿಗಳು; ಮೆರಿಟ್ ಮಾರ್ಗ ಮತ್ತು ಕೋರ್ಸ್ ಪಟ್ಟಿ ಅನ್ವಯ. ಸಾಮಾನ್ಯ ಆದಾಯ ಪರೀಕ್ಷೆ ಇಲ್ಲ.",
+        "पात्र मूल / प्राकृतिक विज्ञान डिग्री में प्रवेश पाने वाले उच्च प्रदर्शन वाले कक्षा 12 छात्र; मेरिट मार्ग और पाठ्यक्रम सूची लागू। सामान्य आय जांच निर्धारित नहीं।"
+      ],
+      "education": [
+        "ug"
+      ],
+      "course": [
+        "science"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45",
+        "income45_8",
+        "noLimit"
+      ],
+      "gender": [
+        "male",
+        "female",
+        "otherGender"
+      ],
+      "state": [
+        "all"
+      ],
+      "marks": [
+        "marksAbove75"
+      ],
+      "docs": [
+        "aadhaar",
+        "marks",
+        "bank",
+        "bonafide",
+        "courseProof"
+      ],
+      "portal": "https://online-inspire.gov.in/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "aicte-pragati",
+      "group": "scholarship",
+      "title": [
+        "AICTE Pragati Scholarship for Girl Students",
+        "ವಿದ್ಯಾರ್ಥಿನಿಯರಿಗಾಗಿ AICTE ಪ್ರಗತಿ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "छात्राओं के लिए AICTE प्रगति छात्रवृत्ति"
+      ],
+      "authority": "AICTE / Ministry of Education",
+      "benefit": [
+        "Up to ₹50,000/year for the prescribed duration, subject to current guidelines and award conditions.",
+        "ಪ್ರಸ್ತುತ ಮಾರ್ಗಸೂಚಿ ಮತ್ತು ಪ್ರಶಸ್ತಿ ಷರತ್ತುಗಳಿಗೆ ಒಳಪಟ್ಟು ನಿಗದಿತ ಅವಧಿಗೆ ವರ್ಷಕ್ಕೆ ₹50,000 ವರೆಗೆ.",
+        "वर्तमान दिशानिर्देशों और पुरस्कार शर्तों के अधीन निर्धारित अवधि के लिए ₹50,000/वर्ष तक।"
+      ],
+      "eligibility": [
+        "Girl student admitted to an AICTE-approved technical diploma/degree; family income ceiling generally ₹8 lakh/year; verify current call.",
+        "AICTE ಮಾನ್ಯತೆ ಪಡೆದ ತಾಂತ್ರಿಕ ಡಿಪ್ಲೊಮಾ / ಪದವಿಗೆ ಸೇರಿದ ವಿದ್ಯಾರ್ಥಿನಿ; ಸಾಮಾನ್ಯ ಕುಟುಂಬ ಆದಾಯ ಮಿತಿ ವರ್ಷಕ್ಕೆ ₹8 ಲಕ್ಷ; ಪ್ರಸ್ತುತ ಅಧಿಸೂಚನೆ ಪರಿಶೀಲಿಸಿ.",
+        "AICTE अनुमोदित तकनीकी डिप्लोमा / डिग्री में प्रवेश पाने वाली छात्रा; सामान्य पारिवारिक आय सीमा ₹8 लाख/वर्ष; वर्तमान सूचना जांचें।"
+      ],
+      "education": [
+        "diploma",
+        "ug"
+      ],
+      "course": [
+        "eng"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45",
+        "income45_8"
+      ],
+      "gender": [
+        "female"
+      ],
+      "state": [
+        "all"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "marks",
+        "bank",
+        "bonafide",
+        "courseProof"
+      ],
+      "portal": "https://www.aicte-india.org/schemes/students-development-schemes/Pragati",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "aicte-saksham",
+      "group": "scholarship",
+      "title": [
+        "AICTE Saksham Scholarship for Differently Abled Students",
+        "ವಿಶೇಷ ಚೇತನ ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ AICTE ಸಕ್ಷಮ್ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "दिव्यांग छात्रों के लिए AICTE सक्षम छात्रवृत्ति"
+      ],
+      "authority": "AICTE / Ministry of Education",
+      "benefit": [
+        "Up to ₹50,000/year for the prescribed duration, under current scheme rules.",
+        "ಪ್ರಸ್ತುತ ಯೋಜನಾ ನಿಯಮಗಳಂತೆ ನಿಗದಿತ ಅವಧಿಗೆ ವರ್ಷಕ್ಕೆ ₹50,000 ವರೆಗೆ.",
+        "वर्तमान योजना नियमों के अनुसार निर्धारित अवधि के लिए ₹50,000/वर्ष तक।"
+      ],
+      "eligibility": [
+        "Student with benchmark disability (40% or more) in an AICTE-approved technical programme; income and admission conditions apply.",
+        "AICTE ಮಾನ್ಯತೆ ಪಡೆದ ತಾಂತ್ರಿಕ ಕೋರ್ಸ್‌ನಲ್ಲಿರುವ 40% ಅಥವಾ ಹೆಚ್ಚು ಮಾನದಂಡದ ಅಂಗವೈಕಲ್ಯ ಹೊಂದಿದ ವಿದ್ಯಾರ್ಥಿ; ಆದಾಯ ಮತ್ತು ಪ್ರವೇಶ ಷರತ್ತು ಅನ್ವಯ.",
+        "AICTE अनुमोदित तकनीकी पाठ्यक्रम में 40% या अधिक बेंचमार्क दिव्यांगता वाला छात्र; आय और प्रवेश शर्तें लागू।"
+      ],
+      "education": [
+        "diploma",
+        "ug"
+      ],
+      "course": [
+        "eng"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45",
+        "income45_8"
+      ],
+      "gender": [
+        "male",
+        "female",
+        "otherGender"
+      ],
+      "status": [
+        "disability"
+      ],
+      "state": [
+        "all"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "marks",
+        "bank",
+        "bonafide",
+        "disabilityDoc",
+        "courseProof"
+      ],
+      "portal": "https://www.aicte-india.org/schemes/students-development-schemes/Saksham",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "aicte-swanath",
+      "group": "scholarship",
+      "title": [
+        "AICTE Swanath Scholarship",
+        "AICTE ಸ್ವನಾಥ್ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "एआईसीटीई स्वनाथ छात्रवृत्ति"
+      ],
+      "authority": "AICTE / Ministry of Education",
+      "benefit": [
+        "Up to ₹50,000/year for eligible technical-degree/diploma students, subject to current scheme conditions.",
+        "ಅರ್ಹ ತಾಂತ್ರಿಕ ಪದವಿ / ಡಿಪ್ಲೊಮಾ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ₹50,000 ವರೆಗೆ; ಪ್ರಸ್ತುತ ಷರತ್ತು ಅನ್ವಯ.",
+        "पात्र तकनीकी डिग्री / डिप्लोमा छात्रों के लिए ₹50,000/वर्ष तक; वर्तमान शर्तें लागू।"
+      ],
+      "eligibility": [
+        "For eligible orphan students, wards of parents who died due to COVID-19, or wards of armed-forces/CAPF martyrs; verify current component and income rules.",
+        "ಅರ್ಹ ಅನಾಥ ವಿದ್ಯಾರ್ಥಿಗಳು, ಕೋವಿಡ್‌ನಿಂದ ಮೃತಪಟ್ಟ ಪೋಷಕರ ಮಕ್ಕಳು ಅಥವಾ ಸಶಸ್ತ್ರ ಪಡೆ / CAPF ಹುತಾತ್ಮರ ಮಕ್ಕಳು; ಪ್ರಸ್ತುತ ಘಟಕ ಮತ್ತು ಆದಾಯ ನಿಯಮ ಪರಿಶೀಲಿಸಿ.",
+        "पात्र अनाथ छात्रों, कोविड से दिवंगत माता-पिता के बच्चों या सशस्त्र बल / CAPF शहीदों के बच्चों के लिए; वर्तमान घटक और आय नियम जांचें।"
+      ],
+      "education": [
+        "diploma",
+        "ug"
+      ],
+      "course": [
+        "eng"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45",
+        "income45_8"
+      ],
+      "gender": [
+        "male",
+        "female",
+        "otherGender"
+      ],
+      "status": [
+        "orphan",
+        "serviceWard"
+      ],
+      "state": [
+        "all"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "marks",
+        "bank",
+        "bonafide",
+        "guardian",
+        "courseProof"
+      ],
+      "portal": "https://www.aicte-india.org/schemes/students-development-schemes/Swanath",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "pmss",
+      "group": "scholarship",
+      "title": [
+        "Prime Minister's Scholarship Scheme for Wards of Ex-Servicemen",
+        "ಮಾಜಿ ಸೈನಿಕರ ಅವಲಂಬಿತರಿಗೆ ಪ್ರಧಾನಮಂತ್ರಿಗಳ ವಿದ್ಯಾರ್ಥಿವೇತನ ಯೋಜನೆ",
+        "पूर्व सैनिकों के आश्रितों के लिए प्रधानमंत्री छात्रवृत्ति योजना"
+      ],
+      "authority": "Kendriya Sainik Board — Department of Ex-Servicemen Welfare",
+      "benefit": [
+        "₹2,500/month for boys and ₹3,000/month for girls in eligible professional courses, subject to current PMSS rules.",
+        "ಅರ್ಹ ವೃತ್ತಿಪರ ಕೋರ್ಸ್‌ಗಳ ಹುಡುಗರಿಗೆ ತಿಂಗಳಿಗೆ ₹2,500 ಮತ್ತು ಹುಡುಗಿಯರಿಗೆ ₹3,000; ಪ್ರಸ್ತುತ PMSS ನಿಯಮ ಅನ್ವಯ.",
+        "पात्र व्यावसायिक पाठ्यक्रमों में लड़कों को ₹2,500/माह और लड़कियों को ₹3,000/माह; वर्तमान PMSS नियम लागू।"
+      ],
+      "eligibility": [
+        "Dependent wards or widows of eligible ex-servicemen/ex-Coast Guard personnel; professional-course admission, marks and service conditions apply.",
+        "ಅರ್ಹ ಮಾಜಿ ಸೈನಿಕ / ಮಾಜಿ ಕೋಸ್ಟ್ ಗಾರ್ಡ್ ಸಿಬ್ಬಂದಿಯ ಅವಲಂಬಿತರು ಅಥವಾ ವಿಧವೆಯರು; ವೃತ್ತಿಪರ ಕೋರ್ಸ್ ಪ್ರವೇಶ, ಅಂಕ ಮತ್ತು ಸೇವಾ ಷರತ್ತು ಅನ್ವಯ.",
+        "पात्र पूर्व सैनिक / पूर्व तटरक्षक कर्मियों के आश्रित या विधवाएं; व्यावसायिक पाठ्यक्रम प्रवेश, अंक और सेवा शर्तें लागू।"
+      ],
+      "education": [
+        "ug"
+      ],
+      "course": [
+        "eng",
+        "medical"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45",
+        "income45_8",
+        "noLimit"
+      ],
+      "gender": [
+        "male",
+        "female",
+        "otherGender"
+      ],
+      "status": [
+        "serviceWard"
+      ],
+      "state": [
+        "all"
+      ],
+      "docs": [
+        "aadhaar",
+        "marks",
+        "bank",
+        "bonafide",
+        "serviceDoc",
+        "courseProof"
+      ],
+      "portal": "https://ksb.gov.in/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "ssp-karnataka",
+      "group": "scholarship",
+      "title": [
+        "Karnataka SSP Post-Matric Scholarship / Fee Reimbursement",
+        "ಕರ್ನಾಟಕ SSP ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ / ಶುಲ್ಕ ಮರುಪಾವತಿ",
+        "कर्नाटक SSP पोस्ट-मैट्रिक छात्रवृत्ति / शुल्क प्रतिपूर्ति"
+      ],
+      "authority": "Government of Karnataka — State Scholarship Portal",
+      "benefit": [
+        "Tuition reimbursement and/or maintenance support depends on department, course and eligibility; verify the current SSP notification.",
+        "ಶುಲ್ಕ ಮರುಪಾವತಿ ಮತ್ತು / ಅಥವಾ ನಿರ್ವಹಣಾ ನೆರವು ಇಲಾಖೆ, ಕೋರ್ಸ್ ಮತ್ತು ಅರ್ಹತೆಯಂತೆ; ಪ್ರಸ್ತುತ SSP ಅಧಿಸೂಚನೆ ಪರಿಶೀಲಿಸಿ.",
+        "शुल्क प्रतिपूर्ति और / या रखरखाव सहायता विभाग, पाठ्यक्रम और पात्रता पर निर्भर; वर्तमान SSP सूचना जांचें।"
+      ],
+      "eligibility": [
+        "Karnataka-domiciled students in eligible categories and courses; income, institution and renewal requirements vary by department.",
+        "ಅರ್ಹ ವರ್ಗ ಮತ್ತು ಕೋರ್ಸ್‌ನ ಕರ್ನಾಟಕ ನಿವಾಸಿ ವಿದ್ಯಾರ್ಥಿಗಳು; ಆದಾಯ, ಸಂಸ್ಥೆ ಮತ್ತು ನವೀಕರಣ ಅಗತ್ಯಗಳು ಇಲಾಖೆಯಂತೆ ಬದಲಾಗುತ್ತವೆ.",
+        "पात्र श्रेणी और पाठ्यक्रम के कर्नाटक निवासी छात्र; आय, संस्थान और नवीनीकरण आवश्यकताएं विभाग अनुसार बदलती हैं।"
+      ],
+      "education": [
+        "puc",
+        "diploma",
+        "ug",
+        "pg"
+      ],
+      "course": [
+        "eng",
+        "medical",
+        "science",
+        "arts",
+        "generalCourse"
+      ],
+      "category": [
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45"
+      ],
+      "gender": [
+        "male",
+        "female",
+        "otherGender"
+      ],
+      "state": [
+        "karnataka"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "caste",
+        "marks",
+        "bank",
+        "bonafide",
+        "domicile"
+      ],
+      "portal": "https://ssp.postmatric.karnataka.gov.in/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "vidyasiri",
+      "group": "scholarship",
+      "title": [
+        "Karnataka Vidyasiri / Hostel-Linked Student Support",
+        "ಕರ್ನಾಟಕ ವಿದ್ಯಾಸಿರಿ / ವಸತಿ ಸಂಬಂಧಿತ ವಿದ್ಯಾರ್ಥಿ ನೆರವು",
+        "कर्नाटक विद्याश्री / छात्रावास से जुड़ी छात्र सहायता"
+      ],
+      "authority": "Government of Karnataka — Backward Classes Welfare Department",
+      "benefit": [
+        "Hostel or food-and-accommodation assistance is provided under eligible components; current benefit and application window vary by notification.",
+        "ಅರ್ಹ ಘಟಕಗಳಡಿ ಹಾಸ್ಟೆಲ್ ಅಥವಾ ಊಟ-ವಸತಿ ನೆರವು; ಪ್ರಸ್ತುತ ಪ್ರಯೋಜನ ಮತ್ತು ಅರ್ಜಿ ಅವಧಿ ಅಧಿಸೂಚನೆಯಂತೆ ಬದಲಾಗುತ್ತದೆ.",
+        "पात्र घटकों के अंतर्गत छात्रावास या भोजन-आवास सहायता; वर्तमान लाभ और आवेदन अवधि अधिसूचना के अनुसार बदलती है।"
+      ],
+      "eligibility": [
+        "Karnataka students from notified backward classes who meet income, course and away-from-home conditions in the current call.",
+        "ಪ್ರಸ್ತುತ ಅಧಿಸೂಚನೆಯ ಆದಾಯ, ಕೋರ್ಸ್ ಮತ್ತು ಮನೆಯಿಂದ ದೂರದ ಷರತ್ತು ಪೂರೈಸುವ ಅಧಿಸೂಚಿತ ಹಿಂದುಳಿದ ವರ್ಗದ ಕರ್ನಾಟಕ ವಿದ್ಯಾರ್ಥಿಗಳು.",
+        "वर्तमान सूचना की आय, पाठ्यक्रम और घर से दूर रहने की शर्तें पूरी करने वाले अधिसूचित पिछड़े वर्ग के कर्नाटक छात्र।"
+      ],
+      "education": [
+        "puc",
+        "diploma",
+        "ug",
+        "pg"
+      ],
+      "course": [
+        "eng",
+        "medical",
+        "science",
+        "arts",
+        "generalCourse"
+      ],
+      "category": [
+        "obc"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45"
+      ],
+      "gender": [
+        "male",
+        "female",
+        "otherGender"
+      ],
+      "state": [
+        "karnataka"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "caste",
+        "marks",
+        "bank",
+        "bonafide",
+        "domicile",
+        "hostelProof"
+      ],
+      "portal": "https://bcwd.karnataka.gov.in/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "reliance",
+      "group": "scholarship",
+      "title": [
+        "Reliance Foundation Undergraduate Scholarships",
+        "ರಿಲಯನ್ಸ್ ಫೌಂಡೇಶನ್ ಪದವಿಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "Reliance Foundation स्नातक छात्रवृत्ति"
+      ],
+      "authority": "Reliance Foundation",
+      "benefit": [
+        "Up to ₹2 lakh over the degree for selected undergraduate scholars; award and selection are competitive.",
+        "ಆಯ್ಕೆಯಾದ ಪದವಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಕೋರ್ಸ್ ಅವಧಿಯಲ್ಲಿ ₹2 ಲಕ್ಷದವರೆಗೆ; ಆಯ್ಕೆ ಸ್ಪರ್ಧಾತ್ಮಕ.",
+        "चयनित स्नातक छात्रों को डिग्री अवधि में ₹2 लाख तक; चयन प्रतिस्पर्धी है।"
+      ],
+      "eligibility": [
+        "First-year undergraduate students in eligible streams; academic record, aptitude assessment and family income conditions apply for the current cycle.",
+        "ಅರ್ಹ ವಿಷಯದ ಮೊದಲ ವರ್ಷದ ಪದವಿ ವಿದ್ಯಾರ್ಥಿಗಳು; ಪ್ರಸ್ತುತ ಚಕ್ರದ ಶೈಕ್ಷಣಿಕ ದಾಖಲೆ, ಸಾಮರ್ಥ್ಯ ಪರೀಕ್ಷೆ ಮತ್ತು ಕುಟುಂಬ ಆದಾಯ ಷರತ್ತು ಅನ್ವಯ.",
+        "पात्र विषयों के प्रथम वर्ष के स्नातक छात्र; वर्तमान चक्र की शैक्षणिक रिकॉर्ड, योग्यता परीक्षा और पारिवारिक आय शर्तें लागू।"
+      ],
+      "education": [
+        "ug"
+      ],
+      "course": [
+        "eng",
+        "medical",
+        "science",
+        "arts",
+        "generalCourse"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45",
+        "income45_8"
+      ],
+      "gender": [
+        "male",
+        "female",
+        "otherGender"
+      ],
+      "state": [
+        "all"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "marks",
+        "bank",
+        "bonafide",
+        "courseProof"
+      ],
+      "portal": "https://www.reliancefoundation.org/undergraduate-scholarships",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "sbi-asha",
+      "group": "scholarship",
+      "title": [
+        "SBI Platinum Jubilee Asha Scholarship",
+        "SBI ಪ್ಲಾಟಿನಂ ಜುಬಿಲಿ ಆಶಾ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "SBI प्लेटिनम जुबिली आशा छात्रवृत्ति"
+      ],
+      "authority": "SBI Foundation",
+      "benefit": [
+        "Award amount varies by school, undergraduate or postgraduate category and current call; check the published year-specific criteria.",
+        "ಶಾಲೆ, ಪದವಿ ಅಥವಾ ಸ್ನಾತಕೋತ್ತರ ವಿಭಾಗ ಮತ್ತು ಪ್ರಸ್ತುತ ಅಧಿಸೂಚನೆಯಂತೆ ಮೊತ್ತ ಬದಲಾಗುತ್ತದೆ; ವರ್ಷದ ಮಾನದಂಡ ಪರಿಶೀಲಿಸಿ.",
+        "राशि स्कूल, स्नातक या स्नातकोत्तर श्रेणी और वर्तमान सूचना पर निर्भर; वर्ष-विशिष्ट मानदंड देखें।"
+      ],
+      "eligibility": [
+        "Students meeting the current academic and family-income criteria; eligible study levels and award caps vary by category.",
+        "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ಮತ್ತು ಕುಟುಂಬ ಆದಾಯ ಮಾನದಂಡ ಪೂರೈಸುವ ವಿದ್ಯಾರ್ಥಿಗಳು; ಅರ್ಹ ಅಧ್ಯಯನ ಮಟ್ಟ ಮತ್ತು ಪ್ರಶಸ್ತಿ ಮಿತಿ ವಿಭಾಗದಂತೆ ಬದಲಾಗುತ್ತದೆ.",
+        "वर्तमान शैक्षणिक और पारिवारिक आय मानदंड पूरा करने वाले छात्र; पात्र अध्ययन स्तर और पुरस्कार सीमा श्रेणी अनुसार बदलती है।"
+      ],
+      "education": [
+        "school10",
+        "puc",
+        "diploma",
+        "ug",
+        "pg"
+      ],
+      "course": [
+        "eng",
+        "medical",
+        "science",
+        "arts",
+        "generalCourse"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45",
+        "income45_8"
+      ],
+      "gender": [
+        "male",
+        "female",
+        "otherGender"
+      ],
+      "state": [
+        "all"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "marks",
+        "bank",
+        "bonafide"
+      ],
+      "portal": "https://www.sbiashascholarship.co.in/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "hdfc-ecss",
+      "group": "scholarship",
+      "title": [
+        "HDFC Bank Parivartan's ECSS Programme",
+        "HDFC ಬ್ಯಾಂಕ್ ಪರಿವರ್ತನ್ ECSS ಕಾರ್ಯಕ್ರಮ",
+        "HDFC Bank Parivartan ECSS कार्यक्रम"
+      ],
+      "authority": "HDFC Bank",
+      "benefit": [
+        "Need-based support for school, diploma, undergraduate and postgraduate students; amount depends on study level and current call.",
+        "ಶಾಲೆ, ಡಿಪ್ಲೊಮಾ, ಪದವಿ ಮತ್ತು ಸ್ನಾತಕೋತ್ತರ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಅಗತ್ಯ ಆಧಾರಿತ ನೆರವು; ಮಟ್ಟ ಮತ್ತು ಪ್ರಸ್ತುತ ಅಧಿಸೂಚನೆಯಂತೆ ಮೊತ್ತ.",
+        "स्कूल, डिप्लोमा, स्नातक और स्नातकोत्तर छात्रों के लिए आवश्यकता-आधारित सहायता; राशि अध्ययन स्तर और वर्तमान आवेदन पर निर्भर करती है।"
+      ],
+      "eligibility": [
+        "Students facing personal or family financial hardship, with minimum academic performance and family-income limits in the current call.",
+        "ವೈಯಕ್ತಿಕ ಅಥವಾ ಕುಟುಂಬದ ಆರ್ಥಿಕ ಸಂಕಷ್ಟ ಎದುರಿಸುವ ವಿದ್ಯಾರ್ಥಿಗಳು; ಪ್ರಸ್ತುತ ಅಧಿಸೂಚನೆಯ ಕನಿಷ್ಠ ಅಂಕ ಮತ್ತು ಕುಟುಂಬ ಆದಾಯ ಮಿತಿ ಅನ್ವಯ.",
+        "व्यक्तिगत या पारिवारिक वित्तीय कठिनाई झेल रहे छात्र; वर्तमान आवेदन की न्यूनतम शैक्षणिक प्रदर्शन और पारिवारिक आय सीमाएं लागू।"
+      ],
+      "education": [
+        "school10",
+        "puc",
+        "diploma",
+        "ug",
+        "pg"
+      ],
+      "course": [
+        "eng",
+        "medical",
+        "science",
+        "arts",
+        "generalCourse"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45",
+        "income45_8"
+      ],
+      "gender": [
+        "male",
+        "female",
+        "otherGender"
+      ],
+      "state": [
+        "all"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "marks",
+        "bank",
+        "bonafide",
+        "guardian"
+      ],
+      "portal": "https://www.hdfcbank.com/personal/about-us/CSR",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "lic-golden",
+      "group": "scholarship",
+      "title": [
+        "LIC Golden Jubilee Scholarship",
+        "LIC ಗೋಲ್ಡನ್ ಜುಬಿಲಿ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "LIC गोल्डन जुबिली छात्रवृत्ति"
+      ],
+      "authority": "Life Insurance Corporation of India",
+      "benefit": [
+        "Scholarship support is paid in instalments at rates in the current LIC notification; award differs by course and eligible category.",
+        "ಪ್ರಸ್ತುತ LIC ಅಧಿಸೂಚನೆಯ ದರದಲ್ಲಿ ಕಂತುಗಳಾಗಿ ವಿದ್ಯಾರ್ಥಿವೇತನ ನೆರವು; ಕೋರ್ಸ್ ಮತ್ತು ಅರ್ಹ ವರ್ಗದಂತೆ ಪ್ರಶಸ್ತಿ ಬದಲಾಗುತ್ತದೆ.",
+        "वर्तमान LIC अधिसूचना में निर्दिष्ट दरों पर किश्तों में सहायता; पाठ्यक्रम और पात्र श्रेणी के अनुसार पुरस्कार बदलता है।"
+      ],
+      "eligibility": [
+        "Students from lower-income families who passed the qualifying examination and entered eligible higher-education or vocational courses; current marks and income rules apply.",
+        "ಅರ್ಹ ಉನ್ನತ ಶಿಕ್ಷಣ ಅಥವಾ ವೃತ್ತಿಪರ ಕೋರ್ಸ್‌ಗೆ ಸೇರಿದ ಕಡಿಮೆ ಆದಾಯದ ಕುಟುಂಬದ ಅರ್ಹತಾ ಪರೀಕ್ಷೆ ಉತ್ತೀರ್ಣ ವಿದ್ಯಾರ್ಥಿಗಳು; ಪ್ರಸ್ತುತ ಅಂಕ ಮತ್ತು ಆದಾಯ ನಿಯಮ ಅನ್ವಯ.",
+        "कम आय वाले परिवारों के पात्र छात्र जिन्होंने योग्यता परीक्षा उत्तीर्ण की है और उपयुक्त उच्च शिक्षा या व्यावसायिक पाठ्यक्रम में प्रवेश लिया है; वर्तमान अंक और आय नियम लागू।"
+      ],
+      "education": [
+        "puc",
+        "diploma",
+        "ug"
+      ],
+      "course": [
+        "eng",
+        "medical",
+        "science",
+        "arts",
+        "generalCourse"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45"
+      ],
+      "gender": [
+        "male",
+        "female",
+        "otherGender"
+      ],
+      "state": [
+        "all"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "marks",
+        "bank",
+        "bonafide",
+        "courseProof"
+      ],
+      "portal": "https://licindia.in/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "ongc",
+      "group": "scholarship",
+      "title": [
+        "ONGC Scholarship for Meritorious SC/ST/OBC and General-EWS Students",
+        "ಮೆರಿಟ್ SC/ST/OBC ಮತ್ತು ಸಾಮಾನ್ಯ-EWS ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ONGC ವಿದ್ಯಾರ್ಥಿವೇತನ",
+        "मेधावी SC/ST/OBC और सामान्य-EWS छात्रों के लिए ONGC छात्रवृत्ति"
+      ],
+      "authority": "ONGC Foundation",
+      "benefit": [
+        "Annual award at rates stated in the current ONGC notification; eligible disciplines and category-wise seats apply.",
+        "ಪ್ರಸ್ತುತ ONGC ಅಧಿಸೂಚನೆಯ ವಾರ್ಷಿಕ ಪ್ರಶಸ್ತಿ ದರ; ಅರ್ಹ ವಿಷಯಗಳು ಮತ್ತು ವರ್ಗವಾರು ಸ್ಥಾನಗಳು ಅನ್ವಯ.",
+        "वर्तमान ONGC अधिसूचना के अनुसार वार्षिक सहायता; पात्र विषय और श्रेणीवार सीटें लागू।"
+      ],
+      "eligibility": [
+        "First-year professional-course students in notified disciplines; category, marks and family-income ceilings are specified in the current call.",
+        "ಅಧಿಸೂಚಿತ ವಿಷಯದ ಮೊದಲ ವರ್ಷದ ವೃತ್ತಿಪರ ವಿದ್ಯಾರ್ಥಿಗಳು; ವರ್ಗ, ಅಂಕ ಮತ್ತು ಕುಟುಂಬ ಆದಾಯ ಮಿತಿಯನ್ನು ಪ್ರಸ್ತುತ ಅಧಿಸೂಚನೆ ನಿರ್ಧರಿಸುತ್ತದೆ.",
+        "अधिसूचित विषयों के प्रथम वर्ष के व्यावसायिक छात्र; श्रेणी, अंक और पारिवारिक आय की अधिकतम सीमा वर्तमान आवेदन में दी जाती है।"
+      ],
+      "education": [
+        "ug",
+        "pg"
+      ],
+      "course": [
+        "eng",
+        "medical"
+      ],
+      "category": [
+        "obc",
+        "sc",
+        "st",
+        "ews"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45"
+      ],
+      "gender": [
+        "male",
+        "female",
+        "otherGender"
+      ],
+      "state": [
+        "all"
+      ],
+      "marks": [
+        "marksAbove75"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "caste",
+        "marks",
+        "bank",
+        "bonafide",
+        "courseProof"
+      ],
+      "portal": "https://ongcscholar.org/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "tata-pankh",
+      "group": "scholarship",
+      "title": [
+        "Tata Capital Pankh Scholarship Programme",
+        "ಟಾಟಾ ಕ್ಯಾಪಿಟಲ್ ಪಂಖ್ ವಿದ್ಯಾರ್ಥಿವೇತನ ಕಾರ್ಯಕ್ರಮ",
+        "Tata Capital Pankh छात्रवृत्ति कार्यक्रम"
+      ],
+      "authority": "Tata Capital Limited",
+      "benefit": [
+        "Need-based tuition assistance with award ceilings that vary by school and higher-education category; see the current programme notice.",
+        "ಶಾಲೆ ಮತ್ತು ಉನ್ನತ ಶಿಕ್ಷಣ ವಿಭಾಗದಂತೆ ಮಿತಿ ಬದಲಾಗುವ ಅಗತ್ಯ ಆಧಾರಿತ ಶುಲ್ಕ ನೆರವು; ಪ್ರಸ್ತುತ ಕಾರ್ಯಕ್ರಮ ಪ್ರಕಟಣೆ ನೋಡಿ.",
+        "स्कूल और उच्च शिक्षा श्रेणी के अनुसार अलग सीमा वाली आवश्यकता-आधारित शुल्क सहायता; वर्तमान कार्यक्रम सूचना देखें।"
+      ],
+      "eligibility": [
+        "Students from financially constrained families with required marks and family-income ceiling in the active call; category-specific terms may apply.",
+        "ಸಕ್ರಿಯ ಅಧಿಸೂಚನೆಯ ಅಗತ್ಯ ಅಂಕ ಮತ್ತು ಕುಟುಂಬ ಆದಾಯ ಮಿತಿಯನ್ನು ಪೂರೈಸುವ ಆರ್ಥಿಕವಾಗಿ ಹಿಂದುಳಿದ ಕುಟುಂಬದ ವಿದ್ಯಾರ್ಥಿಗಳು; ವರ್ಗದ ಷರತ್ತು ಅನ್ವಯಿಸಬಹುದು.",
+        "आर्थिक रूप से सीमित परिवारों के छात्र जो सक्रिय आवेदन में आवश्यक अंक और पारिवारिक आय सीमा पूरी करते हों; श्रेणी-विशिष्ट शर्तें लागू हो सकती हैं।"
+      ],
+      "education": [
+        "school10",
+        "puc",
+        "diploma",
+        "ug"
+      ],
+      "course": [
+        "eng",
+        "medical",
+        "science",
+        "arts",
+        "generalCourse"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45"
+      ],
+      "gender": [
+        "male",
+        "female",
+        "otherGender"
+      ],
+      "state": [
+        "all"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "marks",
+        "bank",
+        "bonafide",
+        "courseProof"
+      ],
+      "portal": "https://www.tatacapital.com/corporate-social-responsibility.html",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "pm-vidyalaxmi",
+      "group": "welfare",
+      "type": "loan",
+      "title": [
+        "PM Vidyalaxmi Scheme",
+        "PM ವಿದ್ಯಾಲಕ್ಷ್ಮಿ ಯೋಜನೆ",
+        "योजना PM Vidyalaxmi"
+      ],
+      "authority": "Ministry of Education / Department of Higher Education",
+      "benefit": [
+        "Collateral-free, guarantor-free education loan support for students admitted to eligible quality higher-education institutions; interest support is conditional and scheme-specific.",
+        "ಅರ್ಹ ಗುಣಮಟ್ಟದ ಉನ್ನತ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಗಳಿಗೆ ಪ್ರವೇಶ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಜಾಮೀನು ರಹಿತ ಶಿಕ್ಷಣ ಸಾಲ ನೆರವು; ಬಡ್ಡಿ ನೆರವು ಷರತ್ತು ಮತ್ತು ಯೋಜನೆಗೆ ಒಳಪಟ್ಟಿದೆ.",
+        "पात्र गुणवत्तापूर्ण उच्च शिक्षा संस्थानों में प्रवेश पाने वाले छात्रों के लिए बिना जमानत शिक्षा ऋण सहायता; ब्याज सहायता शर्तों और योजना पर निर्भर।"
+      ],
+      "eligibility": [
+        "Admission to an eligible quality higher-education institution; loan and interest-support conditions depend on the current scheme guidelines and family income.",
+        "ಅರ್ಹ ಗುಣಮಟ್ಟದ ಉನ್ನತ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಗೆ ಪ್ರವೇಶ; ಸಾಲ ಮತ್ತು ಬಡ್ಡಿ ನೆರವು ಪ್ರಸ್ತುತ ಮಾರ್ಗಸೂಚಿ ಹಾಗೂ ಕುಟುಂಬ ಆದಾಯದ ಮೇಲೆ ಅವಲಂಬಿತ.",
+        "पात्र गुणवत्तापूर्ण उच्च शिक्षा संस्थान में प्रवेश; ऋण और ब्याज सहायता वर्तमान दिशानिर्देश और पारिवारिक आय पर निर्भर।"
+      ],
+      "stage": [
+        "college"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45",
+        "income45_8"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "ration": [
+        "any"
+      ],
+      "away": [
+        "yes",
+        "no"
+      ],
+      "coaching": [
+        "any"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "marks",
+        "bank",
+        "bonafide",
+        "courseProof"
+      ],
+      "portal": "https://pmvidyalaxmi.co.in/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "csis",
+      "group": "welfare",
+      "type": "loan",
+      "title": [
+        "Central Sector Interest Subsidy Scheme (CSIS)",
+        "ಕೇಂದ್ರ ವಲಯ ಬಡ್ಡಿ ಸಹಾಯಧನ ಯೋಜನೆ (CSIS)",
+        "केंद्रीय क्षेत्र ब्याज सब्सिडी योजना (CSIS)"
+      ],
+      "authority": "Ministry of Education / Indian Banks' Association",
+      "benefit": [
+        "Full interest subsidy during the moratorium period on eligible education loans for families with annual income up to ₹4.5 lakh, subject to rules.",
+        "ವರ್ಷಕ್ಕೆ ₹4.5 ಲಕ್ಷದವರೆಗಿನ ಕುಟುಂಬ ಆದಾಯದ ಅರ್ಹ ಶಿಕ್ಷಣ ಸಾಲಗಳಿಗೆ ಮೋರಟೋರಿಯಂ ಅವಧಿಯಲ್ಲಿ ಪೂರ್ಣ ಬಡ್ಡಿ ಸಹಾಯಧನ; ನಿಯಮ ಅನ್ವಯ.",
+        "₹4.5 लाख तक वार्षिक आय वाले परिवारों के पात्र शिक्षा ऋण पर स्थगन अवधि में पूरी ब्याज सब्सिडी; योजना के नियम लागू।"
+      ],
+      "eligibility": [
+        "Professional or technical course in India at an eligible institution; family-income and loan conditions apply.",
+        "ಅರ್ಹ ಸಂಸ್ಥೆಯಲ್ಲಿ ಭಾರತದಲ್ಲಿನ ವೃತ್ತಿಪರ ಅಥವಾ ತಾಂತ್ರಿಕ ಕೋರ್ಸ್; ಕುಟುಂಬ ಆದಾಯ ಮತ್ತು ಸಾಲ ಷರತ್ತು ಅನ್ವಯ.",
+        "भारत के पात्र संस्थान में व्यावसायिक या तकनीकी पाठ्यक्रम; आय और ऋण संबंधी शर्तें लागू।"
+      ],
+      "stage": [
+        "college"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "ration": [
+        "any"
+      ],
+      "away": [
+        "yes",
+        "no"
+      ],
+      "coaching": [
+        "any"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "bank",
+        "bonafide",
+        "courseProof"
+      ],
+      "portal": "https://www.education.gov.in/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "cgfsel",
+      "group": "welfare",
+      "type": "loan",
+      "title": [
+        "Credit Guarantee Fund Scheme for Education Loans (CGFSEL)",
+        "ಶಿಕ್ಷಣ ಸಾಲಗಳಿಗಾಗಿ ಕ್ರೆಡಿಟ್ ಗ್ಯಾರಂಟಿ ನಿಧಿ ಯೋಜನೆ (CGFSEL)",
+        "शिक्षा ऋण के लिए क्रेडिट गारंटी फंड योजना (CGFSEL)"
+      ],
+      "authority": "Department of Higher Education / National Credit Guarantee Trustee Company",
+      "benefit": [
+        "Credit guarantee support to lending institutions for eligible education loans; this is a lender guarantee, not a direct student grant.",
+        "ಅರ್ಹ ಶಿಕ್ಷಣ ಸಾಲಗಳಿಗೆ ಸಾಲದಾತ ಸಂಸ್ಥೆಗಳಿಗೆ ಕ್ರೆಡಿಟ್ ಗ್ಯಾರಂಟಿ ನೆರವು; ಇದು ಸಾಲದಾತರಿಗೆ ಖಾತರಿ, ವಿದ್ಯಾರ್ಥಿಗೆ ನೇರ ಅನುದಾನವಲ್ಲ.",
+        "पात्र शिक्षा ऋणों के लिए ऋणदाता संस्थानों को क्रेडिट गारंटी; यह बैंक के लिए गारंटी है, छात्र को सीधा अनुदान नहीं।"
+      ],
+      "eligibility": [
+        "Student applies for an education loan under the applicable IBA model scheme; bank assessment and guarantee coverage conditions apply.",
+        "ಅನ್ವಯಿಸುವ IBA ಮಾದರಿ ಯೋಜನೆಯಡಿ ವಿದ್ಯಾರ್ಥಿ ಶಿಕ್ಷಣ ಸಾಲಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುತ್ತಾನೆ; ಬ್ಯಾಂಕ್ ಮೌಲ್ಯಮಾಪನ ಮತ್ತು ಖಾತರಿ ಷರತ್ತು ಅನ್ವಯ.",
+        "छात्र लागू IBA मॉडल के तहत शिक्षा ऋण के लिए आवेदन करता है; बैंक का आकलन और गारंटी की शर्तें लागू।"
+      ],
+      "stage": [
+        "college"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45",
+        "income45_8",
+        "noLimit"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "ration": [
+        "any"
+      ],
+      "away": [
+        "yes",
+        "no"
+      ],
+      "coaching": [
+        "any"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "bank",
+        "bonafide",
+        "courseProof"
+      ],
+      "portal": "https://www.ncgtc.in/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "ambedkar-overseas",
+      "group": "welfare",
+      "type": "loan",
+      "title": [
+        "Dr. Ambedkar Scheme of Interest Subsidy on Educational Loans for Overseas Studies",
+        "ವಿದೇಶಿ ಅಧ್ಯಯನ ಶಿಕ್ಷಣ ಸಾಲಗಳಿಗೆ ಡಾ. ಅಂಬೇಡ್ಕರ್ ಬಡ್ಡಿ ಸಹಾಯಧನ ಯೋಜನೆ",
+        "विदेश में शिक्षा ऋण पर ब्याज सब्सिडी के लिए डॉ. आंबेडकर योजना"
+      ],
+      "authority": "Ministry of Social Justice & Empowerment",
+      "benefit": [
+        "Interest subsidy during the moratorium period on eligible overseas education loans, subject to the active scheme guidelines.",
+        "ಸಕ್ರಿಯ ಯೋಜನಾ ಮಾರ್ಗಸೂಚಿಗೆ ಒಳಪಟ್ಟು ಅರ್ಹ ವಿದೇಶಿ ಶಿಕ್ಷಣ ಸಾಲಗಳ ಮೋರಟೋರಿಯಂ ಅವಧಿಯಲ್ಲಿ ಬಡ್ಡಿ ಸಹಾಯಧನ.",
+        "वर्तमान नियमों के अनुसार पात्र विदेशी शिक्षा ऋणों पर स्थगन अवधि के दौरान ब्याज सब्सिडी।"
+      ],
+      "eligibility": [
+        "Eligible OBC/EBC students admitted to notified overseas master's or PhD courses; family-income and loan conditions apply.",
+        "ಅಧಿಸೂಚಿತ ವಿದೇಶಿ ಸ್ನಾತಕೋತ್ತರ ಅಥವಾ ಪಿಎಚ್‌ಡಿ ಕೋರ್ಸ್‌ಗೆ ಪ್ರವೇಶ ಪಡೆದ ಅರ್ಹ OBC/EBC ವಿದ್ಯಾರ್ಥಿಗಳು; ಕುಟುಂಬ ಆದಾಯ ಮತ್ತು ಸಾಲ ಷರತ್ತು ಅನ್ವಯ.",
+        "अधिसूचित विदेशी स्नातकोत्तर या पीएचडी पाठ्यक्रमों में प्रवेश पाने वाले पात्र OBC/EBC छात्र; आय और ऋण शर्तें लागू।"
+      ],
+      "stage": [
+        "college",
+        "graduate"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45"
+      ],
+      "category": [
+        "obc"
+      ],
+      "ration": [
+        "any"
+      ],
+      "away": [
+        "yes"
+      ],
+      "coaching": [
+        "any"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "caste",
+        "bank",
+        "bonafide",
+        "courseProof"
+      ],
+      "portal": "https://socialjustice.gov.in/schemes/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "free-coaching-sc-obc",
+      "group": "welfare",
+      "type": "coaching",
+      "title": [
+        "Free Coaching Scheme for SC and OBC Students",
+        "SC ಮತ್ತು OBC ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಉಚಿತ ತರಬೇತಿ ಯೋಜನೆ",
+        "SC और OBC छात्रों के लिए निःशुल्क कोचिंग योजना"
+      ],
+      "authority": "Ministry of Social Justice & Empowerment",
+      "benefit": [
+        "Coaching fees and, where provided by the component, stipend support for notified competitive examinations; availability is through selected centres.",
+        "ಅಧಿಸೂಚಿತ ಸ್ಪರ್ಧಾತ್ಮಕ ಪರೀಕ್ಷೆಗಳಿಗೆ ತರಬೇತಿ ಶುಲ್ಕ ಮತ್ತು ಘಟಕ ಒದಗಿಸಿದಲ್ಲಿ ಭತ್ಯೆ; ಆಯ್ದ ಕೇಂದ್ರಗಳ ಮೂಲಕ ಲಭ್ಯ.",
+        "अधिसूचित प्रतियोगी परीक्षाओं के लिए कोचिंग शुल्क और, जहां घटक में हो, वजीफा सहायता; चयनित केंद्रों के माध्यम से उपलब्ध।"
+      ],
+      "eligibility": [
+        "SC/OBC candidates meeting the current income, education and examination criteria; admission depends on the active call and centre.",
+        "ಪ್ರಸ್ತುತ ಆದಾಯ, ಶಿಕ್ಷಣ ಮತ್ತು ಪರೀಕ್ಷಾ ಮಾನದಂಡ ಪೂರೈಸುವ SC/OBC ಅಭ್ಯರ್ಥಿಗಳು; ಪ್ರವೇಶ ಸಕ್ರಿಯ ಅಧಿಸೂಚನೆ ಮತ್ತು ಕೇಂದ್ರದ ಮೇಲೆ ಅವಲಂಬಿತ.",
+        "वर्तमान आय, शिक्षा और परीक्षा मानदंड पूरा करने वाले SC/OBC उम्मीदवार; प्रवेश सक्रिय सूचना और केंद्र पर निर्भर।"
+      ],
+      "stage": [
+        "college",
+        "graduate"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45"
+      ],
+      "category": [
+        "obc",
+        "sc"
+      ],
+      "ration": [
+        "any"
+      ],
+      "away": [
+        "yes",
+        "no"
+      ],
+      "exams": [
+        "jee",
+        "neet",
+        "cat",
+        "clat",
+        "gre"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "caste",
+        "marks",
+        "bonafide",
+        "exam"
+      ],
+      "portal": "https://socialjustice.gov.in/schemes/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "student-hostels",
+      "group": "welfare",
+      "type": "hostel",
+      "title": [
+        "Hostel Support for SC/ST/OBC Students (Central and State Components)",
+        "SC/ST/OBC ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಿದ್ಯಾರ್ಥಿನಿಲಯ ನೆರವು (ಕೇಂದ್ರ ಮತ್ತು ರಾಜ್ಯ ಘಟಕಗಳು)",
+        "SC/ST/OBC छात्रों के लिए छात्रावास सहायता (केंद्रीय और राज्य घटक)"
+      ],
+      "authority": "Ministry of Social Justice & Empowerment / State Governments",
+      "benefit": [
+        "Residential places and related student facilities through eligible hostels; admission, fees and availability are managed by the relevant authority.",
+        "ಅರ್ಹ ಹಾಸ್ಟೆಲ್‌ಗಳ ಮೂಲಕ ವಸತಿ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿ ಸೌಲಭ್ಯಗಳು; ಪ್ರವೇಶ, ಶುಲ್ಕ ಮತ್ತು ಲಭ್ಯತೆಯನ್ನು ಸಂಬಂಧಿತ ಪ್ರಾಧಿಕಾರ ನಿರ್ವಹಿಸುತ್ತದೆ.",
+        "पात्र छात्रावासों में आवास और संबंधित सुविधाएं; प्रवेश, शुल्क और उपलब्धता संबंधित प्राधिकरण तय करता है।"
+      ],
+      "eligibility": [
+        "Category, domicile, course, income and distance-from-home criteria are set by the specific central or state hostel programme.",
+        "ವರ್ಗ, ವಾಸಸ್ಥಳ, ಕೋರ್ಸ್, ಆದಾಯ ಮತ್ತು ಮನೆಯಿಂದ ದೂರದ ಮಾನದಂಡಗಳು ನಿರ್ದಿಷ್ಟ ಕೇಂದ್ರ ಅಥವಾ ರಾಜ್ಯ ಹಾಸ್ಟೆಲ್ ಯೋಜನೆಯಂತೆ.",
+        "श्रेणी, निवास, पाठ्यक्रम, आय और घर से दूरी के मानदंड संबंधित केंद्रीय या राज्य छात्रावास कार्यक्रम तय करता है।"
+      ],
+      "stage": [
+        "school",
+        "college"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45",
+        "income45_8"
+      ],
+      "category": [
+        "obc",
+        "sc",
+        "st"
+      ],
+      "ration": [
+        "any"
+      ],
+      "away": [
+        "yes"
+      ],
+      "coaching": [
+        "any"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "caste",
+        "marks",
+        "bonafide",
+        "domicile",
+        "hostelProof"
+      ],
+      "portal": "https://socialjustice.gov.in/schemes/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "tulip",
+      "group": "welfare",
+      "type": "internship",
+      "title": [
+        "The Urban Learning Internship Program (TULIP)",
+        "ನಗರ ಕಲಿಕಾ ಇಂಟರ್ನ್‌ಶಿಪ್ ಕಾರ್ಯಕ್ರಮ (TULIP)",
+        "शहरी शिक्षण इंटर्नशिप कार्यक्रम (TULIP)"
+      ],
+      "authority": "Ministry of Housing and Urban Affairs / AICTE",
+      "benefit": [
+        "Project-based internship experience with urban local bodies; stipend, duration and openings depend on the specific posting.",
+        "ನಗರ ಸ್ಥಳೀಯ ಸಂಸ್ಥೆಗಳೊಂದಿಗೆ ಯೋಜನಾ ಆಧಾರಿತ ಇಂಟರ್ನ್‌ಶಿಪ್ ಅನುಭವ; ಭತ್ಯೆ, ಅವಧಿ ಮತ್ತು ಹುದ್ದೆಗಳು ಪ್ರಕಟಣೆಯಂತೆ.",
+        "शहरी स्थानीय निकायों के साथ परियोजना-आधारित इंटर्नशिप; वजीफा, अवधि और अवसर संबंधित विज्ञापन पर निर्भर करते हैं।"
+      ],
+      "eligibility": [
+        "Students and recent graduates in disciplines requested by participating urban local bodies; each posting states its criteria.",
+        "ಭಾಗವಹಿಸುವ ನಗರ ಸ್ಥಳೀಯ ಸಂಸ್ಥೆಗಳು ಕೇಳುವ ವಿಷಯದ ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಹೊಸ ಪದವೀಧರರು; ಪ್ರತಿ ಪ್ರಕಟಣೆಯಲ್ಲೂ ಮಾನದಂಡ ಇರುತ್ತದೆ.",
+        "भाग लेने वाले शहरी निकायों की जरूरत वाले विषयों के छात्र और हाल के स्नातक; मानदंड प्रत्येक विज्ञापन में दिए जाते हैं।"
+      ],
+      "stage": [
+        "college",
+        "graduate"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45",
+        "income45_8",
+        "noLimit"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "ration": [
+        "any"
+      ],
+      "away": [
+        "yes",
+        "no"
+      ],
+      "coaching": [
+        "any"
+      ],
+      "docs": [
+        "aadhaar",
+        "marks",
+        "bonafide",
+        "courseProof"
+      ],
+      "portal": "https://internship.aicte-india.org/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "nats",
+      "group": "welfare",
+      "type": "internship",
+      "title": [
+        "National Apprenticeship Training Scheme (NATS)",
+        "ರಾಷ್ಟ್ರೀಯ ಶಿಷ್ಯವೃತ್ತಿ ತರಬೇತಿ ಯೋಜನೆ (NATS)",
+        "राष्ट्रीय अप्रेंटिसशिप प्रशिक्षण योजना (NATS)"
+      ],
+      "authority": "Ministry of Education / Board of Apprenticeship Training",
+      "benefit": [
+        "On-the-job apprenticeship training; stipend is paid at rates and for duration set under current apprenticeship rules and contract.",
+        "ಕೆಲಸದ ಸ್ಥಳದಲ್ಲಿ ಶಿಷ್ಯವೃತ್ತಿ ತರಬೇತಿ; ಪ್ರಸ್ತುತ ನಿಯಮ ಮತ್ತು ಒಪ್ಪಂದದ ದರ ಹಾಗೂ ಅವಧಿಗೆ ಭತ್ಯೆ ಪಾವತಿಸಲಾಗುತ್ತದೆ.",
+        "कार्यस्थल पर अप्रेंटिसशिप प्रशिक्षण; वर्तमान नियमों और अनुबंध के अनुसार वजीफा दिया जाता है।"
+      ],
+      "eligibility": [
+        "Graduates, diploma holders and eligible vocational certificate holders in notified disciplines; registration and employer selection apply.",
+        "ಅಧಿಸೂಚಿತ ವಿಷಯದ ಪದವೀಧರರು, ಡಿಪ್ಲೊಮಾ ಮತ್ತು ಅರ್ಹ ವೃತ್ತಿಪರ ಪ್ರಮಾಣಪತ್ರ ಹೊಂದಿದವರು; ನೋಂದಣಿ ಮತ್ತು ಉದ್ಯೋಗದಾತರ ಆಯ್ಕೆ ಅನ್ವಯ.",
+        "स्नातक, डिप्लोमा धारक और पात्र व्यावसायिक प्रमाणपत्र धारक; पंजीकरण और नियोक्ता चयन आवश्यक है।"
+      ],
+      "stage": [
+        "college",
+        "graduate"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45",
+        "income45_8",
+        "noLimit"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "ration": [
+        "any"
+      ],
+      "away": [
+        "yes",
+        "no"
+      ],
+      "coaching": [
+        "any"
+      ],
+      "docs": [
+        "aadhaar",
+        "marks",
+        "bank",
+        "bonafide",
+        "courseProof"
+      ],
+      "portal": "https://nats.education.gov.in/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "pm-vikas",
+      "group": "welfare",
+      "type": "internship",
+      "title": [
+        "PM VIKAS — Skill Development for Minority Communities",
+        "PM VIKAS — ಅಲ್ಪಸಂಖ್ಯಾತ ಸಮುದಾಯಗಳ ಕೌಶಲ್ಯ ಅಭಿವೃದ್ಧಿ",
+        "PM VIKAS — अल्पसंख्यक समुदायों के लिए कौशल विकास"
+      ],
+      "authority": "Ministry of Minority Affairs",
+      "benefit": [
+        "Skill training, certification and placement-linked support under active programme components; local batch availability varies.",
+        "ಸಕ್ರಿಯ ಕಾರ್ಯಕ್ರಮ ಘಟಕಗಳಡಿ ಕೌಶಲ್ಯ ತರಬೇತಿ, ಪ್ರಮಾಣೀಕರಣ ಮತ್ತು ಉದ್ಯೋಗ ಸಂಪರ್ಕಿತ ನೆರವು; ಸ್ಥಳೀಯ ಬ್ಯಾಚ್ ಲಭ್ಯತೆ ಬದಲಾಗುತ್ತದೆ.",
+        "सक्रिय घटकों के तहत कौशल प्रशिक्षण, प्रमाणन और रोजगार-संबंधी सहायता; प्रशिक्षण बैच क्षेत्र के अनुसार उपलब्ध होते हैं।"
+      ],
+      "eligibility": [
+        "Members of notified minority communities meeting the age, education and selection conditions for an active training batch.",
+        "ಸಕ್ರಿಯ ತರಬೇತಿ ಬ್ಯಾಚ್‌ನ ವಯಸ್ಸು, ಶಿಕ್ಷಣ ಮತ್ತು ಆಯ್ಕೆ ಷರತ್ತು ಪೂರೈಸುವ ಅಧಿಸೂಚಿತ ಅಲ್ಪಸಂಖ್ಯಾತ ಸಮುದಾಯದವರು.",
+        "सक्रिय प्रशिक्षण बैच की आयु, शिक्षा और चयन शर्तें पूरी करने वाले अधिसूचित अल्पसंख्यक समुदायों के सदस्य।"
+      ],
+      "stage": [
+        "school",
+        "college",
+        "graduate"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45",
+        "income45_8"
+      ],
+      "category": [
+        "minority"
+      ],
+      "ration": [
+        "any"
+      ],
+      "away": [
+        "yes",
+        "no"
+      ],
+      "coaching": [
+        "any"
+      ],
+      "docs": [
+        "aadhaar",
+        "income",
+        "caste",
+        "marks",
+        "bank",
+        "bonafide"
+      ],
+      "portal": "https://pmvikas.minorityaffairs.gov.in/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "pm-poshan",
+      "group": "welfare",
+      "type": "school",
+      "title": [
+        "PM POSHAN (Pradhan Mantri Poshan Shakti Nirman)",
+        "PM POSHAN (ಪ್ರಧಾನಮಂತ್ರಿ ಪೋಷಣ್ ಶಕ್ತಿ ನಿರ್ಮಾಣ)",
+        "PM POSHAN (प्रधानमंत्री पोषण शक्ति निर्माण)"
+      ],
+      "authority": "Department of School Education & Literacy",
+      "benefit": [
+        "Hot cooked meal on school days for eligible children in government and government-aided schools; no cash payment to the student.",
+        "ಅರ್ಹ ಸರ್ಕಾರಿ ಮತ್ತು ಅನುದಾನಿತ ಶಾಲಾ ಮಕ್ಕಳಿಗೆ ಶಾಲಾ ದಿನಗಳಲ್ಲಿ ಬಿಸಿ ಊಟ; ವಿದ್ಯಾರ್ಥಿಗೆ ನಗದು ಪಾವತಿ ಇಲ್ಲ.",
+        "पात्र सरकारी और सहायता-प्राप्त स्कूलों के बच्चों को स्कूल के दिनों में पका हुआ भोजन; छात्र को नकद भुगतान नहीं।"
+      ],
+      "eligibility": [
+        "Children enrolled in eligible government and government-aided schools/classes covered by the programme.",
+        "ಕಾರ್ಯಕ್ರಮ ಒಳಗೊಂಡ ಅರ್ಹ ಸರ್ಕಾರಿ ಮತ್ತು ಅನುದಾನಿತ ಶಾಲೆ / ತರಗತಿಗಳಲ್ಲಿ ದಾಖಲಾದ ಮಕ್ಕಳು.",
+        "कार्यक्रम के अंतर्गत आने वाले पात्र सरकारी और सहायता-प्राप्त स्कूलों / कक्षाओं में नामांकित बच्चे।"
+      ],
+      "stage": [
+        "school"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45",
+        "income45_8",
+        "noLimit"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "ration": [
+        "any"
+      ],
+      "away": [
+        "yes",
+        "no"
+      ],
+      "coaching": [
+        "any"
+      ],
+      "docs": [
+        "bonafide"
+      ],
+      "portal": "https://pmposhan.education.gov.in/",
+      "deadline": "annualWindow"
+    },
+    {
+      "id": "samagra-school",
+      "group": "welfare",
+      "type": "school",
+      "title": [
+        "Samagra Shiksha — Textbooks, Uniforms and Residential Support",
+        "ಸಮಗ್ರ ಶಿಕ್ಷಣ — ಪಠ್ಯಪುಸ್ತಕ, ಸಮವಸ್ತ್ರ ಮತ್ತು ವಸತಿ ನೆರವು",
+        "समग्र शिक्षा — पाठ्यपुस्तकें, वर्दी और आवास सहायता"
+      ],
+      "authority": "Department of School Education & Literacy / State Governments",
+      "benefit": [
+        "Textbooks, uniforms, transport or residential support may be provided to eligible school groups through state implementation; entitlements vary by state.",
+        "ರಾಜ್ಯ ಅನುಷ್ಠಾನದಡಿ ಅರ್ಹ ಶಾಲಾ ಗುಂಪುಗಳಿಗೆ ಪಠ್ಯಪುಸ್ತಕ, ಸಮವಸ್ತ್ರ, ಸಾರಿಗೆ ಅಥವಾ ವಸತಿ ನೆರವು ದೊರೆಯಬಹುದು; ರಾಜ್ಯದಂತೆ ಸೌಲಭ್ಯ ಬದಲಾಗುತ್ತದೆ.",
+        "राज्य कार्यान्वयन के तहत पात्र छात्र समूहों को पाठ्यपुस्तकें, वर्दी, परिवहन या आवास सहायता मिल सकती है; लाभ राज्य के अनुसार बदलते हैं।"
+      ],
+      "eligibility": [
+        "School level, category, gender, disability and location eligibility are determined by the state and component in force.",
+        "ಶಾಲಾ ಮಟ್ಟ, ವರ್ಗ, ಲಿಂಗ, ಅಂಗವೈಕಲ್ಯ ಮತ್ತು ಸ್ಥಳದ ಅರ್ಹತೆಯನ್ನು ಜಾರಿಯಲ್ಲಿರುವ ರಾಜ್ಯ ಮತ್ತು ಘಟಕ ನಿರ್ಧರಿಸುತ್ತದೆ.",
+        "स्कूल स्तर, श्रेणी, लिंग, दिव्यांगता और स्थान की पात्रता लागू राज्य और घटक तय करते हैं।"
+      ],
+      "stage": [
+        "school"
+      ],
+      "income": [
+        "below1",
+        "income1_25",
+        "income25_45",
+        "income45_8",
+        "noLimit"
+      ],
+      "category": [
+        "general",
+        "obc",
+        "sc",
+        "st",
+        "minority",
+        "ews"
+      ],
+      "ration": [
+        "any"
+      ],
+      "away": [
+        "yes",
+        "no"
+      ],
+      "coaching": [
+        "any"
+      ],
+      "docs": [
+        "aadhaar",
+        "bonafide",
+        "domicile",
+        "hostelProof"
+      ],
+      "portal": "https://samagra.education.gov.in/",
+      "deadline": "annualWindow"
+    }
+  ]
+}

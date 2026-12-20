@@ -3,36 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#064e3b">
-  <title>Sahaaya Portal — Government Scheme Checker</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23047857'/%3E%3Ctext x='32' y='45' font-size='42' text-anchor='middle' fill='white' font-family='sans-serif'%3ES%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#172554">
+  <meta name="description" content="Find Indian scholarships and student welfare schemes matched to your profile.">
+  <title>VidyaSahaaya — Student Support Checker</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e3a8a'/%3E%3Ctext x='32' y='45' font-size='42' text-anchor='middle' fill='white' font-family='sans-serif'%3EV%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="topbar">
-      <button class="brand" type="button" data-action="home" aria-label="Sahaaya Portal home">
-        <span class="brand-mark">S</span>
-        <span><strong>Sahaaya Portal</strong><small>ಸಹಾಯ ಪೋರ್ಟಲ್ · सहायता पोर्टल</small></span>
-      </button>
+      <a class="brand" href="#" data-action="home" aria-label="VidyaSahaaya home">
+        <span class="brand-mark" aria-hidden="true">V</span>
+        <span><strong>VidyaSahaaya</strong><small id="brand-tagline">Student support, made simpler</small></span>
+      </a>
       <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"></nav>
       <div class="language-switch" id="language-switch" role="group" aria-label="Language">
         <button type="button" data-lang="en">English</button>
         <button type="button" data-lang="kn">ಕನ್ನಡ</button>
-        <button type="button" data-lang="hi">हिंदी</button>
+        <button type="button" data-lang="hi">हिन्दी</button>
       </div>
       <button type="button" class="menu-toggle" data-action="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     </div>
     <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation"></nav>
   </header>
   <main id="app" class="page-shell" aria-live="polite">
-    <div class="loading">Loading Sahaaya Portal…</div>
+    <div class="loading">Loading VidyaSahaaya…</div>
   </main>
-  <footer class="site-footer"><span id="footer-brand">Sahaaya Portal</span> <span>·</span> <span id="footer-tagline">Citizen support, made simpler</span></footer>
+  <footer class="site-footer"><span>VidyaSahaaya</span><span>·</span><span id="footer-note">Student opportunities, made easier to find</span></footer>
+  <div class="drawer-backdrop" id="drawer" hidden>
+    <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <button type="button" class="drawer-close" data-action="close-drawer" aria-label="Close">×</button>
+      <div id="drawer-content"></div>
+    </aside>
+  </div>
   <div class="modal-backdrop" id="modal" hidden>
     <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
       <button type="button" class="modal-close" data-action="close-modal" aria-label="Close">×</button>
