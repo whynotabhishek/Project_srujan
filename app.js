@@ -127,6 +127,37 @@ function renderFilterControl(section, definition) {
     </select></div>`;
 }
 
+function visibleFilterDefinitions(section) {
+  const sectionSchemes = schemes.filter((scheme) => scheme.section === section && isInState(scheme));
+  const selected = filters[section];
+  const availableOptions = (definition) => Object.fromEntries(
+    Object.entries(definition.options).filter(([option]) => sectionSchemes.some((scheme) =>
+      Array.isArray(scheme.filters[definition.key])
+      && scheme.filters[definition.key].includes(option)
+      && Object.entries(selected).every(([key, value]) =>
+        !value || key === definition.key || (Array.isArray(scheme.filters[key]) && scheme.filters[key].includes(value))
+      )
+    ))
+  );
+
+  let changed;
+  do {
+    changed = false;
+    for (const definition of filterDefinitions(section)) {
+      const options = availableOptions(definition);
+      if (selected[definition.key] && !Object.hasOwn(options, selected[definition.key])) {
+        delete selected[definition.key];
+        changed = true;
+      }
+    }
+  } while (changed);
+
+  return filterDefinitions(section).flatMap((definition) => {
+    const options = availableOptions(definition);
+    return Object.keys(options).length ? [{ ...definition, options }] : [];
+  });
+}
+
 function hasRequiredFilters(section) {
   const requiredKeys = section === "farmers" ? ["crop", "land"] : section === "ration" ? ["card"] : [];
   return requiredKeys.every((key) => Boolean(filters[section][key]));
@@ -148,7 +179,7 @@ function getMatchingSchemes(section) {
 }
 
 function selectedMatchLabels(section) {
-  return filterDefinitions(section).flatMap((definition) => {
+  return visibleFilterDefinitions(section).flatMap((definition) => {
     const value = filters[section][definition.key];
     if (!value) return [];
     const option = definition.options[value];
@@ -204,9 +235,10 @@ function renderEmpty(section) {
 function renderChecker(section) {
   const titleKey = ({ students: "titleStudents", business: "titleBusiness", health: "titleHealth", farmers: "titleBasic", ration: "titleBasic", saved: "titleSaved" })[section];
   const introKey = ({ students: "introStudents", business: "introBusiness", health: "introHealth", farmers: "introBasic", ration: "introBasic", saved: "introSaved" })[section];
+  const visibleFilters = section === "saved" ? [] : visibleFilterDefinitions(section);
   const matches = getMatchingSchemes(section);
   const count = hasRequiredFilters(section) ? matches.length : 0;
-  const filtersHTML = filterDefinitions(section).map((definition) => renderFilterControl(section, definition)).join("");
+  const filtersHTML = visibleFilters.map((definition) => renderFilterControl(section, definition)).join("");
   const isBasic = section === "farmers" || section === "ration";
   const basicTabs = isBasic ? `<div class="tabs" role="tablist">
     <button type="button" role="tab" aria-selected="${section === "farmers"}" class="${section === "farmers" ? "active" : ""}" data-basic-tab="farmers">${escapeHTML(t("tabFarmers"))}</button>

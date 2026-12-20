@@ -13,7 +13,8 @@
       "category": [
         "general",
         "obc",
-        "scst",
+        "sc",
+        "st",
         "minority",
         "women"
       ],
@@ -106,7 +107,8 @@
       "category": [
         "general",
         "obc",
-        "scst",
+        "sc",
+        "st",
         "minority",
         "women"
       ],
@@ -287,7 +289,7 @@
         "degree"
       ],
       "category": [
-        "scst"
+        "sc"
       ],
       "income": [
         "below1",
@@ -376,7 +378,7 @@
         "degree"
       ],
       "category": [
-        "scst"
+        "st"
       ],
       "income": [
         "below1",
